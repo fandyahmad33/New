@@ -181,6 +181,9 @@ jobs:
           #toasts { position:fixed; top:12px; right:12px; display:flex; flex-direction:column; gap:8px; z-index:10; }
           .toast { background:var(--acc); color:#fff; padding:10px 14px; border-radius:8px; box-shadow:0 4px 12px #0004; max-width:320px; }
           a { color:var(--acc); }
+          .pill.interview { background:#0d9488; } .pill.conference { background:#be185d; } .pill.appearance { background:#0891b2; } .pill.testimony { background:#b45309; } .pill.earnings { background:#475569; }
+          .ev.interview { border-left-color:#0d9488; } .ev.conference { border-left-color:#be185d; } .ev.appearance { border-left-color:#0891b2; } .ev.testimony { border-left-color:#b45309; } .ev.earnings { border-left-color:#475569; }
+          .sep { align-self:center; margin-left:8px; }
           EOF
           cat > proj/app/src/main/assets/app.js <<'EOF'
           const POLL_MS = 30000;
@@ -194,12 +197,15 @@ jobs:
           let view = new Date(); view.setDate(1);
           let selected = null;
           let follows = new Set(read());
+          let types = new Set();
 
           function read() { try { return JSON.parse(localStorage.getItem('follows') || '[]'); } catch { return []; } }
           function save() { try { localStorage.setItem('follows', JSON.stringify([...follows])); } catch { /* ignore */ } }
 
           function visible() {
-            return events.filter((e) => follows.size === 0 || follows.has(e.who) || follows.has(e.company));
+            return events.filter((e) =>
+              (follows.size === 0 || follows.has(e.who) || follows.has(e.company)) &&
+              (types.size === 0 || types.has(e.type)));
           }
 
           function toast(msg) {
@@ -238,11 +244,14 @@ jobs:
               events = await loadEvents();
               const next = new Map(events.map((e) => [e.id, JSON.stringify(e)]));
               if (snapshot) {
+                const msgs = [];
                 for (const e of events) {
                   if (follows.size && !follows.has(e.who) && !follows.has(e.company)) continue;
-                  if (!snapshot.has(e.id)) toast(`New: ${e.title} (${e.who}, ${e.date})`);
-                  else if (snapshot.get(e.id) !== next.get(e.id)) toast(`Updated: ${e.title} (${e.who}, ${e.date})`);
+                  if (!snapshot.has(e.id)) msgs.push(`New: ${e.title} (${e.who}, ${e.date})`);
+                  else if (snapshot.get(e.id) !== next.get(e.id)) msgs.push(`Updated: ${e.title} (${e.who}, ${e.date})`);
                 }
+                if (msgs.length > 3) toast(`${msgs.length} new or updated events`);
+                else msgs.forEach(toast);
               }
               snapshot = next;
               $('#live').textContent = `live · checked ${new Date().toLocaleTimeString()}`;
@@ -262,9 +271,11 @@ jobs:
 
           function renderChips() {
             const names = [...new Set(events.flatMap((e) => [e.who, e.company]).filter(Boolean))].sort();
-            $('#chips').innerHTML = names
-              .map((n) => `<button class="chip ${follows.has(n) ? 'on' : ''}" data-n="${esc(n)}">${follows.has(n) ? '✓ ' : '+ '}${esc(n)}</button>`)
-              .join('') || '<span class="muted">No events yet</span>';
+            const kinds = [...new Set(events.map((e) => e.type).filter(Boolean))].sort();
+            const people = names.map((n) => `<button class="chip ${follows.has(n) ? 'on' : ''}" data-n="${esc(n)}">${follows.has(n) ? '✓ ' : '+ '}${esc(n)}</button>`).join('');
+            const kindChips = kinds.map((k) => `<button class="chip ${types.has(k) ? 'on' : ''}" data-t="${esc(k)}">${esc(k)}</button>`).join('');
+            $('#chips').innerHTML = (people || '<span class="muted">No events yet</span>') +
+              (kinds.length ? `<span class="muted sep">Type:</span>${kindChips}` : '');
           }
 
           function renderGrid() {
@@ -298,6 +309,9 @@ jobs:
               <article class="ev ${esc(e.type)}">
                 <b>${esc(e.title)}</b>
                 <div>${esc(e.who)}${e.company && e.company !== e.who ? ' · ' + esc(e.company) : ''}</div>
+                ${e.host ? `<div>Invited / hosted by: <b>${esc(e.host)}</b></div>` : ''}
+                ${e.topic ? `<div>Topic: ${esc(e.topic)}</div>` : ''}
+                ${e.place ? `<div>Place: ${esc(e.place)}</div>` : ''}
                 <div class="muted">${esc(e.date)} ${esc(e.time || '')} · ${esc(e.type)}
                   ${e.status === 'example' ? '<span class="tag">example</span>' : e.status ? `<span class="tag">${esc(e.status)}</span>` : ''}</div>
                 ${/^https:\/\//.test(e.url || '') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">Source</a>` : ''}
@@ -305,10 +319,15 @@ jobs:
           }
 
           $('#chips').addEventListener('click', (ev) => {
-            const n = ev.target.closest('.chip')?.dataset.n;
-            if (!n) return;
-            follows.has(n) ? follows.delete(n) : follows.add(n);
-            save(); render();
+            const c = ev.target.closest('.chip');
+            if (!c) return;
+            if (c.dataset.t) {
+              types.has(c.dataset.t) ? types.delete(c.dataset.t) : types.add(c.dataset.t);
+            } else if (c.dataset.n) {
+              follows.has(c.dataset.n) ? follows.delete(c.dataset.n) : follows.add(c.dataset.n);
+              save();
+            }
+            render();
           });
           $('#grid').addEventListener('click', (ev) => {
             const d = ev.target.closest('.cell')?.dataset.d;

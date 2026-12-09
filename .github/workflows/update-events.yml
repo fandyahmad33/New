@@ -17,7 +17,8 @@ jobs:
       - name: Write updater script
         run: |
           cat > "$RUNNER_TEMP/update-events.mjs" <<'EOF'
-          // Builds events.js from live sources. Hand-made events go in events.manual.json.
+          // Builds events.js from live sources, with optional AI filtering (ANTHROPIC_API_KEY).
+          // Hand-made events go in events.manual.json. AI decisions are cached in ai-cache.json.
           import fs from 'node:fs';
           import crypto from 'node:crypto';
 
@@ -29,21 +30,25 @@ jobs:
             { who: 'NVIDIA', company: 'NVIDIA', ticker: 'NVDA' }
           ]);
           const manual = read('events.manual.json', []);
-          const KEY = process.env.FINNHUB_KEY || '';
+          const cache = read('ai-cache.json', {});
+          const FINNHUB = process.env.FINNHUB_KEY || '';
+          const AIKEY = process.env.ANTHROPIC_API_KEY || '';
+          const MODEL = process.env.AI_MODEL || 'claude-haiku-5-5';
           const day = (d) => d.toISOString().slice(0, 10);
           const now = new Date();
           const oldest = day(new Date(now.getTime() - 30 * 86400000));
           const decode = (s) => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').trim();
           const tag = (x, t) => { const m = x.match(new RegExp('<' + t + '[^>]*>([\\s\\S]*?)</' + t + '>')); return m ? decode(m[1]) : ''; };
-          const kind = (t) => /earnings|quarterly results|financial results/i.test(t) ? 'earnings'
+          const KINDS = ['talk', 'interview', 'conference', 'launch', 'appearance', 'testimony'];
+          const kindByKeyword = (t) => /earnings|quarterly results|financial results/i.test(t) ? 'earnings'
             : /launch|unveil|reveal|keynote|announces|event|presents/i.test(t) ? 'launch'
             : /interview|talk|speak|speech|conference|summit|podcast|testif|panel|show/i.test(t) ? 'talk' : 'news';
 
           let okSources = 0;
 
-          async function news(w) {
+          async function rawNews(w) {
             const key = w.match || w.who.split(' ').pop();
-            const q = w.query || `"${w.who}" (keynote OR interview OR launch OR event OR announces OR earnings) when:14d`;
+            const q = w.query || `"${w.who}" (keynote OR interview OR invited OR summit OR conference OR testify OR "to speak" OR panel OR fireside OR "launch event" OR unveil) when:14d`;
             const res = await fetch('https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=' + encodeURIComponent(q), { headers: { 'User-Agent': 'Mozilla/5.0' } });
             if (!res.ok) throw new Error('news ' + res.status);
             const xml = await res.text();
@@ -60,17 +65,16 @@ jobs:
               if (source && title.endsWith(' - ' + source)) title = title.slice(0, -(source.length + 3));
               out.push({
                 id: 'news-' + crypto.createHash('sha1').update(link || title).digest('hex').slice(0, 12),
-                who: w.who, company: w.company || w.who, date: day(pub), time: '',
-                type: kind(title), title, status: source || 'news', url: /^https:\/\//.test(link) ? link : ''
+                who: w.who, company: w.company || w.who, date: day(pub), title, source, url: /^https:\/\//.test(link) ? link : ''
               });
             }
-            return out.sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
+            return out.sort((a, b) => b.date.localeCompare(a.date)).slice(0, 10);
           }
 
           async function earnings(w) {
-            if (!KEY || !w.ticker) return [];
+            if (!FINNHUB || !w.ticker) return [];
             const to = day(new Date(now.getTime() + 120 * 86400000));
-            const res = await fetch(`https://finnhub.io/api/v1/calendar/earnings?from=${day(now)}&to=${to}&symbol=${w.ticker}&token=${KEY}`);
+            const res = await fetch(`https://finnhub.io/api/v1/calendar/earnings?from=${day(now)}&to=${to}&symbol=${w.ticker}&token=${FINNHUB}`);
             if (!res.ok) throw new Error('finnhub ' + res.status);
             const j = await res.json();
             okSources++;
@@ -81,34 +85,97 @@ jobs:
             }));
           }
 
+          async function classify(batch) {
+            const items = batch.map((n) => ({ id: n.id, person_or_company: n.who, headline: n.title, outlet: n.source, published: n.date }));
+            const prompt = `Today is ${day(now)}. Below are news headlines about executives and companies.
+          Decide for each whether it reports an EXTERNAL ACTIVITY of the executive or company: an invited talk or keynote, conference or summit appearance, interview or TV/podcast appearance, panel, official hearing or testimony, or a product launch/unveil event.
+          NOT relevant: stock-price commentary, opinion pieces, social-media drama, lawsuits, general company news, analyst notes.
+          Use only what the headline says. Never guess: use null when something is not stated.
+          Return ONLY a JSON array, one object per input id, with keys:
+          id, relevant (boolean), kind (one of ${KINDS.join('|')}|other), host (who invited, organized or interviewed, e.g. "World Economic Forum" or "CNBC"; else null), topic (max 8 words, e.g. "AI and robotics"; else null), place (else null), event_date (YYYY-MM-DD only if the headline states or clearly implies a specific date; else null), confidence (high|medium|low).
+          Input:
+          ${JSON.stringify(items)}`;
+            const res = await fetch('https://api.anthropic.com/v1/messages', {
+              method: 'POST',
+              headers: { 'content-type': 'application/json', 'x-api-key': AIKEY, 'anthropic-version': '2023-06-01' },
+              body: JSON.stringify({ model: MODEL, max_tokens: 4000, messages: [{ role: 'user', content: prompt }] })
+            });
+            if (!res.ok) throw new Error('anthropic ' + res.status);
+            const j = await res.json();
+            const text = (j.content || []).map((c) => c.text || '').join('');
+            const m = text.match(/\[[\s\S]*\]/);
+            if (!m) throw new Error('no json');
+            return JSON.parse(m[0]);
+          }
+
+          const raw = [];
           const auto = [];
           for (const w of watch) {
-            for (const src of [news, earnings]) {
-              try { auto.push(...await src(w)); } catch (e) { console.log('skip', w.who, src.name, e.message); }
+            try { raw.push(...await rawNews(w)); } catch (e) { console.log('skip news', w.who, e.message); }
+            try { auto.push(...await earnings(w)); } catch (e) { console.log('skip earnings', w.who, e.message); }
+          }
+
+          const seenRaw = new Set();
+          const news = raw.filter((n) => !seenRaw.has(n.id) && seenRaw.add(n.id));
+
+          let aiUsed = false;
+          if (AIKEY) {
+            const todo = news.filter((n) => !cache[n.id]);
+            for (let i = 0; i < todo.length; i += 15) {
+              const batch = todo.slice(i, i + 15);
+              try {
+                const results = await classify(batch);
+                aiUsed = true;
+                for (const r of results) if (r && batch.some((b) => b.id === r.id)) cache[r.id] = { ...r, ts: day(now) };
+              } catch (e) { console.log('AI batch failed:', e.message); }
+            }
+          }
+
+          for (const n of news) {
+            const r = cache[n.id];
+            if (AIKEY && r) {
+              if (!r.relevant || r.confidence === 'low') continue;
+              const okDate = typeof r.event_date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(r.event_date);
+              auto.push({
+                id: n.id, who: n.who, company: n.company, date: okDate ? r.event_date : n.date, time: '',
+                type: KINDS.includes(r.kind) ? r.kind : 'news', title: n.title,
+                host: r.host || '', topic: r.topic || '', place: r.place || '',
+                status: okDate ? 'AI: date from article' : 'AI: reported ' + n.date, ai: true, url: n.url
+              });
+            } else if (!AIKEY || !r) {
+              auto.push({ id: n.id, who: n.who, company: n.company, date: n.date, time: '', type: kindByKeyword(n.title), title: n.title, status: n.source || 'news', url: n.url });
             }
           }
 
           if (okSources === 0) { console.log('No source worked; keeping current events.js'); process.exit(0); }
+
+          if (aiUsed) {
+            const keep = {};
+            for (const [k, v] of Object.entries(cache)) if (seenRaw.has(k) || (v.ts && v.ts >= oldest)) keep[k] = v;
+            fs.writeFileSync('ai-cache.json', JSON.stringify(keep, null, 1) + '\n');
+          }
 
           const seen = new Set();
           const all = [...manual, ...auto.filter((e) => e.date >= oldest)]
             .filter((e) => e && e.id && e.date && !seen.has(e.id) && seen.add(e.id))
             .sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
           fs.writeFileSync('events.js', '// Generated by the Update events workflow. Put hand-made events in events.manual.json\nwindow.EVENTS = ' + JSON.stringify(all, null, 1) + ';\n');
-          console.log('wrote', all.length, 'events');
+          console.log('wrote', all.length, 'events', aiUsed ? '(AI filtered)' : '');
           EOF
       - name: Fetch events
         env:
           FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node "$RUNNER_TEMP/update-events.mjs"
       - name: Commit and redeploy
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -n "$(git status --porcelain events.js)" ]; then
+          if [ -n "$(git status --porcelain events.js ai-cache.json)" ]; then
             git config user.name "events-bot"
             git config user.email "events-bot@users.noreply.github.com"
             git add events.js
+            [ -f ai-cache.json ] && git add ai-cache.json
             git commit -m "Update events"
             git push
             gh workflow run deploy.yml
