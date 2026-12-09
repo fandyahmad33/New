@@ -1,0 +1,356 @@
+name: Build APK
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.7"
+      - name: Accept Android SDK licenses
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+      - name: Assemble Android project
+        run: |
+          mkdir -p proj/app/src/main/java/com/ceocalendar proj/app/src/main/assets
+          cat > proj/settings.gradle.kts <<'EOF'
+          pluginManagement {
+              repositories { google(); mavenCentral(); gradlePluginPortal() }
+          }
+          dependencyResolutionManagement {
+              repositories { google(); mavenCentral() }
+          }
+          rootProject.name = "CeoCalendar"
+          include(":app")
+          EOF
+          cat > proj/build.gradle.kts <<'EOF'
+          plugins {
+              id("com.android.application") version "8.5.2" apply false
+              id("org.jetbrains.kotlin.android") version "1.9.24" apply false
+          }
+          EOF
+          cat > proj/gradle.properties <<'EOF'
+          org.gradle.jvmargs=-Xmx2g
+          android.nonTransitiveRClass=true
+          EOF
+          cat > proj/app/build.gradle.kts <<'EOF'
+          plugins {
+              id("com.android.application")
+              id("org.jetbrains.kotlin.android")
+          }
+
+          android {
+              namespace = "com.ceocalendar"
+              compileSdk = 34
+              defaultConfig {
+                  applicationId = "com.ceocalendar"
+                  minSdk = 24
+                  targetSdk = 34
+                  versionCode = 1
+                  versionName = "1.0"
+              }
+              compileOptions {
+                  sourceCompatibility = JavaVersion.VERSION_17
+                  targetCompatibility = JavaVersion.VERSION_17
+              }
+              kotlinOptions { jvmTarget = "17" }
+          }
+          EOF
+          cat > proj/app/src/main/AndroidManifest.xml <<'EOF'
+          <?xml version="1.0" encoding="utf-8"?>
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+              <uses-permission android:name="android.permission.INTERNET" />
+              <application
+                  android:label="CEO Calendar"
+                  android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+                  <activity
+                      android:name=".MainActivity"
+                      android:exported="true">
+                      <intent-filter>
+                          <action android:name="android.intent.action.MAIN" />
+                          <category android:name="android.intent.category.LAUNCHER" />
+                      </intent-filter>
+                  </activity>
+              </application>
+          </manifest>
+          EOF
+          cat > proj/app/src/main/java/com/ceocalendar/MainActivity.kt <<'EOF'
+          package com.ceocalendar
+
+          import android.app.Activity
+          import android.content.Intent
+          import android.net.Uri
+          import android.os.Bundle
+          import android.webkit.WebResourceRequest
+          import android.webkit.WebView
+          import android.webkit.WebViewClient
+
+          class MainActivity : Activity() {
+              private lateinit var web: WebView
+
+              override fun onCreate(savedInstanceState: Bundle?) {
+                  super.onCreate(savedInstanceState)
+                  web = WebView(this)
+                  setContentView(web)
+                  web.settings.javaScriptEnabled = true
+                  web.settings.domStorageEnabled = true
+                  web.webViewClient = object : WebViewClient() {
+                      override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
+                          val url = request.url
+                          if (url.scheme == "https" || url.scheme == "http") {
+                              startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url.toString())))
+                              return true
+                          }
+                          return false
+                      }
+                  }
+                  web.loadUrl("file:///android_asset/index.html")
+              }
+
+              @Deprecated("Deprecated in Java")
+              override fun onBackPressed() {
+                  if (web.canGoBack()) web.goBack() else super.onBackPressed()
+              }
+          }
+          EOF
+          cat > proj/app/src/main/assets/index.html <<'EOF'
+          <!doctype html>
+          <html lang="en">
+          <head>
+            <meta charset="UTF-8" />
+            <meta name="viewport" content="width=device-width, initial-scale=1" />
+            <link rel="stylesheet" href="style.css" />
+            <title>CEO &amp; Company Calendar</title>
+          </head>
+          <body>
+            <div id="toasts"></div>
+            <header>
+              <h1>CEO &amp; Company Calendar</h1>
+              <span id="live">connecting…</span>
+            </header>
+            <section id="chips" aria-label="Follow people and companies"></section>
+            <nav>
+              <button id="prev" aria-label="Previous month">‹</button>
+              <h2 id="month"></h2>
+              <button id="next" aria-label="Next month">›</button>
+              <button id="today">Today</button>
+            </nav>
+            <main>
+              <div id="grid"></div>
+              <aside><h3 id="listTitle"></h3><div id="list"></div></aside>
+            </main>
+            <script src="config.js"></script>
+            <script src="app.js"></script>
+          </body>
+          </html>
+          EOF
+          cat > proj/app/src/main/assets/style.css <<'EOF'
+          :root { color-scheme: light dark; --bg:#fff; --fg:#1a1a1a; --mut:#6b7280; --line:#e5e7eb; --acc:#2563eb; --card:#f8fafc; }
+          @media (prefers-color-scheme: dark) { :root { --bg:#111418; --fg:#e8e8e8; --mut:#9aa3af; --line:#2a2f37; --card:#1a1f26; } }
+          * { box-sizing: border-box; }
+          body { margin:0; padding:16px; font:15px/1.4 system-ui,sans-serif; background:var(--bg); color:var(--fg); max-width:1100px; margin-inline:auto; }
+          header { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+          h1 { font-size:1.4rem; margin:0; } h2 { font-size:1.1rem; margin:0; flex:1; text-align:center; } h3 { margin:0 0 8px; }
+          #live { font-size:.8rem; color:var(--mut); } #live.ok::before { content:'● '; color:#16a34a; } #live.bad::before { content:'● '; color:#dc2626; }
+          #chips { display:flex; flex-wrap:wrap; gap:6px; margin:12px 0; }
+          .chip,nav button { border:1px solid var(--line); background:var(--card); color:var(--fg); border-radius:999px; padding:4px 12px; cursor:pointer; font:inherit; }
+          .chip.on { background:var(--acc); border-color:var(--acc); color:#fff; }
+          nav { display:flex; align-items:center; gap:8px; margin-bottom:8px; }
+          main { display:grid; grid-template-columns:1fr 300px; gap:16px; }
+          @media (max-width:800px) { main { grid-template-columns:1fr; } }
+          #grid { display:grid; grid-template-columns:repeat(7,1fr); gap:2px; }
+          .dow { text-align:center; font-size:.75rem; color:var(--mut); padding:4px 0; }
+          .cell { min-height:84px; border:1px solid var(--line); border-radius:6px; padding:3px; cursor:pointer; overflow:hidden; }
+          .cell.empty { border:0; cursor:default; } .cell.today { border-color:var(--acc); } .cell.sel { background:var(--card); outline:2px solid var(--acc); }
+          .num { font-size:.75rem; color:var(--mut); display:block; }
+          .pill { display:block; font-size:.7rem; padding:1px 4px; margin-top:2px; border-radius:4px; background:#64748b; color:#fff; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+          .pill.talk { background:#2563eb; } .pill.tv { background:#9333ea; } .pill.launch { background:#ea580c; }
+          .more { font-size:.7rem; color:var(--mut); }
+          .ev { background:var(--card); border:1px solid var(--line); border-left:4px solid #64748b; border-radius:6px; padding:8px 10px; margin-bottom:8px; }
+          .ev.talk { border-left-color:#2563eb; } .ev.tv { border-left-color:#9333ea; } .ev.launch { border-left-color:#ea580c; }
+          .muted { color:var(--mut); font-size:.85rem; } .tag { background:var(--line); border-radius:4px; padding:0 6px; margin-left:4px; font-size:.75rem; }
+          #toasts { position:fixed; top:12px; right:12px; display:flex; flex-direction:column; gap:8px; z-index:10; }
+          .toast { background:var(--acc); color:#fff; padding:10px 14px; border-radius:8px; box-shadow:0 4px 12px #0004; max-width:320px; }
+          a { color:var(--acc); }
+          EOF
+          cat > proj/app/src/main/assets/app.js <<'EOF'
+          const POLL_MS = 30000;
+          const $ = (s) => document.querySelector(s);
+          const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+          const pad = (n) => String(n).padStart(2, '0');
+          const key = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+
+          let events = [];
+          let snapshot = null; // id -> JSON string, used to detect new/changed events
+          let view = new Date(); view.setDate(1);
+          let selected = null;
+          let follows = new Set(read());
+
+          function read() { try { return JSON.parse(localStorage.getItem('follows') || '[]'); } catch { return []; } }
+          function save() { try { localStorage.setItem('follows', JSON.stringify([...follows])); } catch { /* ignore */ } }
+
+          function visible() {
+            return events.filter((e) => follows.size === 0 || follows.has(e.who) || follows.has(e.company));
+          }
+
+          function toast(msg) {
+            const t = document.createElement('div');
+            t.className = 'toast';
+            t.textContent = msg;
+            $('#toasts').appendChild(t);
+            setTimeout(() => t.remove(), 8000);
+          }
+
+          // Loads an events script by injecting a <script> tag (works from file://, a zip, the APK or a web host).
+          function inject(src) {
+            return new Promise((resolve, reject) => {
+              const el = document.createElement('script');
+              el.src = src;
+              el.onload = () => { el.remove(); resolve(); };
+              el.onerror = () => { el.remove(); reject(new Error('load failed')); };
+              document.head.appendChild(el);
+            });
+          }
+
+          async function loadEvents() {
+            const t = `?t=${Date.now()}`;
+            for (const u of [window.REMOTE_EVENTS_URL, 'events.js'].filter(Boolean)) {
+              try {
+                window.EVENTS = undefined;
+                await inject(u + t);
+                if (Array.isArray(window.EVENTS)) return window.EVENTS;
+              } catch { /* try next source */ }
+            }
+            throw new Error('no events');
+          }
+
+          async function poll() {
+            try {
+              events = await loadEvents();
+              const next = new Map(events.map((e) => [e.id, JSON.stringify(e)]));
+              if (snapshot) {
+                for (const e of events) {
+                  if (follows.size && !follows.has(e.who) && !follows.has(e.company)) continue;
+                  if (!snapshot.has(e.id)) toast(`New: ${e.title} (${e.who}, ${e.date})`);
+                  else if (snapshot.get(e.id) !== next.get(e.id)) toast(`Updated: ${e.title} (${e.who}, ${e.date})`);
+                }
+              }
+              snapshot = next;
+              $('#live').textContent = `live · checked ${new Date().toLocaleTimeString()}`;
+              $('#live').className = 'ok';
+            } catch {
+              $('#live').textContent = 'offline · retrying';
+              $('#live').className = 'bad';
+            }
+            render();
+          }
+
+          function render() {
+            renderChips();
+            renderGrid();
+            renderList();
+          }
+
+          function renderChips() {
+            const names = [...new Set(events.flatMap((e) => [e.who, e.company]).filter(Boolean))].sort();
+            $('#chips').innerHTML = names
+              .map((n) => `<button class="chip ${follows.has(n) ? 'on' : ''}" data-n="${esc(n)}">${follows.has(n) ? '✓ ' : '+ '}${esc(n)}</button>`)
+              .join('') || '<span class="muted">No events yet</span>';
+          }
+
+          function renderGrid() {
+            const y = view.getFullYear(), m = view.getMonth();
+            $('#month').textContent = view.toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
+            const first = new Date(y, m, 1).getDay();
+            const days = new Date(y, m + 1, 0).getDate();
+            const byDay = {};
+            for (const e of visible()) (byDay[e.date] ||= []).push(e);
+            const today = key(new Date());
+            let html = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map((d) => `<div class="dow">${d}</div>`).join('');
+            for (let i = 0; i < first; i++) html += '<div class="cell empty"></div>';
+            for (let d = 1; d <= days; d++) {
+              const k = `${y}-${pad(m + 1)}-${pad(d)}`;
+              const evs = byDay[k] || [];
+              html += `<div class="cell ${k === today ? 'today' : ''} ${k === selected ? 'sel' : ''}" data-d="${k}">
+                <span class="num">${d}</span>
+                ${evs.slice(0, 3).map((e) => `<span class="pill ${esc(e.type)}">${esc(e.title)}</span>`).join('')}
+                ${evs.length > 3 ? `<span class="more">+${evs.length - 3} more</span>` : ''}
+              </div>`;
+            }
+            $('#grid').innerHTML = html;
+          }
+
+          function renderList() {
+            const today = key(new Date());
+            const list = visible().filter((e) => (selected ? e.date === selected : e.date >= today))
+              .sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
+            $('#listTitle').textContent = selected ? `Events on ${selected}` : 'Upcoming events';
+            $('#list').innerHTML = list.map((e) => `
+              <article class="ev ${esc(e.type)}">
+                <b>${esc(e.title)}</b>
+                <div>${esc(e.who)}${e.company && e.company !== e.who ? ' · ' + esc(e.company) : ''}</div>
+                <div class="muted">${esc(e.date)} ${esc(e.time || '')} · ${esc(e.type)}
+                  ${e.status === 'example' ? '<span class="tag">example</span>' : e.status ? `<span class="tag">${esc(e.status)}</span>` : ''}</div>
+                ${/^https:\/\//.test(e.url || '') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">Source</a>` : ''}
+              </article>`).join('') || '<p class="muted">Nothing here.</p>';
+          }
+
+          $('#chips').addEventListener('click', (ev) => {
+            const n = ev.target.closest('.chip')?.dataset.n;
+            if (!n) return;
+            follows.has(n) ? follows.delete(n) : follows.add(n);
+            save(); render();
+          });
+          $('#grid').addEventListener('click', (ev) => {
+            const d = ev.target.closest('.cell')?.dataset.d;
+            if (!d) return;
+            selected = selected === d ? null : d;
+            render();
+          });
+          $('#prev').onclick = () => { view.setMonth(view.getMonth() - 1); render(); };
+          $('#next').onclick = () => { view.setMonth(view.getMonth() + 1); render(); };
+          $('#today').onclick = () => { view = new Date(); view.setDate(1); selected = null; render(); };
+
+          poll();
+          setInterval(poll, POLL_MS);
+          EOF
+          cat > proj/app/src/main/assets/config.js <<'EOF'
+          // Where the app (APK) fetches live events from. Edit events.js in your repo and
+          // GitHub Pages republishes it; the app picks it up within ~30 seconds.
+          // If this is unreachable (offline), the app falls back to its bundled events.js.
+          window.REMOTE_EVENTS_URL = "https://fandyahmad33.github.io/New/events.js";
+          EOF
+          if [ -f events.js ]; then cp events.js proj/app/src/main/assets/events.js; else
+          cat > proj/app/src/main/assets/events.js <<'EOF'
+          // Edit this file to add or change events. Open pages re-read it every 30 seconds.
+          window.EVENTS = [
+            { id: "musk-talk-1220", who: "Elon Musk", company: "Tesla", date: "2026-12-20", time: "10:00", type: "talk", title: "Business talk", status: "example", url: "" },
+            { id: "musk-tv-1227", who: "Elon Musk", company: "Tesla", date: "2026-12-27", time: "20:00", type: "tv", title: "TV talk show appearance", status: "example", url: "" },
+            { id: "tesla-launch-1229", who: "Tesla", company: "Tesla", date: "2026-12-29", time: "09:00", type: "launch", title: "New product launch", status: "example", url: "" }
+          ];
+          EOF
+          fi
+          ls -R proj/app/src/main/assets
+      - name: Build debug APK
+        working-directory: proj
+        run: gradle assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ceo-calendar-apk
+          path: proj/app/build/outputs/apk/debug/app-debug.apk
+      - name: Publish APK as a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp proj/app/build/outputs/apk/debug/app-debug.apk ceo-calendar.apk
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest ceo-calendar.apk --title "Latest APK" --notes "Debug build of CEO Calendar"
