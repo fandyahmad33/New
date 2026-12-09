@@ -1,0 +1,115 @@
+name: Update events
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Write updater script
+        run: |
+          cat > "$RUNNER_TEMP/update-events.mjs" <<'EOF'
+          // Builds events.js from live sources. Hand-made events go in events.manual.json.
+          import fs from 'node:fs';
+          import crypto from 'node:crypto';
+
+          const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
+          const watch = read('watchlist.json', [
+            { who: 'Elon Musk', company: 'Tesla' },
+            { who: 'Tesla', company: 'Tesla', ticker: 'TSLA' },
+            { who: 'Jensen Huang', company: 'NVIDIA' },
+            { who: 'NVIDIA', company: 'NVIDIA', ticker: 'NVDA' }
+          ]);
+          const manual = read('events.manual.json', []);
+          const KEY = process.env.FINNHUB_KEY || '';
+          const day = (d) => d.toISOString().slice(0, 10);
+          const now = new Date();
+          const oldest = day(new Date(now.getTime() - 30 * 86400000));
+          const decode = (s) => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').trim();
+          const tag = (x, t) => { const m = x.match(new RegExp('<' + t + '[^>]*>([\\s\\S]*?)</' + t + '>')); return m ? decode(m[1]) : ''; };
+          const kind = (t) => /earnings|quarterly results|financial results/i.test(t) ? 'earnings'
+            : /launch|unveil|reveal|keynote|announces|event|presents/i.test(t) ? 'launch'
+            : /interview|talk|speak|speech|conference|summit|podcast|testif|panel|show/i.test(t) ? 'talk' : 'news';
+
+          let okSources = 0;
+
+          async function news(w) {
+            const key = w.match || w.who.split(' ').pop();
+            const q = w.query || `"${w.who}" (keynote OR interview OR launch OR event OR announces OR earnings) when:14d`;
+            const res = await fetch('https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=' + encodeURIComponent(q), { headers: { 'User-Agent': 'Mozilla/5.0' } });
+            if (!res.ok) throw new Error('news ' + res.status);
+            const xml = await res.text();
+            okSources++;
+            const out = [];
+            for (const m of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+              const it = m[1];
+              let title = tag(it, 'title');
+              const link = tag(it, 'link');
+              const pub = new Date(tag(it, 'pubDate'));
+              const source = tag(it, 'source');
+              if (!title || isNaN(pub)) continue;
+              if (!new RegExp(key, 'i').test(title)) continue;
+              if (source && title.endsWith(' - ' + source)) title = title.slice(0, -(source.length + 3));
+              out.push({
+                id: 'news-' + crypto.createHash('sha1').update(link || title).digest('hex').slice(0, 12),
+                who: w.who, company: w.company || w.who, date: day(pub), time: '',
+                type: kind(title), title, status: source || 'news', url: /^https:\/\//.test(link) ? link : ''
+              });
+            }
+            return out.sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
+          }
+
+          async function earnings(w) {
+            if (!KEY || !w.ticker) return [];
+            const to = day(new Date(now.getTime() + 120 * 86400000));
+            const res = await fetch(`https://finnhub.io/api/v1/calendar/earnings?from=${day(now)}&to=${to}&symbol=${w.ticker}&token=${KEY}`);
+            if (!res.ok) throw new Error('finnhub ' + res.status);
+            const j = await res.json();
+            okSources++;
+            return (j.earningsCalendar || []).map((e) => ({
+              id: `earn-${e.symbol}-${e.date}`, who: w.who, company: w.company || w.who, date: e.date,
+              time: e.hour === 'bmo' ? 'before open' : e.hour === 'amc' ? 'after close' : '',
+              type: 'earnings', title: `${e.symbol} earnings report`, status: 'scheduled', url: ''
+            }));
+          }
+
+          const auto = [];
+          for (const w of watch) {
+            for (const src of [news, earnings]) {
+              try { auto.push(...await src(w)); } catch (e) { console.log('skip', w.who, src.name, e.message); }
+            }
+          }
+
+          if (okSources === 0) { console.log('No source worked; keeping current events.js'); process.exit(0); }
+
+          const seen = new Set();
+          const all = [...manual, ...auto.filter((e) => e.date >= oldest)]
+            .filter((e) => e && e.id && e.date && !seen.has(e.id) && seen.add(e.id))
+            .sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
+          fs.writeFileSync('events.js', '// Generated by the Update events workflow. Put hand-made events in events.manual.json\nwindow.EVENTS = ' + JSON.stringify(all, null, 1) + ';\n');
+          console.log('wrote', all.length, 'events');
+          EOF
+      - name: Fetch events
+        env:
+          FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
+        run: node "$RUNNER_TEMP/update-events.mjs"
+      - name: Commit and redeploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$(git status --porcelain events.js)" ]; then
+            git config user.name "events-bot"
+            git config user.email "events-bot@users.noreply.github.com"
+            git add events.js
+            git commit -m "Update events"
+            git push
+            gh workflow run deploy.yml
+          fi
