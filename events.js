@@ -45,17 +45,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcWxoenN0eDZ4QzYwdlVuX1BOcW9Ednc0MnplY0FtTFc0QUVCSHpta1ZlYmN6UnJQZXdtMHEwQklacHRxU3BZdnVVQUEydkVBR1I1NTBTWVdrSUxtOFhYc2FvRnM3QU5SRGJQMFpQenRLc0xBR2E3dEFsQ0xJeDZtSGZJSjBvMUhpcVpjZTJJZlNycGE3eVpjZ0tKcHROSFRiWlEzWlBROUE3T2hMbEJoMk4tcTVGZzhFYnRDYnQ3RDVpbDlVVTc4N0EyNzI?oc=5"
  },
  {
-  "id": "news-7a4b7f6128dc",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-07",
-  "time": "",
-  "type": "news",
-  "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation",
-  "status": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5"
- },
- {
   "id": "news-87c6a7d6b597",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -67,70 +56,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORHFWZ3h5b2hERmlVZWNNSVJIellQWmFCTXdDUDZnQzUxcWJBUEwtUDNxMGl3bVNyZlY3aFhUeTBhd21JOFlTYTVxbF9KNlFwcHllbFR0UXZwNnpMbU9KVUVESXRiMlZFOUdpQnJ6SXZoMldLY193RXJrSEpERExBT1lXd09DSWlneEFSRG1wWHV3QTk4eW9fWQ?oc=5"
  },
  {
-  "id": "news-b9c94050066f",
-  "who": "NVIDIA",
+  "id": "news-7a4b7f6128dc",
+  "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-07",
-  "time": "",
-  "type": "talk",
-  "title": "Takeaways from Nvidia general counsel Tim Teter's House interview",
-  "status": "CBS News",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWhmUlhVekxSdU5uUzAtUFZEaWhQdFdPNVc1YVZIS084cDctVUxhWjAxVGR0eU1CcVlmaF93TkhvWWhaajVuaWMwRWVwaU5DS0RxYXpxSFhWUzJmUDRBZzlqREl4LTlWX0NQUGxUY0tJelJCTE9CRXpiREdPRWtNbGxXQUtkTjJSS3RmWWRjWDFDLUpJSnNYMHpkQThQaTA?oc=5"
- },
- {
-  "id": "news-45d41a584388",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-07",
-  "time": "",
-  "type": "talk",
-  "title": "Nvidia lawyer's closed-door interview transcript released",
-  "status": "CBS News",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQzVyS2o3TGlqUWN2Y0VHMHBMSkV5b2NqczdLcXMxNWdIZ19WRXBjcnkyMWZjTEs3WEo0bHVqQ1YyWmwtWXFudlJvX0xZbTJfa1pzRzFqb0ExUUY1OUdmNmtyMVpiWmg5bnRsZUFBZXFZOWNpelQ5dVJhOXZIZWUzQXpnSEpaaGJFOGRGNkJRY2M?oc=5"
- },
- {
-  "id": "news-b27efd41ea0a",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-08",
   "time": "",
   "type": "news",
-  "title": "Obama recounts 2015 warning from Musk on AI",
-  "status": "The Hill",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRy1mNS1JNGZaN1RwVUd5UmdxZ3NMNDY5NnE0VTY5aGozWEJYTlBRRFpxd0x5Vmo2RGlFMzdZN08wNjdkOFZJdFl6VjVtODhIV1FONlR3V2RUUHNxOF8zcUN3VlNmVVU3N1dqZVlSR2wtY1dWMWVNOWxNUldaQ09fN1ZnOXI?oc=5"
- },
- {
-  "id": "news-eaa71c3c1aa6",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-08",
-  "time": "",
-  "type": "talk",
-  "title": "Elon Musk's latest interview releases major predictions: The AI singularity has arrived, and SpaceX is poised for a manned lunar landing in 2028.",
-  "status": "Moomoo",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaXBHRjllU0d5VmRDU0FIeTZIaWdPajY2RXRhLVFsWHFLS2JqVlcwdF9EOGdBb2tmT1V6R2lrbFpkOXR4VzBUMy1PbHdsRlRjY2Z3NjhSRlN5NkFZTlZfY3FQNlItZF9RbUcxaU1PQURsNWRmd2o3a3ZkLTdHclpIQTctcThKaXB3dUZVWHZYZXNSV1J4UGFTOTJfOWhYWk1WTG1aY1BrandiUQ?oc=5"
- },
- {
-  "id": "news-6c52735120dd",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-08",
-  "time": "",
-  "type": "talk",
-  "title": "Lewis Hamilton hits back at Elon Musk: I will continue to speak up",
-  "status": "The Telegraph",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMzd6alhCU0FpYjBNbFNjQmdmRnRWOFYwZk5EYWRFdWEwR2txbHFsdEY1eTg4S1pJdnF1R1drcnpKd3NHNjNsV0h6RjlBak5mRnd1eHZNRXBray1LY3llWVF6anlIOVR3YVo4dDU4aWpGZEg0NjhLSm9Qc2RiR3hkWXF2QVJGMXZndVZXSUwwYlA?oc=5"
- },
- {
-  "id": "news-a3be1f5b517b",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-08",
-  "time": "",
-  "type": "talk",
-  "title": "Lewis Hamilton says he will keep speaking up after Elon Musk branded him a 'hypocrite'",
-  "status": "BBC",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94UFVBNXIyclZoSUR0YWZaVXBrb21fS1Q3MGhENjNNc3BZVHNCd3M2SGgtM2ZKVlBGT0ZUU3RaRnBlX3oxY1psa0s4TVp2RURqM1lZSjRpWExJb0pScGpraXgyMlVIMVA1?oc=5"
+  "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation",
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5"
  },
  {
   "id": "news-ddc05d958370",
@@ -155,70 +89,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUk9vOG1aUVpadGtpMFdiLWhEdHpLRWpCamFPTzc0dWMzS0gyTFNVb2ZVSUFkRUtmT0F3R3lpS0txQnRBTVp3VlNMR01QZmNrT3kyOXdfMUFtWUtlTkgwa0pNdm5Ga2NmLWVKTzc0OUdzbEgwZGlWRmFLWWJhZk9wamZZb3BYYklyby1ob1NmTVdQRXZxUmRRLWNaWndHV0U?oc=5"
  },
  {
-  "id": "news-46ddcd54a0ff",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-08",
-  "time": "",
-  "type": "news",
-  "title": "Tesla Loses Its SpaceX Merger Premium—Can the Stock Stand on Its Own?",
-  "status": "TradingView",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ01aUV95ajU3WkEtYVZDSzhRdlY0SXFKaEN5NWx5VW16WTlyZkNyUEExTlRLa3FCZnA1eS05MG9yS1FZVDN6OVhZcm5tbTJPU2JRZG9JNkZvZmU4djdHcE5QaFNjT281QjJkUkhfbm9KM1FXTm5zQVBmUlFfLUhiVHNHNEMwWWFsQVpYRE05eHpaMTVhWmQ0TWlYM3BrVjRtcDhmNnBIV1hqOHI2YnpXcXp6RnpGcm1VOEZMNWhCOW4wUGhvVjU5ZQ?oc=5"
- },
- {
-  "id": "news-d9f2d34a3b0e",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-08",
-  "time": "",
-  "type": "news",
-  "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
-  "status": "TradingView",
-  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU3c2Rkd5R3k0NHM0SnZfVDJsWmFQS3l2YWlVY3lfaEc1cGR1Y2FQbmVVenVxWmFQZjctQTJmdUtvaGJnU3hmdFV0dkdIRGdfWVhBWXdTa0JIQ0RoTkhxY3hheHcwcktXVUpWUVVRT19WcXhvbDJXNEwwVno0SnR0X0h4M1g0OFlJTE1pMm01U2c2MDZCZE9jQVkwZGxKQlpFTmNHQ0lMU05CemZ6WGRjSlRUTUQ5eW5tRzVPWTRFckVTSWhpdG4wT00xT2JOeHFROGk5RHAxajRqNnZMWVRXdVQ2TUxtVUFtbkE?oc=5"
- },
- {
-  "id": "news-549d1c8434a6",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-08",
-  "time": "",
-  "type": "launch",
-  "title": "Tesla invites guests to Cybercab launch event in Miami on Dec 10, Sawyer Merritt reports",
-  "status": "Digg",
-  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8tcXNTSnpjbmg5OEREWG9uZ1JnNEstcDZQNmU2SWxqcENQcFVSRUNpWXM4Y2wwWi1PV1lMdG1IVUE0eWVZ?oc=5"
- },
- {
-  "id": "news-2163f9e8f063",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-08",
-  "time": "",
-  "type": "talk",
-  "title": "Merger talks over; Tesla bets on its bipedal humanoid puppet as 'the future'",
-  "status": "Boing Boing",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON1dVcTNCQ1RhVzFlbUxNSUZxNjQwZU9jU3FsLVpYb3lYYmpKSm8xRWZLTm56Uzl2NHZDVmZ1VXJqYS1hdEd5RmVPNU05TmRIUlBtVV8wZWZsTl9sdnlCenFDX3AzR1dqejlyRms3a3VUQnZEYXFpSTJfcTkyeHdBaTVPd9IBiAFBVV95cUxQeVh3RS1vYnhDYnlKZXF4ZlFoSTdFN1lISm80VXk4TFEybmU3Nzd0eC1BOVNqdWJJSWhWTlc1ZHgzVHhsUzVDRTlqay1zdC1YckYzQlR3TUVZUzFBbjgxelFXa3k5Nk9qM0xjR29aanhsTE5qZHVJazZEaS0xTUE5WE01Mm5US05n?oc=5"
- },
- {
-  "id": "news-5c2f5584c20e",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-08",
-  "time": "",
-  "type": "news",
-  "title": "Tesla Doubles Miami Robotaxi Zone to 125 Sq Mi, Still Short of Waymo",
-  "status": "EVXL.co",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUll6bXR5TnFvMnJ1cUdaV1NWXzZWYW5Tb1lCaE9fd1RYbzR2WHFiZmcyTkw5cTgwdzZUT2NQNGtrNkx1TDd2aWVlWTJrX0w3MDc1OE1DeU1HSkRUVFpvYmxnc2ttdHFnVmoxTUt5NWpzWGlRN0JYM3JOT1kyMkJXaVFuUkNPRnl3Znc?oc=5"
- },
- {
-  "id": "news-7e498653eb9e",
+  "id": "news-8c05dee20518",
   "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-08",
   "time": "",
-  "type": "talk",
-  "title": "Nvidia’s top lawyer appeared to contradict Jensen Huang in congressional interview",
-  "status": "The Washington Post",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEZYb2ZobzUwRDUtb2pwSGhuOGNocXNJUWVkZVBSZF9tNFhWajZaUzNfUXJsbUJ2amgzWlFBaXRQd1ZXcEpORVpvQkpYZ2FWbEJZWnE1d1hMeDBBRi1wbEwzNHJkcEpZNXZRaVF2Z0FBYWZsb3JGeHBEYnZvcUZsZm55M21pTDY5cjBGM3RkR3VBNnNVRzl6VDVEdUNUYTlIbWNhbE5wcUQ0LTUzcWs0QnBlMG9fWEQtMFFZUG5UWi0xX1E0ZlFaOQ?oc=5"
+  "type": "news",
+  "title": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS0tMNzRJdnBvRVRwS3o3NUFFRTNLRnFSLUhrell2dV83Q1ROdG5pUm96QnpnZWZ2ZlduZVVJOWs0WVh3cUdTY0xIN21mRG41SUlyNUtybzBpb2lKTjRoRGM1VHdqSVdGeXE1NUtKSGp5UUpGbUlyandhNTFvWVhQQl82WDNrOWpxRlBlMUpRUjY5WDYtOEtTTnU1SnVnSy1McDQ5UjJ5ZjQ1T1J2WlpwSVlR?oc=5"
  },
  {
   "id": "news-e2ad00093873",
@@ -232,17 +111,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbEpvSXBMX3A2cFJ2RzZBV0VLNVdpdGhZdVNsQWR3UTJqdW5QSUdUUF9OeTJkNEN2X3RGZUx6YURoTkJNMnBhV1FkRklhMUE2V055SEx4cnNmM3ZYaTUwcGk0aWhhRW5lUVVkbVdjczd6Ty1xV0pyejRSeUNVelJSMGJYV1VUckhPLVJjV0c5R1NwYlRKMnJCZmxxSQ?oc=5"
  },
  {
-  "id": "news-adf60608d755",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-08",
-  "time": "",
-  "type": "talk",
-  "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
-  "status": "ABC News - Breaking News, Latest News and Videos",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmRQZW5pQjNlMTExQUN4OUo0TDJlQWhmX3I1SFhZVlZucmJKZUVRZV9VUnpTWlBVdFRJX0ZDd1NCLWpwMjA0MHI1bzBfdkJVRFJpWHVTZkI3WFJvaVBHX3lCM240WEIxVW1ZMVI2cUJSYkxUVWwxZ2otdFRjbWpWXzJMQm5hUGR6dl9EeE1UZlJCSVhsZl9CUkc4UUx4VGZoamhDeHdHZVTSAa4BQVVfeXFMT0hFaUNSOWY2SXFwYjlXSWNBVlZQemJvQ3RsVllWV04yQ3Q0bkRtQXBwRzNVbnFaZVRvVUJacXh5TjkzZUExSEticVRCSXhZTFZ4QjVfWDV1cEZxNFBwMTBweHNwWmpIVVd2eXRDZ045OWtQRnprYWFxT01KTmVTajZGQU5OdGFEMTJGY29aNG9FLW9MeTAyc1laeHhaWi1TV2RNZmRLNU82UFdURFNR?oc=5"
- },
- {
   "id": "news-29f4071f7b35",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -254,26 +122,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOTjBTeGxROV95NVRjdGZiUjBpalJ6dXRHWTVsTWhhek4zMDduN1dsOWhONWFsMWRiRGJISkJ6aEF5VTNFQUplVmUwRG1fYUVoUXRRQWRnUVg3UFJTUF9uVGhQX1lSQWxaenkyX3IyMjZsY3k0ajR5eEdYUlpjcGM?oc=5"
  },
  {
-  "id": "news-c4fc1b74c4b5",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-08",
-  "time": "",
-  "type": "news",
-  "title": "Kazakhstan's Freedom Holding says chip deal with Nvidia on track",
-  "status": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONlNVOVFMdlY4cHNDWFgwM0l0dFN5ZEUteGVzRmNLMHFmU3ZUWUtKT1VsZ3p6U3VpMi0zRlhBWmltNzQ3NkZheVh3SjVaNElWWWg1Wjc2c2R3REFLNXNvU2JscTg4OTBSWkcwMUlHVUtienYxN3p0X3ZvaGxEMDNhVjZtLUFfd1JCRkFWSkhyYVdaRHlRT2cwNGd0R19KeWIyYWhmaWNqQW9NMUE2THdkTWU5aXZXQQ?oc=5"
- },
- {
-  "id": "news-b2e2e9e22fae",
+  "id": "news-2b11194e7ef6",
   "who": "NVIDIA",
   "company": "NVIDIA",
   "date": "2026-12-08",
   "time": "",
   "type": "talk",
-  "title": "NVIDIA CEO to testify again",
-  "status": "KTVN",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaE9wR08xaXpyc0hEQ3JVNUZrSi1wcVhheTZPbGd0M0I5NURQZzJSd0xYbG5WTllkcjFBYVZEUm9BcERwUC04c3cyd1RkdExIcDJmT2tNZHo4TkJGcURqNVBjcU9vSlYyay1LRmJ3bnR2NFlfOF92TjJ6VjhfOTRIWHhndXJxbHlJTzNMc2laWUlQdUNaVkJlcHNvOElKYzBRNm04ZVZ6UHF6VTlyLTBMQw?oc=5"
+  "title": "Nvidia CEO Jensen Huang will face another congressional panel as lawmakers press security concerns",
+  "status": "TelegraphHerald.com",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTU9PTFBjZVVQcXRqWVl6Y2VKYzZoTUNiWGF5SzRGSjlOMXV5bDNOWTlxdThNOEZORVA2S1BzRHRiZnJzUk1RY2tfZzE2SkoyN1Fhb0NYZWkzNlliUGFPTXotVGpKN3NPTk96SEJ1alU0ejJ2dm1hQm50anIzNVpIeEJWOVBZN1RfZElYZ2wza243QUZwNTlGUw?oc=5"
  },
  {
   "id": "news-77d0168d8fc9",
@@ -294,7 +151,7 @@ window.EVENTS = [
   "time": "",
   "type": "news",
   "title": "Elon Musk Experiences Rare Back-to-Back Setbacks",
-  "status": "Bloomberg",
+  "status": "Bloomberg.com",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWlNtSl9za3loaVAzTmI1UExfMF9RNXNIRGtNYWJXODA5LTRTWHpYYWRwZU9FT1doN0lrRGtxbWQyR3BkcTFPaFNfaG1jcVdlM01lbDJmeC1HWlBQQTlVeWhTQ2lFcG9heEZXcVVVc3kwWWtLX00zbEx3NGUzMnoxRU5DZloydzNTV21nbWpnMW5PV0hiMHpFTHJpc3Utd0UtQlJEVGdIUTZoZ2g2T0J5UGpjSVpaQkZ5R1VxRXFR?oc=5"
  },
  {
@@ -304,7 +161,7 @@ window.EVENTS = [
   "date": "2026-12-09",
   "time": "",
   "type": "news",
-  "title": "Elon Musk's father claims he brokered Starlink access for Hamas in Gaza",
+  "title": "Elon Musk agreed to grant Hamas Starlink access for humanitarian purposes, his father claims",
   "status": "The Jerusalem Post",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00TDBvUXJiR09qaDluVmNVOGc1dWxaamJFQUFhTnEzeEd1R0o5RVdpM1JGQVlaeXlkNkNQRkpSQU9WMTRNaVVtbENOMGNSZjhZT1Qxc2ZzV3hkenFENHNR?oc=5"
  },
@@ -315,9 +172,31 @@ window.EVENTS = [
   "date": "2026-12-09",
   "time": "",
   "type": "news",
-  "title": "Is Elon Musk the most hated man on Earth? He is certainly the unfunniest | First Dog on the Moon",
+  "title": "Is Elon Musk the most hated man on Earth? He is certainly the unfunniest",
   "status": "The Guardian",
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnFSV1ZrOEVhTGdIZ09zOTl3ZTluNm5MLWFGeUhCbV9YRzNzVjZZaS0ybkNsNTdsRWRPeU5kY1BybnE3V0U2WWtHcmhrTzNSaDNjOWtqNGJTUlBOZ3NtbHJEMTNVTGc0QlRheFhfMHF5bXNRYndNSGhnVUJnTW9SMk42WEk2eG1jMlNwTnhQSi01aTVNUE52dF9OeVdMdmRCOFhBNHBhNmt4OXo2Skl2cGRGeGNCNFM3OURoVUJsUC1vcDdScGM0M1dQaVRaQQ?oc=5"
+ },
+ {
+  "id": "news-e1e28257c367",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-09",
+  "time": "",
+  "type": "news",
+  "title": "Kim Kardashian’s BF Lewis Hamilton Claps Back At Elon Musk For Calling Him A ‘Hypocrite’",
+  "status": "Yahoo",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YVnVVTUdTOExLMUdGSW4zZFdDZmNNWDFnaHZjckdBUWtXLUNTek9NUHU4UndLTEhkUUZ3QktOQ3hjamJaaHQ0TnQ4eUt1b2IzNzZFeFFIc1FCanJGOHUxWGZYNE42VnoxbFFVYlhvcGFjWENicVM3OA?oc=5"
+ },
+ {
+  "id": "news-c2383c11998c",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-09",
+  "time": "",
+  "type": "news",
+  "title": "Elon Musk Predicted Money Will Be Irrelevant by 2036 But OpenAI CEO Sam Altman Says AI 'Won't Just Magica",
+  "status": "Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYUk3dkprVUpRRktiLTJFNHFNUkJzMzZtYmlmYWNlby04REVrSTBjdUhSbmNBeDR4UkN2ZDEtSlFaSXJteHVSWWt3Ty1JX2xmMEkzLU9ITC00UElNMkJVWVg2aGFMUVg3ZzdYVnpLenNERWFYamItcDlldjUzVi1BZmJKNHhBZ3NkbkxDT2N4YkxrSTJqNFJvRHlLZ0lQSkxwN0RIbnFTYWNOVHpobV9pUmZULTd2UkJtSk52X1hWQ3ZIczFNVnVIckRUbVRyWGZUTV9PcWJYaW5naVFGNUU1VHVkdEdEaUpFaEJrZG9tV282Ykl1OXlXSGNnY2oyVDdvbFpqUkhB?oc=5"
  },
  {
   "id": "news-8a48c7267e01",
@@ -331,15 +210,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWlDZERKYWxLYWlRSUpLMVpfZWJrbGxwTzY5VER4RWdKSlg3TU5FUlRkRW9ScmhIcWxfazFYMnRYS3pFSEhuOUp6X3h1Rk51YjBZcXhhMW14dUxMTkt0Zk5WM0w2NGR1MHAwWFB2U0R6eFdXeWhPMFlXWUNMRWtvb21pU1g2ZS1BTkVTaXVsb01XQS1sT045NlBaSUtoY1dPcXh5TmNMUUJzOHhRblByLURFUEltcWc?oc=5"
  },
  {
-  "id": "news-b1ae2f080fc3",
+  "id": "news-1a1c9dc0b085",
   "who": "Elon Musk",
   "company": "Tesla",
   "date": "2026-12-09",
   "time": "",
-  "type": "talk",
-  "title": "Elon Musk speaks candidly about his take on democracy, claims \"monarchy is underrated\" despite his \"bias\" being towards the former",
-  "status": "primetimer.com",
-  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObXE2cjVsSmpscGQtWkJPWTZGcW8tZTdLNGp0RFBmVVF6WlotYkFCZ0JHU3VWUTBJREhvWUMyRERaYnl0NkNJZGVRd3FUeDBFVGVxZGdMdEd4TDAtdGRXc3hkQUNSWTBFcE5yUTZmaDNxTkZHOFNXVS1BQ0hPdE9CNUt1Z0dRekVWVENicVVQSVZJQWNfRFhDWlZJUzdGZWNBR29BYmFGaTcwcHZFXzBMOXprNzJoa3NBQ2ZZbHluQ0xoQ014b0JMTUdZcVYtZnNhdlhUU0RVeDBObDMxTEhWbnhVdDFLLUF3WEtjcldn?oc=5"
+  "type": "news",
+  "title": "Elon Musk says Bitcoin still has time to face cryptographic risks",
+  "status": "portalcripto.com.br",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRFJWY0k0MEJkcHVpb0ttZ3FzX3hadlZiZTkyWGVMclZtU3ViTVpIN0JZMXNTU1hIQmFQYll1VldxSmhubnp4UDlnRktzOGp3UlB4UTBDbjFWdUZHYmJtSTV1X2ItSWNYY3FoUjV2MjFfMFhVUXQzTGhTSVhqRlZJX3J6TTU1WVFMa1Nrc2RGVzJxZTJxNWluZHZDM0E?oc=5"
  },
  {
   "id": "news-ac6f8a6b8cc9",
@@ -375,6 +254,39 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XdW94Rm84OTZxNkJvYmV6M2ZPR196Z0twTml6SEpPUHBodzlxTzJwT0Z1MU8xUGpuRnlxcUxpOVYtbGFlamw2Z1NOUlpOeGtjYmlxS0VyR1lYQjZtZkF6TzAzQnlLbzR1TEt4cXhvczJTTWRsNFE?oc=5"
  },
  {
+  "id": "news-0e1ca9465a7b",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-09",
+  "time": "",
+  "type": "news",
+  "title": "Tesla Model Y L: Up close with the six-seater Musk says could replace the Model Y",
+  "status": "TopElectricSUV",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zVXZud1BpRFMtdHlmSU5Udl9LUDM0TnpFUGRtLTB0dVZRUVNhRE5kbzhEbVBYZVctWnBtR1UwSGMzRGFra0ZDVGw2Q2VJTE01dlBiUFNYdVhrTUJkTi00MkU4WFY3Wll4M2xwdi1nMnFhUzJxbzhMTw?oc=5"
+ },
+ {
+  "id": "news-b5e0dbfa5983",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-09",
+  "time": "",
+  "type": "news",
+  "title": "SpaceX share lock-up expires, freeing Tesla's $2.9 billion stake as Starlink rattles rivals",
+  "status": "CEO Economy",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3AzX194bzJRLUNOV3dXSVdUMnYwLVowaEpadkY5ZDVNRWszbU9jeFhXcjhLZFBBTTBsUlYxVWluRnNQU2FxM01NOG1qMUNjdzFjUXpDYU45WjdLVmsxalN0U0sweHRGUkxVLXZJMmFvVXdGQUE0OUZDU3V0QUttcm95dExpd2hpLTQ5RkNSQVZjRUIwbk9NNE13bGNrSjMzalNZ?oc=5"
+ },
+ {
+  "id": "news-cb0a6eba95c6",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-09",
+  "time": "",
+  "type": "news",
+  "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+  "status": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2NlbE5VQ3hPVU1kdFYzQU81cGZvaWVYNUNBUFZRNF9GNFVTaXVsWHdrTk5QcUpjS3hpYW5sOHpCTDYxZXVsTHFINHhFX1BqNXhyeXFOX2x4QW5nbnQzbGpKWkRWQ3Q4aTNiRldtekNxY29BTE1BWkRhNU9OcWZtYUxmMmE1a182elI2QjhOZkFUM3FGS2R0bVdjSdIBoAFBVV95cUxPSHNKRUNxdVBJRHJTVnZaR0xNNHJxSkJxelRHbWEyY0tUMjFwdmgtS3BEdF9aaWhpMjJDakoyZmRvenhqQ09hekdvckZTV0ZQOWxzWHp6TXlxZzhIbWc1NU1WUGh6Z1N1NjdtNENIUmx5WUtsa1AzOUJvUXZ6aGNwUTRqaGlFaW9PZHFCbWJzal81bEdoejE0QTh4ckUyci1J?oc=5"
+ },
+ {
   "id": "news-327a9cca9290",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -397,14 +309,124 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZHA5MzF6M2twZ3lkYi1VemlFbVo0Nnd0Z1hYcWRfSGRkUGxBZWhQREJIa3c4UVQtZGYwYUE4b0hjVlV1T2tOdGw0Q0JTYTNRazhGTE5YVEkxRkV5ZmlIYWNvNGJMWEJXWDA0U0lDYmllU3FId0V4WWVMaEgtc2syX2dGSTlSSGJNdUxrS096QjlySmkycks3Y04ya2dYeHZqVWhLNXhEMHNjT0Rsa21FbFFhZHVONXNBS09vaUtvSnQ4QQ?oc=5"
  },
  {
-  "id": "news-cb0a6eba95c6",
-  "who": "Jensen Huang",
+  "id": "news-0cb340409817",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-09",
+  "time": "",
+  "type": "talk",
+  "title": "Letters for Dec. 10: When is Trump going to testify about Nvidia scandal?",
+  "status": "The Virginian-Pilot",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONV80dTRUQ25tTUc5dXZNMmktalZHZDRpd0tYSVA1M2NWOXpTRWo5OWhOYkJfUEowQ01pZ3hrcXQ0LVNSeVgxamdRLVQ3NEwwbk9aVHNqUVBtdHNNM0FmLW9JeFpqZlJTbF8xaEc4SE53aWFnRmNZaWwzU191cDk1LTFNcUZraEQxS25pTU5iNlJULTJrSWFubFMwZnZlN0dpZzJpTWJIUmZXYmxrYnFJ?oc=5"
+ },
+ {
+  "id": "news-332bf0f0a2d5",
+  "who": "NVIDIA",
   "company": "NVIDIA",
   "date": "2026-12-09",
   "time": "",
   "type": "news",
-  "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+  "title": "Apollo CEO warns of some risks to AI ecosystem if Nvidia steps back",
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmwtZHhzQWlyejRhd0R5ZVo0QnpUcG5CTEtMZ3BQTkg2MzB3eU9CSUpLdVU1Vk45aVNUN2ZLYTJUVWdCU2tNOVdNRUN6NUExaG9oeFFSbHdYd3NTNmNJaDhvRXRyaFpVSmRYeXR1Z0VILW5CVWczTjg1WEhMbktvMUZWSEI0UWpUc2xnWEtGZVJna1JfVkp2NDNYTHNzVWk1N1FJTGFGd0FCM0dVQjZtR21FRzk5QQ?oc=5"
+ },
+ {
+  "id": "news-09e961f36185",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-09",
+  "time": "",
+  "type": "talk",
+  "title": "Marco Rubio says he’s willing to testify before Congress as Nvidia probes intensify",
+  "status": "New York Post",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG05Wk1zR01QNkhXTXVkM2RBd01NM1B3RlFOVlN1S2FXbGEyUjBwNDZta1N1bEpxWFJNWFR5QmtxYVctSVk1RUFJYU5MZlU4enFkOUoyUzh5NEM0ZW9Jb05jVnFRZXpyWjdUU1ZKeUx3Ynh0M0pCcGpjLUVtQktQUGd1a1B3QmpHbTJKeTFPamdmVDdwN2FNcXd3RF9PMUpkLUFwUmp4YWhsekVhRUJoN3ZOOTJRQmZTNTdodA?oc=5"
+ },
+ {
+  "id": "news-df2fd9a5e132",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-09",
+  "time": "",
+  "type": "news",
+  "title": "Nvidia prioritized growth over governance. Now it's paying the price",
   "status": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2NlbE5VQ3hPVU1kdFYzQU81cGZvaWVYNUNBUFZRNF9GNFVTaXVsWHdrTk5QcUpjS3hpYW5sOHpCTDYxZXVsTHFINHhFX1BqNXhyeXFOX2x4QW5nbnQzbGpKWkRWQ3Q4aTNiRldtekNxY29BTE1BWkRhNU9OcWZtYUxmMmE1a182elI2QjhOZkFUM3FGS2R0bVdjSdIBoAFBVV95cUxPSHNKRUNxdVBJRHJTVnZaR0xNNHJxSkJxelRHbWEyY0tUMjFwdmgtS3BEdF9aaWhpMjJDakoyZmRvenhqQ09hekdvckZTV0ZQOWxzWHp6TXlxZzhIbWc1NU1WUGh6Z1N1NjdtNENIUmx5WUtsa1AzOUJvUXZ6aGNwUTRqaGlFaW9PZHFCbWJzal81bEdoejE0QTh4ckUyci1J?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaFFOMXdJUjM2S19TOVZpSEx1c1R2SjdJUDFDYjlpdFQzcWkyNE1qUVp5dW1rU05UeEdvQUwyd2htc0hONmc2SjhEY2hyOGxZWldvX05mNGdDWXdXQTI4dHh4bFRaY3V3WVpmdEFhRVEycFZUQ1psb1dOUGI5dGhMdExB0gGHAUFVX3lxTE9IMjJ2TFdSc1NVNWtvZV8yLWNuOWZMTEgyM3k2RDVhMS1tM3dUa3ZmNUExdlZzcGFHTUoyUWlnU1lDSlZyWXpWc1NRS0gzZDBKQ3lIUDFFRVVPVy1kb3FBc1lrLXh1elpaaXgzYmNwZF9VUmVvV1Qya19IZV9URThHR0UtSzJKSQ?oc=5"
+ },
+ {
+  "id": "news-4b4561fb710d",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-09",
+  "time": "",
+  "type": "news",
+  "title": "Nvidia says most data posted by hacking group came from third-party supplier",
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcjViWTA1eG01Q2NIaEhjb0otbjRtSGhYYmxzMTA1amNpWDNYZ083Nkpyb2FxWUZwbW5Gd1V1akt6bDF6UDNRSDd3RWltRm14TmVCVG5SaE9lc21EdXpnODd3Rkx0cEVkbklUOFBjajV6d2UzWUZPWUk5eHNaa3FoaTlaLWItamJtanF3T1VDajRMRWhQRjlDa2d4TXBVSFZCMkliMWZjdUNGSmp1Z1NWYXdlU0hxRlRFTXNweFg2Z0t5QQ?oc=5"
+ },
+ {
+  "id": "news-ab0b9170ea0f",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-10",
+  "time": "",
+  "type": "talk",
+  "title": "\"Achieve epic-level income for the entire population within 5-10 years\", Elon Musk talked about future predictions in his latest interview: I may be late, but I will never break my promise.",
+  "status": "36Kr",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CajJiNGZKVW5INFd4a0tTU3hhVEpIVjFMaEdTU0w3T3ZJdGZ2ZjZwWWtSM3B2ZVhvVHExOTF4VW40THlEMDJQekRQdi1PbkZnVGhV?oc=5"
+ },
+ {
+  "id": "news-d1604fa6cf27",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-10",
+  "time": "",
+  "type": "news",
+  "title": "\"Let’s thank the richest man in the world\": Bernie Sanders critiques Elon Musk after SpaceX CEO calls monarchy \"underrated\"",
+  "status": "AOL.com",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIbDdPLWNYWGg5bWJxdS1fM1M1RzE4UGRpQXJ3cFBGVVdJcHF0NzNhVUdRVEk5TlhhSU5vZDFFSFV5SmwtcUdoMnJlcjJmUENtY2JPcU92N0tYWXR1aDdFeFc3QUV3dFRDaXRiMUpVNUxZdGlBUy05Uk1HZw?oc=5"
+ },
+ {
+  "id": "news-98c0d4ab31c0",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-10",
+  "time": "",
+  "type": "news",
+  "title": "Tesla rolls out Cybercab driverless taxis in Miami",
+  "status": "CBS News",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRGduSW9CR2VtQjg4a1pDWFhhbzZodE5pRWdhNjNJa3lHbzl6RVRnd0RhbWRKMk50c3BjTy1YeG1lUGR0b25YRGljYkY4U2Q4Nmo0bGdkRXMxbkk3aVlHNHJUeW9jZUZRS3hfQnk3NG5tYkR3UnRhWHRVY1BQQ3Y1Y25mOUJQV2hWZGs3elVGdnE?oc=5"
+ },
+ {
+  "id": "news-0113615f02de",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-10",
+  "time": "",
+  "type": "news",
+  "title": "Shindong Officially Apologizes Over Controversy Surrounding Illegal Tesla Modifications: “No Financial Compensation, Entirely My Responsibility”",
+  "status": "스포츠조선",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTXBqU2JhdXNMd0J4N1VNeER0MXRnQlJNX1N1N2lKM0FiMFpnaTNWNTU3dklUUkt1MER4RWlYNW45NnNpVGNydDZlazVXWmdrbURzSm02djVzZUVNbkFEQ0hWRmxqWTRJR2RUU2htVUtEU0xjMGJ1d3BUTW1QYlFXdFRoSQ?oc=5"
+ },
+ {
+  "id": "news-81deab12f03a",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-10",
+  "time": "",
+  "type": "news",
+  "title": "SpaceX CFO says it will continue working with Tesla regardless of merger",
+  "status": "디지털투데이",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNlA5cUN3UTU3WDRyNExQdjFPZmdrWTMzMS0zRG1OWUZJME4xTW9CUk9rajk5MDV3T0tUYzRabXRtSV9HT2o3ZFNMdUZiRDZaVzJpb2lBNTgyNnJsT1NrU1BpdEk5SFdlQ1NxaVFENjJNeHBHS09wclBqamdUdDh3TVo1ZHdDeF9EYmtPUGhQQnVicWZSemFiZHBMWjlObEJ5YTZ3RTdMRjVqTmZYa2xhSGpQV2stS1RYTUE?oc=5"
+ },
+ {
+  "id": "news-39a104780df0",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-10",
+  "time": "",
+  "type": "news",
+  "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
  }
 ];
