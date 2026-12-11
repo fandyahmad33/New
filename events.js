@@ -23,17 +23,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWlNtSl9za3loaVAzTmI1UExfMF9RNXNIRGtNYWJXODA5LTRTWHpYYWRwZU9FT1doN0lrRGtxbWQyR3BkcTFPaFNfaG1jcVdlM01lbDJmeC1HWlBQQTlVeWhTQ2lFcG9heEZXcVVVc3kwWWtLX00zbEx3NGUzMnoxRU5DZloydzNTV21nbWpnMW5PV0hiMHpFTHJpc3Utd0UtQlJEVGdIUTZoZ2g2T0J5UGpjSVpaQkZ5R1VxRXFR?oc=5"
  },
  {
-  "id": "news-24ea240c0a64",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-09",
-  "time": "",
-  "type": "news",
-  "title": "Video: Opinion | Obama on Musk, Altman and the Future of A.I.",
-  "status": "The New York Times",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWWdZUTdLcUJ4X1ZPYnJzMjBsZTZ5YTZFSnhJTHhnQXVnOTdRN01zNXdLcUZONnNmblBxaGswZW9sQTZobzlza2VZTnI2Um8zaGhnT2lsUkdrSFZHNTlLdmZRemNxNlRoZEdNdHVYeGxBU09IdjVYNDU0bENIWkpCRVF0VU44ZDBzNnlMZTJwU216ejU0UHdXOWJNMkFzZ3k4ZHc?oc=5"
- },
- {
   "id": "news-26bb62f4ece6",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -45,50 +34,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00TDBvUXJiR09qaDluVmNVOGc1dWxaamJFQUFhTnEzeEd1R0o5RVdpM1JGQVlaeXlkNkNQRkpSQU9WMTRNaVVtbENOMGNSZjhZT1Qxc2ZzV3hkenFENHNR?oc=5"
  },
  {
-  "id": "news-1e282fcbbf95",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-09",
-  "time": "",
-  "type": "news",
-  "title": "Is Elon Musk the most hated man on Earth? He is certainly the unfunniest",
-  "status": "The Guardian",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnFSV1ZrOEVhTGdIZ09zOTl3ZTluNm5MLWFGeUhCbV9YRzNzVjZZaS0ybkNsNTdsRWRPeU5kY1BybnE3V0U2WWtHcmhrTzNSaDNjOWtqNGJTUlBOZ3NtbHJEMTNVTGc0QlRheFhfMHF5bXNRYndNSGhnVUJnTW9SMk42WEk2eG1jMlNwTnhQSi01aTVNUE52dF9OeVdMdmRCOFhBNHBhNmt4OXo2Skl2cGRGeGNCNFM3OURoVUJsUC1vcDdScGM0M1dQaVRaQQ?oc=5"
- },
- {
-  "id": "news-1e1a74158d06",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-09",
-  "time": "",
-  "type": "news",
-  "title": "Tesla and SpaceX's failed 'marriage' doesn't mean they need to break up, CFO says",
-  "status": "Business Insider",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzRHSmFVYkM3UXVkVHE3NGpxak9kWmZsNXlGVTBpRWRFRW5rVkQ5Y0loSUFTSzV3SGdTdHZjTlJHZ2dobjBIZWtHRWNVbGJpZk0xdzFUVWhhVTBmYnBJTUtxODluWWZqUkp6NzZCYlR6dTk1U0NzSHpBdUV3Uk5NNWVNZzBRZFc0aHIwa2V1VG91czQ?oc=5"
- },
- {
-  "id": "news-ac6f8a6b8cc9",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-09",
-  "time": "",
-  "type": "news",
-  "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
-  "status": "Electrek",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOREt1ZVBDcG9TQU5WajNsMTVxb3F2b2l2SVZtdmk4Zkg0Y2NuN2ZHNzFLaTJCWFNCUlh4cVlXaFU4S21BS0dObU1hMUlsVy1DYmxtTXozdGJ5bDNqeXZiWUxSN3BwSGJQV1F5YU1aQTVRak8tX1JhUUJXbG1xWFdOZ3pPZHNJQQ?oc=5"
- },
- {
-  "id": "news-0e1ca9465a7b",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-09",
-  "time": "",
-  "type": "news",
-  "title": "Tesla Model Y L: Up close with the six-seater Musk says could replace the Model Y",
-  "status": "TopElectricSUV",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zVXZud1BpRFMtdHlmSU5Udl9LUDM0TnpFUGRtLTB0dVZRUVNhRE5kbzhEbVBYZVctWnBtR1UwSGMzRGFra0ZDVGw2Q2VJTE01dlBiUFNYdVhrTUJkTi00MkU4WFY3Wll4M2xwdi1nMnFhUzJxbzhMTw?oc=5"
- },
- {
   "id": "news-0cb340409817",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -98,39 +43,6 @@ window.EVENTS = [
   "title": "Letters for Dec. 10: When is Trump going to testify about Nvidia scandal?",
   "status": "The Virginian-Pilot",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONV80dTRUQ25tTUc5dXZNMmktalZHZDRpd0tYSVA1M2NWOXpTRWo5OWhOYkJfUEowQ01pZ3hrcXQ0LVNSeVgxamdRLVQ3NEwwbk9aVHNqUVBtdHNNM0FmLW9JeFpqZlJTbF8xaEc4SE53aWFnRmNZaWwzU191cDk1LTFNcUZraEQxS25pTU5iNlJULTJrSWFubFMwZnZlN0dpZzJpTWJIUmZXYmxrYnFJ?oc=5"
- },
- {
-  "id": "news-09e961f36185",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-09",
-  "time": "",
-  "type": "talk",
-  "title": "Marco Rubio says he’s willing to testify before Congress as Nvidia probes intensify",
-  "status": "New York Post",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG05Wk1zR01QNkhXTXVkM2RBd01NM1B3RlFOVlN1S2FXbGEyUjBwNDZta1N1bEpxWFJNWFR5QmtxYVctSVk1RUFJYU5MZlU4enFkOUoyUzh5NEM0ZW9Jb05jVnFRZXpyWjdUU1ZKeUx3Ynh0M0pCcGpjLUVtQktQUGd1a1B3QmpHbTJKeTFPamdmVDdwN2FNcXd3RF9PMUpkLUFwUmp4YWhsekVhRUJoN3ZOOTJRQmZTNTdodA?oc=5"
- },
- {
-  "id": "news-886cce0c0a12",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-09",
-  "time": "",
-  "type": "news",
-  "title": "Nvidia slashes Huang’s salary to $1 as chipmaker details mounting legal woes",
-  "status": "The Spokesman-Review",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQWhUcl83dDdKQ2x0U1FrRGFRLUlUbS1rMEM5dnJvY2VtWUh4a2N1cGpZY1VTTUI1cmp2Ykd0aUhOSVdLVUFoNklmR3VlTk9vQVFOdllHd2NqTUVTQmNRVWx5dU10Tl9YVVc4OFkwejlfYzNfRjVJOGdOMjFsZUJzY25faFF5ZnZiSFUxSWU2R1FYd1p0ZUMyQk9pcjlYZw?oc=5"
- },
- {
-  "id": "news-332bf0f0a2d5",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-09",
-  "time": "",
-  "type": "news",
-  "title": "Apollo CEO warns of some risks to AI ecosystem if Nvidia steps back",
-  "status": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmwtZHhzQWlyejRhd0R5ZVo0QnpUcG5CTEtMZ3BQTkg2MzB3eU9CSUpLdVU1Vk45aVNUN2ZLYTJUVWdCU2tNOVdNRUN6NUExaG9oeFFSbHdYd3NTNmNJaDhvRXRyaFpVSmRYeXR1Z0VILW5CVWczTjg1WEhMbktvMUZWSEI0UWpUc2xnWEtGZVJna1JfVkp2NDNYTHNzVWk1N1FJTGFGd0FCM0dVQjZtR21FRzk5QQ?oc=5"
  },
  {
   "id": "news-ab0b9170ea0f",
@@ -166,15 +78,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1nN29lLWRiUC14Tl9hWFp3d2l6ZjhaYXQ4WXp2ekY0aGxLYjQwbElYalJkYVYwQ18xem5IRld3V0xoUQ?oc=5"
  },
  {
-  "id": "news-d8e24aff11f1",
+  "id": "news-32ff0f177b7f",
   "who": "Elon Musk",
   "company": "Tesla",
   "date": "2026-12-10",
   "time": "",
-  "type": "launch",
-  "title": "Explosive leaked Bill Gate’s texts reveal new Elon Musk feud revelation",
-  "status": "The Sun",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORURYS2FhelRPeVhrLVhDX21INEhXVFl0N0dQTDctb0tTRklLeG9xUy1JMDBfeTkwWjhQQm9CUkVKeTFPWTZGVjB6STdZTWtoQjNlOHljcFBkUUJrc3dVSEFDRUFOZ0p5MWRna0xwYUJaaElncXh1UVlsLXlfZmdJNHZicjdVRkFFcUlJ?oc=5"
+  "type": "news",
+  "title": "Elon Musk has a serious warning for all Americans on the economy",
+  "status": "TheStreet",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOajZtN3lXWm16N3Bmem1ZV0g1V0Z0VnduOGJ5NUtoMEVBcW1aNm5Dc2VaT0Ywak50RERuMFJ6eEJFSU9fWC1jQW4ybUFHOWY2TzNHb3UxSUhwNTRNR0RfNGU1SC1GZmdXS3UybEIwVFdGejFsTHRscGIyR2FmWnhiX1hmT3R5Q0VVQnc?oc=5"
  },
  {
   "id": "news-df5943b34a26",
@@ -188,15 +100,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1lMY2tXRFRrTGJMLVJXZW5rdVAtOUVqNUh2NWVMeFNJeDNTMkN6Yk1hbnJHYVVwbHV2YnlPUkxiY1hWTXEycF83RzNVbGlWSzJHOFFyMkNYcktkUFc0dHBmY3ZLaW5fR0ZQc1BFTjdmVUhDeGJsWFpIaFVVczdRRnEwSGFTVUxPVldBXzF1VVZkQQ?oc=5"
  },
  {
-  "id": "news-37a5c88f5001",
+  "id": "news-98c0d4ab31c0",
   "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-10",
   "time": "",
   "type": "news",
-  "title": "Tesla's Cybercabs hit the road starting Thursday, creating competition for Waymo driverless rides",
+  "title": "Tesla rolls out Cybercab driverless taxis in Miami",
   "status": "CBS News",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSjRiT3Mzd3BxUHQxVW5Sd3B2NGRhYVRoUEtKc0RleU1kSi1kZFU1cUpvV3ppaWFjS3ZIellfQWIwY3VwUnVZWDIyaGxibjFQU21PV0NtZVNaRjJoaUNydmVCTjg1N28xcGoyTWpyQVFJRzZjRFJQN01rUHdYYk1IODBDeTdQbDN0YzhWdjdBT3hrbmFHNEtBd0w2ejN1dXpBRmEwUVlBeVJCRUJ3QkEzYi04RDVId1pNeVc2bjFObHduR3g4LUNEY1Y2ZVU?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRGduSW9CR2VtQjg4a1pDWFhhbzZodE5pRWdhNjNJa3lHbzl6RVRnd0RhbWRKMk50c3BjTy1YeG1lUGR0b25YRGljYkY4U2Q4Nmo0bGdkRXMxbkk3aVlHNHJUeW9jZUZRS3hfQnk3NG5tYkR3UnRhWHRVY1BQQ3Y1Y25mOUJQV2hWZGs3elVGdnE?oc=5"
  },
  {
   "id": "news-edae11adfd4b",
@@ -210,17 +122,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOVlaY2EwQXJvUjlnX2wwczNBSFZETGloR0lvQzFKNF9VemtIRUFkTmU2a1pFOFpsSjM2QzdjRUI0R2Y0SjhaMVV6THg3VjZXSmJHTTJPV3kxTkExZmNNTVE2dlNPeXNUMWVRcTYyVlhaYmE3NEVxa3pSdUowbVhEMVFPNUhKbUoxYWUxVUd0cTNHZnZ2MlNSdXozd1ZjOHhKY2NWN2tmMNIBrwFBVV95cUxQX3YyQWx2VUVfTUdHNkl4aVdrdXppWlZIVHJLd3k3YkpEeEV4aHRncHBMVFNjZWZfbTFPWi1FZW1ZNjRINGcyTGVxekZDdzVRZkdfNVFfMzBWRXdZWE5pNS1SM1l3dlZ4YVFWY3BSNmV6YVlySjZhZ244LWU1d1BZd2NpbTRWeGMxZzdyN1NYeEphUWFIbUhKV0hyNldPME54VGl6V25HTlo5cEwwSmo4?oc=5"
  },
  {
-  "id": "news-d5fbd5bc3d98",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-10",
-  "time": "",
-  "type": "launch",
-  "title": "Tesla launches driverless Cybercab rides in Miami, its first city outside Texas",
-  "status": "Florida’s Voice",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdlNOYVAyTmRockxhcFN0dHRmNVY4dzY5RjVKZVlZWHlNdnZnb0Flc1pvOWVQTTFOcTVhVWhBUElpbEpzWWVjR19WY0MyMGdEdkZhYTFTMUk3U0VQa3plbmxZNU8xVUlfWFN5QUMwdEhDSmRLemVXZllzRlZ2azJIOG5DdEdoOFZWMUhMQ2g3STRkdGktN3JmekhCbl9kQXpnNUMtTGt3?oc=5"
- },
- {
   "id": "news-778294ab67e5",
   "who": "Tesla",
   "company": "Tesla",
@@ -230,6 +131,17 @@ window.EVENTS = [
   "title": "Musk Says Tesla Plans a Driverless Model Y for Six or Seven, With No Steering Wheel. Cybercab Seats Two",
   "status": "TIKR.com",
   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYUZqYWlaQ1NmR3MtT3FCdi1La1VPdVRLTEY1QlBlbjdZcm42UXdnZ3MxTVVweUd0MWhnQi1CZWdFWEtvenIzcEFMbjRZa09wUTRNOWZHX2RSMjJudnE1eEhDd1hiMUpGWFJBQ2d3SWJ4TTlZb1QxZUROMHVFWVBYcG56M2MzNVFINnBvZ1pBQzFybEZIUGprYVRYbUxzZVJORzNWZUptSVFmS2w1elc3WC1sVmpiUllvYmxkaG4xWmlaXzh0d1RuVmdvSmk5ZldLallPV2hBUGh5VTlRUXl6SUlmUlhzU0RWVUs2eWdSTUpXOFB4T3NEc0RLQm4?oc=5"
+ },
+ {
+  "id": "news-d5fbd5bc3d98",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-10",
+  "time": "",
+  "type": "launch",
+  "title": "Tesla launches driverless Cybercab rides in Miami, its first city outside Texas",
+  "status": "Florida’s Voice",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdlNOYVAyTmRockxhcFN0dHRmNVY4dzY5RjVKZVlZWHlNdnZnb0Flc1pvOWVQTTFOcTVhVWhBUElpbEpzWWVjR19WY0MyMGdEdkZhYTFTMUk3U0VQa3plbmxZNU8xVUlfWFN5QUMwdEhDSmRLemVXZllzRlZ2azJIOG5DdEdoOFZWMUhMQ2g3STRkdGktN3JmekhCbl9kQXpnNUMtTGt3?oc=5"
  },
  {
   "id": "news-c15a69a457ec",
@@ -265,8 +177,30 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTXBqU2JhdXNMd0J4N1VNeER0MXRnQlJNX1N1N2lKM0FiMFpnaTNWNTU3dklUUkt1MER4RWlYNW45NnNpVGNydDZlazVXWmdrbURzSm02djVzZUVNbkFEQ0hWRmxqWTRJR2RUU2htVUtEU0xjMGJ1d3BUTW1QYlFXdFRoSQ?oc=5"
  },
  {
+  "id": "news-ae2699613464",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-10",
+  "time": "",
+  "type": "talk",
+  "title": "Jensen Huang Returns to Capitol Hill for Grilling by House Intelligence Panel",
+  "status": "The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdWVoTlA5NWJLSEFuaFVUN3ptRGU4amk3T2FxdlRwQ00ySmtZX2c0SEdMUnVvM2tMTUo5Tzg2VmdZaE1MT2gycW92bzJMallTbVJHUFhmZ0lNbDVGYkZFZlVPN1Z6NWswcGZrbUtpS29rdHc5V2Q1NGJUTXJwWnhCRlQzUkRCeDVkdU5hRTE3MW9KWW1lMk1oVUVzeE9fRlN6RVE?oc=5"
+ },
+ {
+  "id": "news-1348d8beb71f",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-10",
+  "time": "",
+  "type": "news",
+  "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
+  "status": "The Guardian",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMFdUMnpRR2EtWkN0dGlodFhyZXhwLUtPSWdDQTRid2JqbEJkRDI1N1NXejRGYkg3cVlmb2V3WVFaYUdQMUpNRUVuWVFJdGcwalJ3ekNiTndvX0hydWpTWG1lbUdGbGJxbGJncnF4LVJ1YVR1T3ZMUkJiVGQ3bDdfQTV4bVdxMk5Cd3FOazZuZXk3ZlNDNHd6MUhVZk9GNm5zYWc?oc=5"
+ },
+ {
   "id": "news-ad8d4b9c4cb3",
-  "who": "NVIDIA",
+  "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-10",
   "time": "",
@@ -276,8 +210,19 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU3ZSTXB1STJXUmUwZWVaRXlKTkx6Zmh0eE5tTHBmMW5FbUJaMndhTU96eVlOWlJPS280Y2hoSE1xR0xzSVBZSTZxeFl5VldZdU00Rk9PRWNuZ1RpbVVmUEdfVi1KS0xSdkp1VzBqQ1dlbERscVNlb1VZRHE3WFlTWlZ5SmFjVVZIVDlvQ3g2QVFTaUdFSmhRY2FoRHdzUQ?oc=5"
  },
  {
+  "id": "news-0714df1224ee",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-10",
+  "time": "",
+  "type": "news",
+  "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+  "status": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFRERVNKeEwyLWM2SjBibXlpS3BkMGpUdDdPd0hvbWdHamc4WlpWdWhIM3ZUQUx0ZGRRbU4xMDZuaTV0Mlc2N0Q1MUxZdmlEN255OXJIWUo0WWJnQ0J5cU15Z3Nsb1lfb0hYRG9EWFBBck9uS2VJeW9DcDJvYjZDdTQ2Qjl0M1XSAYwBQVVfeXFMT01EdWc2UTlOZUhzMVMxemFsdUtfSHUzbEJySndLbmx2alFUTHdQXzVqU2RtdW5tYjJtblB1ZmNDU1pGN3lxNWNLSU92MWpRaHN2Wld0Y2xTRHA1YjFXbzhfMERkMzF3OENNTWVKbG5XUVFJSzY1V0x5REdmVDM4TGl4ZDU4WG1SYmp5SmQ?oc=5"
+ },
+ {
   "id": "news-6f1783f7df15",
-  "who": "NVIDIA",
+  "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-10",
   "time": "",
@@ -285,17 +230,6 @@ window.EVENTS = [
   "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
   "status": "The New York Times",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5"
- },
- {
-  "id": "news-1e8fc3415255",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-10",
-  "time": "",
-  "type": "talk",
-  "title": "Nvidia CEO Jensen Huang Set to Testify Before House Intel Committee",
-  "status": "Democracy Now!",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU0Y4dFNUdGFvQUoyQlEyTFVzV0tNWnNYX3RPREhzVEg3NVp2TjhIU0VMUkljczJXSC1SdEtSbnFTRjBIcWdYSlN5UkV3QmNOOXpCc1F1bnJTc3R4YVlYODhLRUFodW0xR2p1ajNnLThHakhMZzh0VkJKVl94aFpjTEhBVTJTSDg4ODF6dTVDRzlCWms1VlFhMW5ibktJOTFHVGZPdTdYUDZIc3ZXVTNKVVFHU2hNZEZy?oc=5"
  },
  {
   "id": "news-efcdc4be2e0e",
@@ -309,6 +243,28 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUkxWMjdkbGd0Rlp4aUs0bTRURThqaXZ0T3FIdmJiZHVZUkEtM3o1NnUyTmF5ZnZvUXNjMzJaWFA4U3NyOFQ3MjI2S1F2LTJ4MnRvdVpFZUg1WlRxdUJVQndoblpXWnM0MHhiNGVGT3o0NVpabVllV1hIR1JqbnRnWW1OMG9GQVE2YUE?oc=5"
  },
  {
+  "id": "news-1e8fc3415255",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-10",
+  "time": "",
+  "type": "talk",
+  "title": "Nvidia CEO Jensen Huang Set to Testify Before House Intel Committee",
+  "status": "Democracy Now!",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU0Y4dFNUdGFvQUoyQlEyTFVzV0tNWnNYX3RPREhzVEg3NVp2TjhIU0VMUkljczJXSC1SdEtSbnFTRjBIcWdYSlN5UkV3QmNOOXpCc1F1bnJTc3R4YVlYODhLRUFodW0xR2p1ajNnLThHakhMZzh0VkJKVl94aFpjTEhBVTJTSDg4ODF6dTVDRzlCWms1VlFhMW5ibktJOTFHVGZPdTdYUDZIc3ZXVTNKVVFHU2hNZEZy?oc=5"
+ },
+ {
+  "id": "news-2d588b234564",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-10",
+  "time": "",
+  "type": "news",
+  "title": "Nvidia’s Jensen Huang strikes apologetic tone in third Capitol Hill appearance",
+  "status": "South China Morning Post",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUnRCUlNtNjMzNTMzY0NqRWRLVnpqRFE2Wnd3M1NkTVFFYVRVRmZyYmFBcUNpd3NKN1gxYkljbE1KTGZ2X1hWNDlpb2psaFEyaENiVXJ0ODFjVG1uZ3M0UG44dFduTGhPTWZRTGZFcDRsWWtRcGkwSXZ1eTh4UDduWWQzVTdBMXUtdU1CX3NabDgwUEoxLUk3TzdHVmVOZDNkUGlMQTF2US1SekZEX2NyRkdTQ01LV3BxN2poS1lnaTFWaHVLbl9fVDF0ZDRhNGMwazVRLUItTjlPWWZpaGxueHE5SVJERFVMT1HSAeoBQVVfeXFMTWxEdWxvRWdsYjJzZThzZFI2RGQ5SWNYZDJJMXlEWGoxeWZrSkRONlljTF9zd3BCamN3bElMd1RNXzdmaWhSUGppS3Z0UmVZamhlSWs0bThPS29MOGdUM18xWlNtWllHd2xXV3lVN2pOWE9uSDFLeFdubUZzblFCOGpTSEhxTHNLYmVqcGJBTDNCdWEtQ2pkVVQwenNtOGRoZGhvaHVSbGxyRzA2cXNLbGNkMFNkSlhnOWhwRUdEaG8tRk1EQmluSVdNZFZyOGdsZG0xLXRvcFNMSEpEcmk4eUVyZERqZWZsSFp3?oc=5"
+ },
+ {
   "id": "news-89b83f87475c",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -320,14 +276,124 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnFjRjhzNUhMeHZvbnFabm9Sd0RmTXRra3B0cGJvUF9vWVAtRFZQOHZsTTNBMzgzSUF0cndNT1FHNWF0WkRZcXRUQ09VVkhMSWhjYTJCU19IWDVMYkt2M3FxOXQ2dmtJRGVDMi1rSUFzdkxaMTdFVDdkaE1IRGNLemxkejFKYkF2bXQtNjhnOUxfSmVmNkxFM3VvMGJnRzZsaG1YUw?oc=5"
  },
  {
-  "id": "news-0714df1224ee",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-10",
+  "id": "news-a3ed805f1183",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-11",
+  "time": "",
+  "type": "talk",
+  "title": "Elon Musk and Ashley St. Clair attend closed settlement conference over 2-year-old son",
+  "status": "NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcjlqVUtBVVN4Vy1ORU5mckJtaFdlcmJLR1hBcVBJaUhYQmJ3SHYybW5nOVp3SUhVUGZIMExVa2hHX29ER1NjcUluRWtGaEFtSmdZNEVoUGtCZjlYN203Nm5CWUdOdC10ektqNG5HdzIzeEZfM2hsVllveWd6T1RyUVVKQl9ULVR3SHBVeDhrVVJzUWdDZzZfSUZ1RUVGb01EZ3Y2S1hGU0E3OVFCZmM3elZzR3dHNnhzM3hJVGtSU05mRFMyaVUwWkFzbDJGeFVpa183VW5seDU1ek9Fd2h3dg?oc=5"
+ },
+ {
+  "id": "news-a21670d5bd80",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-11",
   "time": "",
   "type": "news",
-  "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+  "title": "Elon Musk's Estranged Dad Claims He Brokered Hamas Starlink Deal Despite SpaceX CEO Calling Him 'Terrible'",
+  "status": "International Business Times UK",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcXplNklhZk1PRV9qZDNpb3JFZmZuajRTWTVIYnRBZVNjeVJSRndBamFTc3VxXzVDNmwzc0dzd2pQY285TE9fUS1YR2dBWnJSa29DWjF2SjVUejZqOEQzVlQxYXdiOVJQRUtpNnFpem82bGZJQVI0SE1uSDFJWmdsdVFiNXhYY2d3aXZuT1Z1UQ?oc=5"
+ },
+ {
+  "id": "news-017bee5b9b9e",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-11",
+  "time": "",
+  "type": "news",
+  "title": "Tesla Cybercab Appears in Buyers’ Apps With Prepare for Delivery Notice",
+  "status": "Electric Vehicles",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVktMdU1nV3lqVl9nTmxkS2Y0amUzVjBPUzNhN1lnZ2d0dmwwblZpNnk2SVlVckd4VnVhRU80RGN1Z2ZiYUJaZGZRcnFqdXA5VjJ6RWx4WHJCRUllcnl5REk5NkRhTlBkMkdSV240QnRfejBnOEdBZG1tTW1VMkpUUWxVaDk1OVJEUU1QNEtCWWo2WWNYTzNnQUdVUURIeXFQNXJ2VTRna3l3dw?oc=5"
+ },
+ {
+  "id": "news-44e24313da7d",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-11",
+  "time": "",
+  "type": "news",
+  "title": "German far-right state premier says Tesla considering investment in Saxony-Anhalt",
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2d3Q0ttaFdnQmZwWk1jRjQ2bTJieUtrQ19lMkxGdVFvNF96YkdZTEo3b0t5T1pHNEFxUjgycHlEcHh0N19KNVljalRKVGRsaWxhUnRZT3M0OUFxSGhFMy1NQUs1NDBMcFdrQVF5a2dWYXlmRnYxMGVwalVNN3E1aHp4dHA2cTRSU2VKYmUzRGNMRzh4MHByenVWX0ZpS2UxR1pKN2diWFRQbGEwRGhkdERzM1NtcUZkYlhIZlhOWng?oc=5"
+ },
+ {
+  "id": "news-3465db1229e2",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-11",
+  "time": "",
+  "type": "news",
+  "title": "Europeans split on Tesla's self-driving tech as EU vote nears",
+  "status": "ET Auto",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ2dwVWZUandvLU4zMDRtWnh2WnFaMWNUbzMtUWZoQ2Rlbl9CbE45N2thaEpFUWUzODFkYkZNM1dJcDN1ampReU5GLTJOd3l3WnFRZVFvRmlTNHNKd3JlbG12QWRzTnk2N09CT1hXeXl1d3hQbTVsLUhrb2d0a3hMbVZJeHpMNFZQaUtWRUVmV01CZl9hQ3pmbEIyTkxtSHVZUXNPZFd6RXFMZjFqZkdZVlYzeWZHTHFBTmhjQzN5Z01nM3RNSlJLc3p6X21vZ9IB0wFBVV95cUxNejlfaGFJZDNkdk1ZVXFZYjBiNUE5WmJoZVIxXzQ1eG5vR3Q2NV9TYTZIN2xyRHl5OXloSlZWQy1kYjBtR3BOWmlmSlFUdklWUks5T2d5UG82NWhUQnN0b24tQ0xycFJaVWtZZjhIRmtqRUJFVWJyXzZIMjdrbk1BSUZGUVEzSmVjdjZRYVBhZGtyR0x4Q19FdW9QUFFYczVNM3RyYkRSOHFzWEJ5Y2s0V0VOZG1KcnJCd3YtcEd5MG9naHJGMk1hZm9xVXNDeVdoWHU0?oc=5"
+ },
+ {
+  "id": "news-e768389d6dfe",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-11",
+  "time": "",
+  "type": "news",
+  "title": "‘A lot he doesn’t recall’: Jensen Huang gives House Intel few answers",
+  "status": "Politico",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa1A5YUM1VllZay1HM01ENUNfNkJsUDRXVDFIZGg3RGJUZ3AzRE1wVnE3VE9ZdzJtc2VSd2RXQmZ0anFEMDlTcWo3bWNkdXJpN1ZwdEpkY0hUYi1BMlJub05DMF90RlpscllOZUkwUW5TSEhYNkZLWElBal9jb09SY0lEMndDbW9OOWpaSHhmcGNvd2c5VzJ0bmtxZEJDVXhITFJBRmZmbWg2Mk1hY3RqQjZEWF91dw?oc=5"
+ },
+ {
+  "id": "news-e188804c9fcb",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-11",
+  "time": "",
+  "type": "talk",
+  "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+  "status": "AP News",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmYzYU9ZVFdYejBVRFVvcG9iLUppVnhWMmVIRERsSC1mRGd4OGwwa0pKZlVscVVFSDVsOUVpUXlrNjY1Z3ZLUHB3VlhrWDlxVFo4TGVETTNUYkp3YkRRYUNGQlFodEZCRTcteVZDdlNFem9wbGRLalhKYUhqUE9uQnRyZkJjVnZTM0JrVEs2OUpyYjFRd05xZUdB?oc=5"
+ },
+ {
+  "id": "news-6c01f7106234",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-11",
+  "time": "",
+  "type": "news",
+  "title": "House Intel members left unsatisfied as Huang changes up briefing tone",
+  "status": "The Hill",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYWY1cUxHcnJjSndTaWxndi1MNldBSjI0T284TnZRV1dxajhtbDFtbWxyaUtUTWljdmFjR1pJMjNtS0pjdVg2RjNRd1JFMG4xNmI5TThZVWxmLUhpXzk4c2ptWGtVdWd4VGVWSU5EZmVvTUNEWUdXcmF6OUdMcnh5eGcwM05GMGFHRU5EWk9B0gGTAUFVX3lxTE0taXE1dG1aUVBqTTlvT0VsVTBBWU1QTm5oTWotelVTRW1Qb3N1bEhhTGZxMnRhT1FocFNGZllXMVJjcnZiMVh3VHItS252d1c5ZHhkQkc3YWU2NTIxcENqWjRXUmRNMGEtUmxVUEM5OExCQnViX3FfWHBVZHJfSGt6XzVhd01iQ2VaSHZoMmIzTHA4NA?oc=5"
+ },
+ {
+  "id": "news-b33a40a9d52f",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-11",
+  "time": "",
+  "type": "news",
+  "title": "'Catastrophic failure': House Intelligence questions Nvidia's Jensen Huang",
+  "status": "USA Today",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON1VNakVsNk9tZjRYYWJhcHcyZFlNYzNEY2JCUEJKdEhycDVWbmhlcUtrVUNSZzJ6VkVHNHdRbGZlb0R1RFZxUU1wWjQ3enlma1FGWVJGT284RWR4eUJFamd6NVpYdURtb1JyaW9CN1llQWU4eEwtcFdqYV9GWEp1NFBXZ2ZXV1hhWi12TUJHZGhqU19mWnlObVIyN3N4QzUwUUJiNDBPVFpReTVB?oc=5"
+ },
+ {
+  "id": "news-5350707df271",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-11",
+  "time": "",
+  "type": "talk",
+  "title": "'Counterintelligence catastrophe': Republicans and Dems speak out after Jensen Huang's classified hearing",
+  "status": "ABC News - Breaking News, Latest News and Videos",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUWFGdHJoT19Tb0xNajlVN1lOcFVGMUlpdzN2bTNTZ3kyMUp0akpoZER1czJQaldONWFRQ2lNdXZpVGxKR1NRT0NkWjZSOGxpWVJMZktWZkswbENFYm1hdGdTbWJXMDdtSWJjN3dyT0ZVcmNBamk5c1A3dkdMUkRScmV4RF9VQ3F1THFDaXlpR05RUGJsT09PTWZBbnd0WEFGbTlfQTUyVXVMd9IBrwFBVV95cUxNeml2WlZjMUdrcXV6ZjUtZUVxNzY3WkV3VUtRZXdLRVlFbDA2UEFRWnd1N19OOFl2cWp0RWlWZnZGX2pvUU51cFh5QnFZWU16RWt0RU5sRDJab21oMjdLRkVXaTc5Z0I0LUh2Smx3RzBsdlZpT01UbmNHVEZvSHV3Y3IycUJaZFl5dWd4b3dqNnQzVE9Na1FMc3JobEZmQ0Jjenc5SmFjaFNLV1BsMGJN?oc=5"
+ },
+ {
+  "id": "news-2c7d6782cd3c",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-11",
+  "time": "",
+  "type": "news",
+  "title": "Bill Gates on Nvidia fallout: Very unusual for a Republican government to tell the board what to do",
   "status": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFRERVNKeEwyLWM2SjBibXlpS3BkMGpUdDdPd0hvbWdHamc4WlpWdWhIM3ZUQUx0ZGRRbU4xMDZuaTV0Mlc2N0Q1MUxZdmlEN255OXJIWUo0WWJnQ0J5cU15Z3Nsb1lfb0hYRG9EWFBBck9uS2VJeW9DcDJvYjZDdTQ2Qjl0M1XSAYwBQVVfeXFMT01EdWc2UTlOZUhzMVMxemFsdUtfSHUzbEJySndLbmx2alFUTHdQXzVqU2RtdW5tYjJtblB1ZmNDU1pGN3lxNWNLSU92MWpRaHN2Wld0Y2xTRHA1YjFXbzhfMERkMzF3OENNTWVKbG5XUVFJSzY1V0x5REdmVDM4TGl4ZDU4WG1SYmp5SmQ?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaUNiTGdYSk5sbExTb3l5TkpsZXNSODByT0lTM0Nzci1LRGZVcDNnV2pxMHctWjR2WURpQWVKR1pWQ1FkSDNRQWlZcVVsOEN1MGRVcmFRdTlIcTVmbWYxUTBkazRhM3VCVVZXZ3pYaXBXMU1JMmFFb0VZSmdSSWNjal9rWVNmaENyOVVCcE1iem9VV2VNTHBVX19PbkU2MDBtdW1IUV9Kb2g4dTR5NjdBYm5xVUc4S2x1NDA5QU9GQ2dmMWowM1NNRmJNa1R0czNUTnIzeUxMWFg?oc=5"
  }
 ];
