@@ -12,28 +12,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGw3WjBfZ0pLWm90YmdJM2I5SzVzbnhBUU03STlmR2s3N3pSdXZ4dnllV3Ata1ItUGdUeFdvQmxxeU4zQXlhN0VIMlp6S3BnR1FhZ2ZfQmZXN1BsWHlyNFlEMGs5d3lMcVBrd05nSENZT1E5XzN2Y1N1QlU1RlZHTlNlQVM3OElSTWNrTTJzVTRGWW5QakppcDZWSEFvWkNhOGZrMVVJc1BkWDRuU1RB?oc=5"
  },
  {
-  "id": "news-d50737e9c7c2",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-14",
-  "time": "",
-  "type": "news",
-  "title": "\"115,000 unique users\": the Dutch vehicle authority RDW answers Tesla Mag on Tesla Assisted Driving",
-  "status": "Tesla Mag",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONi1sVldocjNNaVRBcE1NQ3dHNUx0eUNIX1E5azlUT3hMNmZJeWVTOVJtbHBpR2YxRjgwbDBXYlZLNDAtREd2d094QnZZTjEzUVFiYjNxMVV2bXU2SEU3bTRYTHQyd2lIcFVOYkxrWjdUeWVlel81NktYSHVjRXA1NEt2aHpPdw?oc=5"
- },
- {
-  "id": "news-5d57b78c5a8e",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-14",
-  "time": "",
-  "type": "news",
-  "title": "Tesla AI Lead Ashok Elluswamy Asks Indian PM Narendra Modi To Try Out A Cybercab After He Says He's Landed In Miami",
-  "status": "OfficeChai",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeFlMaGh1eEhOQzN5dy13MzZWeTd4R0UxN2tSN2s0WGEyNmdFZjN0VFB6aU5hWTdLVHNacURJSFJ2UlRUb0lEYjdBVTFjMk1CcFNCWHdDanNRdWRwZ2F1bzNiMlY4M3JVcTVqTEl0SG1vUm9ZZWpIeWJHS2JuTC1ISTNqVUZCVGxySzg2ZlloSFhheWpJX0ZwN3Zyc2k1c2g0WHhKRkFSeHdPTHY4V3NPZ2NjckxyWi1oTWVUYy1EV2wwQ0x3TU5BVWxyV29xUVBFVWQwRnB5QmRycFdBRGc?oc=5"
- },
- {
   "id": "news-ef30f7cc9165",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -43,17 +21,6 @@ window.EVENTS = [
   "title": "Elon Musk, Sam Altman And Other Tech Billionaires Attend Trump’s G20 Dinner At Mar-a-Lago",
   "status": "Forbes",
   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekJGblEyYnNxME0wWDZlSlJEMjR4Ymx5dk1WZmNYcERRTWM1VTRsVEVnbFhZU2JmU0s1UndXbkVqRjVaUDdMRi1VT0FBNFZZNF9vaU9hWWM4UEJuT1prVDBLLWlrNzZpZWZyLW1DVi13SWVhcVI2dmEtWTRVZFRCeU0zNTdnUlA2TmxKU3VHamNwV0pZTXdvOHVJdXFPUEdnVnpCS3lyYzIydFFxV1Z2Ui1tdUcyRlc4UjhodU5WalRFSWhIZ0tnWVpEci1qenY3RGlUMHVuWEkyS1JXNWQ1azhB?oc=5"
- },
- {
-  "id": "news-18505a34e73e",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-15",
-  "time": "",
-  "type": "news",
-  "title": "Elon Musk Brings Shivon Zilis to Trump's G20 Dinner After Ashley St. Clair Drama",
-  "status": "TMZ",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nNnFsa1NKMkZjUmRvRnY3UERTajVnNkx5b0xuc2RtTm5VTnp1emd6RVJxdVZhUGpKLWpPSzk1dG4wMUZtM1dxdmxBUWxGZU9Oa3Y2ZmhCZzVPWjVRNmJRRjFzdC0yd1ZJaDFuZmZKUW9TbkdXeFNUMUxnUjQ?oc=5"
  },
  {
   "id": "news-be004513a86f",
@@ -89,6 +56,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWNZVEpodmNMaGhpUzkyNTBZUUFDaTI0WkxKOVh6b0RCbThJbEx0Qld0Ty01d0JEOFczVm1yWld5Q09SdjlaY3pKd3c3a1NSSnFiWlVaUnVtZUxxT3RJUlFRdlcwczZ1dXZuY2NUdU9wYjNaSXpUbWFiTmRyeDZPTWhLRnJSNmN4LXRQQ0hpSEo?oc=5"
  },
  {
+  "id": "news-18505a34e73e",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-15",
+  "time": "",
+  "type": "news",
+  "title": "Elon Musk Brings Shivon Zilis to Trump's G20 Dinner After Ashley St. Clair Drama",
+  "status": "TMZ",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nNnFsa1NKMkZjUmRvRnY3UERTajVnNkx5b0xuc2RtTm5VTnp1emd6RVJxdVZhUGpKLWpPSzk1dG4wMUZtM1dxdmxBUWxGZU9Oa3Y2ZmhCZzVPWjVRNmJRRjFzdC0yd1ZJaDFuZmZKUW9TbkdXeFNUMUxnUjQ?oc=5"
+ },
+ {
   "id": "news-73ede6b8f87e",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -111,26 +89,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVUZlRnE3RGhNN2hNY3NnM0oyU3pySUotdld5ZS1MNVVRODZ4eS1IcG5maGV2YmlXYjBUT3Z3NmZKeDNpVlNlMk5BSE1CbmtXRDZXVFlJN2tNVnpHSzFpUi1lTVJJZ240WjBwc1ZpVnM0YlpQd24xbXI4SFRPMFpORHFoenRNWm5NYkdEa2t4SnpXTFNwd2ZFU3Q3ZzN1OVFDbzRMd05TTmt3Q2doclBXZVRLdmhucjlscEpKSTFTYXdlRnRJV2tXSDc2YXNTM0VaXzdiN2xSa2fSAd4BQVVfeXFMTmdFLThpcjBiaktjeEZNRkxSU29HSEN0SFFhd1YyNzRETVhwUm1GN19nWkFrWVUxUk1Ubk5HU2N2ZngtcE41Z2VxQk10a05lWHBjZUdYWEM2dEQwSTdWVWp2eUM2WnIwUE5KdUtsYkJvZUc0TmN1ZUhrWkVwS3VjeHdzbmRRNS1QZmc4aXRvcmtBa3ExYUFBNU16WkJ1NHJKaFNId0ZDZEs2VXAySFFEZVNQd19EcG5PeTBpUEtVTERPMHZYT1JhcnE5QUFpdG13M3FLZW9IZWJWOWdxUkFR?oc=5"
  },
  {
-  "id": "news-06b7a905d09d",
+  "id": "news-0f9352161e4d",
   "who": "Elon Musk",
   "company": "Tesla",
   "date": "2026-12-15",
   "time": "",
-  "type": "talk",
-  "title": "“Wtf Is Elon Doing at the G20”: Elon Musk Walks Mar-a-Lago Red Carpet for Leaders’ Summit Dinner — Why Was a Billionaire Guest There at All?",
-  "status": "The Union Star",
-  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORFZlclBtVjJQQllydEhLQVBWRXctVGVJVlg0dHlZdmZJcTdia2N2R2pBV25sV0hUQXQ0VkJsMDFBN1pEa1RyTHFHa0szUnlRRnVNdnVBei1vZVREbFJPWTBNblFocEUzV3ZrSVF6a3VyWlZDemFiNEFjc3lLdzV6Y1l3aE1sdXplRWlFRUc5bGg0d2M1d3NSRXVRT2htN2tTYkJONkVJeWhuR1FFbjkwalZxaUIyRGJ0SUFzeW04dmhHRzBKck0yVU01bGh3Z3NMXzc4Y3NBbjd1YmJWVzdSVl95UDBFQkFYR1BxYjcwOHRGYldiWGc?oc=5"
- },
- {
-  "id": "news-cbf329f2d735",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-15",
-  "time": "",
-  "type": "news",
-  "title": "Elon Musk's SpaceX faces mass litigation over AI-generated child sexual abuse images",
-  "status": "The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUDhYUVdkWC1SYUtOR0RoZlExd2FVbHRZNlp0WFRlcWo5cUtqaDFRNVVteXNvZlZxeGN5Y3M4MnpUTGMwbkpqSGdGaENsalhJdGxfZlY0VHZLcjZ6TE81ODhtQjB6R2JPaGxZT3lFeWVTaGkxbnFNVTVqaFBHNHktOHY3TEZMQVZfZTBNbmdGb2VFZ2FDOXhUYzFTSlJFS2dFb3ZJMHdhM0c5SGhEWVBjTW4tbWlCSHlKNVU4WXBqY2RRTVRRZlR2TWVhZXRZOWUxSWlZX2hVVy00QVJucDFwOHpfUklLZ1hVSnFLWHRIWnFWOTBRXzFXeXhn0gH_AUFVX3lxTE5oTzEyMGFVMXl6czBPRFVVTlNHdnRHcG9ONTJzSm1raGI0eVBnOXU0Tll2QUtCbnZFRzNlUEdhWDBqVW5nVUwzUENSU1NRUWJwWlVUYThlVDA5THR5cWFtVGZlN1E2Vngxc2Z4T1F1dS05cG9nMEE5OFpSQlRlS1VwbjVKMUpRMjZHaWxSTEFxWjhIcm5IYlhmLUY2RllDTlVRT2FoaFZOSzlZbzFDOVVJNjFyZGxjaUlySHNaT1N6clNIZHFCUGdiWEFON1pfM042dzA3cG40VTlrZGN5RVM2Y3pwOEtKLWNVUlJZYUFzQWY4RG5ES2xfQmltY2hmWQ?oc=5"
+  "type": "launch",
+  "title": "Andy Burnham walked out of Donald Trump's Mar-a-Lago dinner reception early after the US President unexpectedly invited Russia's foreign minister and Elon Musk.\n\nThe Prime Minister departed the Palm Beach event at 11.14pm, slipping out while tenor Andrea Bocelli was still performing.\n\nPresident Trump had made world leaders travel 70 miles from the Miami summit for what was advertised as a leaders dinner.\n\nYet attendees included Russia's foreign minister Sergei Lavrov alongside trillionaire Elon Musk, who has repeatedly berated UK leaders.\n\nDuring a bewildering speech, Mr Trump described the assembled leaders as great people before adding there were a few of them he did not like.\n\nHe continued: \"You have the killer openly, and you have the killer where you think he is such a nice person, but he's more of a killer than the open one.\"\n\nGuests were served a colossal crab cocktail, filet of beef and sea bass, and American Royal Apple for dessert amid widespread accusations Mr Trump is tryin",
+  "status": "Facebook",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUWlXM0tqZ2xtQm1JdVAxM2FabWVLZUg3VC1wY25Xa2xYcnJTd2ducTBIM1kxckFib0FmSE1sSzZxTEZvS1YwT0dRZUVyLTdRRWo4WmZ2dXJ1b3ZYUTFPamNtdU0wSXQ1ejQ4N0dQZUJid3djd1Q2TVhGUzZyOWJXQkZ4eDRqR3ByM3lKYkVFcVBMLUdPYkl5bjJJQXpSS2ZHdXYzQW1HOS1tQVVDeGg5bWRKOElJbTFGNDBwM2p6b3ZNamNCLWstMmtHb0xXTG4tck5OOW9WVWxMUUp1dVd1cVVlTHliUQ?oc=5"
  },
  {
   "id": "news-665fa12d9179",
@@ -166,70 +133,26 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMm5sVkRidVhKRldOSU9wam1iWjdsdTRsNWo3eEtIN3RpdS1PS0ktSzBpejRvMUxuU004ODFrQ01RREVHbV8xb3NRaFJ1MHlfNFhSdnQzZ0NBTkg5SFZoOHYycTZpV2RFMnlydEg4SktYenRkd3JLR1FFTWZ1T1pDVHpKQlBodw?oc=5"
  },
  {
-  "id": "news-47ea4a7f7986",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-15",
-  "time": "",
-  "type": "talk",
-  "title": "Nvidia CEO Jensen Huang Pulls Out of G20 Summit",
-  "status": "Newser",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcEtMMjE2Z2w3UVZ0ZlBIcDlhQmMtQVRNbTFDQjh5aU9Wa2lkOEtrRzl2WU9Ia0hpY1J1VmV4emJsdFR0bEFwLTFiNU5OV19JYktRVVBzd09vX29GOGVVMGtCeDQ3d3A2WHI3cjV6bGNXVk8yQlk1UTNVeUU0TkR2TEtuazhvQm5vdWtIRVp3ZERMUQ?oc=5"
- },
- {
-  "id": "news-49ff3c3a9546",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-15",
-  "time": "",
-  "type": "news",
-  "title": "Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump",
-  "status": "The New York Times",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXpGV183dmNYZlVvUlhCREIyWW1TWHlhNENTY0VwYWdTS3RGTFlhRHJmYjJUVnhKcVVFQ01MSDVNdnpGVjFoRzMwRVB0Qlp6MjJnbG5qZ0txWGJkVlphbk1fcU1iaUh6YVlkbEU3SzZMQjVoU052VEV1X2JjaGxSSEl6TldTM2tDUDUxTWlqZ3BZZw?oc=5"
- },
- {
-  "id": "news-76a8d9d37446",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-15",
-  "time": "",
-  "type": "news",
-  "title": "Jensen Huang skips Trump’s Mar-a-Lago G20 dinner amid China export scrutiny",
-  "status": "South China Morning Post",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOejJLell5b1AwajZuTzJPd3BMR2pac2VpdG5vUHNwSU0tV1htZ2c3ZHJmRkJfZWpoVFN5cUpQVVB3R1RaME1VQWVXLVc2YWp3dnREbzJWcWdkYjA4dWpFWndDSmtQS0JuMXlvSjdmN25JZmd2dnlRX1JLWXJEWk1YRUtsN3dja0h4dnh2Qlh0T3NVWS1jcTlNUmxIYmFLN0Jub2Vka2Qxc0VJcjQyZ1p5LU9BT1hISTdyQ3FYTzRYOXdldDVlcm5oRG5lMmVFUG_SAc8BQVVfeXFMT1p0eVhUcV8xN0JiMzBpZzJGVGhWYm9IS3Y2blRIbTZDTDBYY1JFVkR4V0JjS1Z6MDRiSm9kdVRvQ1FTSVM4XzhsbHdwZkJSaThWeXRXUHB2c2I4V2RNNlBheWF0U21LV1gxdUJKdzBLb1ppUWU3S0dBVHZFZHZ1ZVVLZE5qaUpIQW5JTGRKbFVtQUtBWERkTmNvNmtaUVk0Qkl6V2FwY1pfUF9TRi1meHRIRUowSTM2VUQ0WVVCV2lKa2RZQldKTGpsZ2xUVTRV?oc=5"
- },
- {
-  "id": "news-cabf47ad46b2",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-15",
-  "time": "",
-  "type": "news",
-  "title": "Jensen Huang was invited to G20 dinner but unable to attend: Sources",
-  "status": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTnNlYzZoZHhFb0ZUSmd2WFhBRHNlQldYVUZwNlBoTUFkNDBCNFpVMXRDUXc3X0I5ZFNwTGlVM2RPUDZFQm1vS1RFRDE3THl1aVNIdDJNQk1PRkUybHdRVnVUekhIV3BndFRrbXVXS29WdmlmUHlqYXRYSzlrVkFkVUpQXzlmMDM1NzRaUEh2dFdjaS1pRnZCMlJsaVBSU2l4bXhsV0U3enQ4UDV6Tno4?oc=5"
- },
- {
-  "id": "news-b5396deb6028",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-15",
-  "time": "",
-  "type": "talk",
-  "title": "Xi-Takaichi handshake, Jensen Huang skips dinner: G20 summit day 1 highlights",
-  "status": "South China Morning Post",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb2Z0cjlBVzNvUUQ0MDBfX3ZMa0NCUV9VeXlfT052QUhBcEUyTmxtRkpPeDFvVk85SXJfV1VSUl9LdF9ZM3JFdDhKczIyOG5BVERGMWpSMDNFVUtJSWNacEFJSVRSUjJxaUNBTjhXVkppYU5KWW5xVkN5RUdIcUJBZmk3NHYzdHV4Tk5xcVZWZVJRZXcxMUxDOUFnSzZMUTlkd2xZUjZTUGZSN0xUNWdpUFlyRmh6RlZGcFE3TEM1bndBWWxkNFRDSE9wS0VIS1JaZGJRQm5lblDSAdgBQVVfeXFMTVY5OWIyRV9oUDNPVWZOQm5vSnVSWmFXaHpEN1cxMjM2VEZ2Uk1iYUR3UVp1MElIMGhmUTl6VGl0NUlUNURPYk54WjBCQS1MRUZsUndzcTJNakg2cnZYNUVhS2phdE1PbTdWNFVxeVFuMkhpSG1EOVgzcHBwNTBFTW5BbndncjB6X0xHbkNDaHJPVG14SDdXQlk4V1Z2X1NmZ1FOZ2pXMW13cjl5a29Wbk1vdktWRGdWcjFEb2RTcVZtcm1scVFvT3VlWUJweDdfWTg1a3k2M0dq?oc=5"
- },
- {
-  "id": "news-0f9352161e4d",
+  "id": "news-ce2fcd621cb2",
   "who": "Elon Musk",
   "company": "Tesla",
   "date": "2026-12-16",
   "time": "",
-  "type": "launch",
-  "title": "Andy Burnham walked out of Donald Trump's Mar-a-Lago dinner reception early after the US President unexpectedly invited Russia's foreign minister and Elon Musk.\n\nThe Prime Minister departed the Palm Beach event at 11.14pm, slipping out while tenor Andrea Bocelli was still performing.\n\nPresident Trump had made world leaders travel 70 miles from the Miami summit for what was advertised as a leaders dinner.\n\nYet attendees included Russia's foreign minister Sergei Lavrov alongside trillionaire Elon Musk, who has repeatedly berated UK leaders.\n\nDuring a bewildering speech, Mr Trump described the assembled leaders as great people before adding there were a few of them he did not like.\n\nHe continued: \"You have the killer openly, and you have the killer where you think he is such a nice person, but he's more of a killer than the open one.\"\n\nGuests were served a colossal crab cocktail, filet of beef and sea bass, and American Royal Apple for dessert amid widespread accusations Mr Trump is tryin",
-  "status": "Facebook",
-  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUWlXM0tqZ2xtQm1JdVAxM2FabWVLZUg3VC1wY25Xa2xYcnJTd2ducTBIM1kxckFib0FmSE1sSzZxTEZvS1YwT0dRZUVyLTdRRWo4WmZ2dXJ1b3ZYUTFPamNtdU0wSXQ1ejQ4N0dQZUJid3djd1Q2TVhGUzZyOWJXQkZ4eDRqR3ByM3lKYkVFcVBMLUdPYkl5bjJJQXpSS2ZHdXYzQW1HOS1tQVVDeGg5bWRKOElJbTFGNDBwM2p6b3ZNamNCLWstMmtHb0xXTG4tck5OOW9WVWxMUUp1dVd1cVVlTHliUQ?oc=5"
+  "type": "news",
+  "title": "'Get some sleep over Christmas': Anthropic cofounder warns of a wild ride in 2027, and Elon Musk agrees",
+  "status": "Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPem14bnVHSnNSTTZFdU1xLVFyLWxjT1BXcU5EcmJLYUd1cGRGQXRmNGxVcmxQV19Ld2hEMjhkR3RwdGZNcHZ4SUEtODZWY1FFVExQT3pxbGlTS3lZOWhKOFZVSlRuX1I2SjRZYVQ1aTJZdWVvOUFNcnQzckpBTzNHa1RHcUNBdk5KSWI2YzhGd01sUQ?oc=5"
+ },
+ {
+  "id": "news-500b24851fbd",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "Elon Musk Attends Donald Trump's Mar-a-Lago G20 Dinner With Shivon Zilis Weeks After 'Not MAGA' Claim",
+  "status": "International Business Times UK",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa3VvSzJ1a1VWQVRPQ2d2eXJ0eEJPQTR1dkZEMTByMWt5anZqSnN4X1pIXzFmUUhZNmUyM21nY2dldTNjN2xmRFA3dlk3ZVJXM01xNmpZdm9lS2dkQkRjNWVGdjFrN1hVbFAtSGVpdFBNTmRPV1lqTmpJZ0x2WjhDYlByM1I?oc=5"
  },
  {
   "id": "news-3c21fb48ba1e",
@@ -243,6 +166,28 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aRFRDaHZ5YlhNN1FwZ0JHYUdmblNIU2lLTmtYeE9OU0U3bWlKUERyd2hQanZGMmtTamJ5YlhqQThiZkd6cGhadXVIQ3lYRTcwZnBFY3lR?oc=5"
  },
  {
+  "id": "news-c786aa37f352",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "Tesla's only Model Y L version quietly gets a $2,000 price increase as delivery estimates stretch into 2027",
+  "status": "Latin Times",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EX2l0WnYxY0NlS1A1YWJ0QWdfY0pOQ2d6THVoUndQS2tLWnY0QlhWdUtuRlg5Z1h3eTd0VlAtQmZWUy10RkNWMTk1bHk1cWNRTmJXVmt0OTR2dlVCZW5KZHh1MXhrQlhkZUNQd1Jpb0IyTkQtOVE?oc=5"
+ },
+ {
+  "id": "news-6456787d069b",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "Woman Gets Her Brand-New Tesla Delivered. Then She Realizes It’s Damaged",
+  "status": "Motor1.com",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GV2VBbjJtVF9oRGdtN25tcWgweEVhcS1PNmxrUURpbkdBWF9fT00wNzc2amJmRk45cGZob1E0Y3RsbnJtRk94OFF0LW5VRmRkZUp1QnFHWi1lV0VBWnRna1AwcGlMSGlMV0tR?oc=5"
+ },
+ {
   "id": "news-ebde637b087e",
   "who": "Tesla",
   "company": "Tesla",
@@ -252,17 +197,6 @@ window.EVENTS = [
   "title": "Is a Tesla Powerwall Worth It Now?",
   "status": "ESG News",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wS0U4YWs2VWxmQUxUZmZlTUpEN2hNakhVczR3TThnd0swRzZyenpELVRhaExkMEJCSnZzQjhTZ3lxa0ZsS0NPbXpIbUFPWTFJZUc4SWV6c05fcUFZNFlv?oc=5"
- },
- {
-  "id": "news-6a5d6274aaad",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-16",
-  "time": "",
-  "type": "news",
-  "title": "Volkswagen Is Taking A Page From Tesla's Playbook With Its Own Chips",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56d0RpWUQwTERZYzNhaUliRHRVRDAzZHd0X1NlaFJSenhkbmk1UE5WUzV5RHlWVVBMVnc4YVJNWUJXZkE5MjN0V3NEUkptNllUWmhod3FFREVuMk1EVGNjOF9PbHR0YS1SNlRyTV8tNGFpaVhORWc?oc=5"
  },
  {
   "id": "news-c6be2f0d72bf",
@@ -276,6 +210,28 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42aS11U2FMYlJ5emE5dlVSWnhOMTN4WTZ0ZGk1WW1FdjhNUUFTWGczZ1NkbnN1X19OeS1lbVZsb293cE8zc2xUNG9STQ?oc=5"
  },
  {
+  "id": "news-e504205082a4",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "Tesla expands after-sales service network in India with eight approved collision centres",
+  "status": "ET Auto",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWF9PZTFQQWQxX3FfNFVzbFBTaU9aejFrOGVmaFM3UDdqUXFQVERwOTRxVGxLcDRRdW1OUHVETnhkalQ0dkd3cFQ3NnVGeWtqcEF1Q3d5bXR1UUZRdGRRTzJ2WTQwRjlubHdWdTFWVkNmNHFvVEFFRFJfSGk5cW10OWVRXzlTRHktZ09TQXFHS0pPTzMxaVVCU3I0MjlQc2dRRlhmbnJnQjNRdUltY3dqRUpabEpCZVFPNnJWR3UzeDFDWllwT3RFalFfUHNRTk1nQlBheC1ZTG4wZzBEbVFqZ0pXVnhhMkRqZDBfSnFR0gHzAUFVX3lxTE1ETWRMT0NmR3JKZS11WlA4YWQ1SURSUUE3WDJfb1Vndm5FdVY1Z3djenNsWmpqSllhQTkzTENhdWtBWjJTN2VCTWZ2QjVVM2paazlPRkluMEhKSzRJeVZsc01TeWpjWS01Mjc5VzFhSFNVb2JxZFJiZFRLdGY5N05VemI5Y2N6WEx4QzVEb0wxcGJmem5QYmt4dUZEUVUxakMxUVRKWE9pYXUyWHhiSkhJRzZqQUNZS3luSS1BZnhZSG9zcHhYeTdIbmpGSTI0T0Z5ZTI2WnRQQ3NTMFZkUVRtaWNpT25ZR2JwYXkyT3JqRWhvSQ?oc=5"
+ },
+ {
+  "id": "news-9bfb45e5fc2f",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+  "status": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVlZa0tDZFBrOTJqX0FnaE42dTdPSGFCQWxuWnNvMjRPNm8xVXRvM3I0TlM3RTRYUVBVZXpFSGhzTS14ZUl2cy1QNzNDSk1EUXp2SUsxWUN0NjJDWmZiOVlMaUlVeWhyXzBXdXN5NnVtNlJ6Z3hJZU9BcVk4bW9CZ1A0NUk5TUxPQ1VYNFViNXFJdkFXSFHSAZsBQVVfeXFMTlFYU3BPbTFzNVE3aGZsLWlUY2Q3LUplMXpxMDE5SHd4aHM2MUktUzNHb3FNelZiRGE0WFhoTTRoMGRaRTN3SzMxcEhnTW9mZThielN6MGY4NGVsaHNKMmpGYlc0bXBnOE1uNkcwRXhrMG9qSTI4aHRab1NZWXBzUHdsMUJfaENLaC02NUM4Z2xGRTRtdG81Rmt6V1U?oc=5"
+ },
+ {
   "id": "news-6a34ef43dc66",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -285,28 +241,6 @@ window.EVENTS = [
   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
   "status": "CNBC",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CTVRHeTIyaWFfamZUUGJQcF9jWE81bmdMbVJ6VnN4enlTbmJ2M2szNEVTZUw5aU9ldDR0V2dHQjd4VVEwYkotbTFJRlhaYnF0TUJQcVNPRk5iam5oUWFuVHBRcElZM0VRMlHSAW9BVV95cUxNT3NqYkFYN0ZFV0ZJVHprTHpRVzJJZHkwd1IwUTlvWDg1M2xEel84bVFaZnItSy0teE1LTXFqbzJaZUxjUU1YWXpleWYyeEhTNWwtRmpsZkZSN3lHTnlBdWg5UW44TW5abzlqSlpsX2c?oc=5"
- },
- {
-  "id": "news-9cea67206747",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-16",
-  "time": "",
-  "type": "news",
-  "title": "Trump said Jensen Huang has the right to work for China ‘if you treat him badly enough’",
-  "status": "Business Insider",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVFZTVnNiZnZrZWNaX2FGOHAxSG9JYzF3VnB3amhLTDhYZThUMkZfYU1TWXJHbV9WempaaW9uQ2tsS2RWa1Z2YnZweURoTXNjVm01Y2dmank0MktOYVBoZi13dU84OVNOVWlNdXJDOGhEZVNBZ2s0TUpHLXpDTXlhYlg4dUJoUWYxanUtZWxUVlZGODF2QmZCQmEzZF8wdw?oc=5"
- },
- {
-  "id": "news-67440b396c00",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-16",
-  "time": "",
-  "type": "news",
-  "title": "Nvidia’s Jensen Huang admits more affairs with foreign women",
-  "status": "The Times",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEVtclpuTlZ6QnZOSHMtcC1iMk1xX01BM05BakJfb0RiYk1EWTJNb0c4SzBubjE2ZjNOM3R2UkhHb0xXamxSbFBldDlsVnV2Q3FsQUlkaFJvZXdGOFJFQVZXYWtKRFBPYlhVOFJJOHVZSUV5ZWF0YTFoRjNnTUlXNnFlOTByTEFWZVh3Zlp3M0xHaGRyLXV4RHR1aDZHOTA3YTJyNQ?oc=5"
  },
  {
   "id": "news-90fae4430b1e",
@@ -320,6 +254,61 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcXBLbERCelVVdHZtYnZvRUFKZy1XVEtvSkpCc3E1SUNjTHU5a1ViQmtvck5Gci13dkd4THFqZkV6dXQ2UkhRNEJCeXhpTnBmSmdnYnB4eDRNRG5EOVJpTW5MRGU5WUFJREE4ekFIRk9zNUVLclRyX1BfdWtyTHV6TVp3c3FrWXE1SXVMelN2N1ktVkJ5WFJ1aUhsSmxtcHpTMGhCVFNTT1BqZ095VWdvd0dteEFtdVd6T3B3QnBNemNSM0paaEVha1JrWnBBcDDSAc8BQVVfeXFMTmtZcXUwZ1JUQjlMVmJlMVFfRTI5Y3l0ZW1QMzVUcUZuLXRoVVd2SVpQV194Mi1TQXdCTkdLTFh5a2xOS2RkMjVGaTFDU05fc20wOEFkMm9NdGhKeWk3LV9TeFBZZVFoTk96TjZUR2RPX09TRHpJRnNYY3pGRzhmREhDSnBNcENDNGZ0WS1BSk43cmdwdURJZTFKczNqQ0hYT0pqNVhlTEhIeUdDYjdMaEhrU2lQZkdna0hrdEt4a3hIUU9EMUFXMEJVZXZDN2dB?oc=5"
  },
  {
+  "id": "news-9cea67206747",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "Trump said Jensen Huang has the right to work for China ‘if you treat him badly enough’",
+  "status": "Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVFZTVnNiZnZrZWNaX2FGOHAxSG9JYzF3VnB3amhLTDhYZThUMkZfYU1TWXJHbV9WempaaW9uQ2tsS2RWa1Z2YnZweURoTXNjVm01Y2dmank0MktOYVBoZi13dU84OVNOVWlNdXJDOGhEZVNBZ2s0TUpHLXpDTXlhYlg4dUJoUWYxanUtZWxUVlZGODF2QmZCQmEzZF8wdw?oc=5"
+ },
+ {
+  "id": "news-884aa7403895",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaGNnVGkyNllMc2owdmFnSkd4THJCd1NUYUliQnNlcGFiMDdOVVg2eXlzOENqT1pFVVBlZHA2aUJhaTM2Y19YNm1JTmhpYlFpQ2ZhMVl0U1Y5ZElpWHJPT25DVGxkUlVSUG1fdGt0dmRBRE9hc3Y0dHBTVGk5YVZlVDJ0UjkyNkhhb2EwaTZ1cXhRcHh3TUIyVGhHRkd1RWg0dGtMMXB0Q0wteC1neTVsRkxB?oc=5"
+ },
+ {
+  "id": "news-67440b396c00",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "Nvidia’s Jensen Huang admits more affairs with foreign women",
+  "status": "The Times",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEVtclpuTlZ6QnZOSHMtcC1iMk1xX01BM05BakJfb0RiYk1EWTJNb0c4SzBubjE2ZjNOM3R2UkhHb0xXamxSbFBldDlsVnV2Q3FsQUlkaFJvZXdGOFJFQVZXYWtKRFBPYlhVOFJJOHVZSUV5ZWF0YTFoRjNnTUlXNnFlOTByTEFWZVh3Zlp3M0xHaGRyLXV4RHR1aDZHOTA3YTJyNQ?oc=5"
+ },
+ {
+  "id": "news-316967ff65bd",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "Trump says he spoke to China's Xi about Nvidia's Huang",
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXBsSnZveWZtOFk3NzFlQ1NHbkFKWElER2VIZHE0MXgtRC01ZGtiaVdOLUc5NUZvTENiWTlSdDM0T2FlbklxTTNyaVpLbEhFSjk4VU40OXZoVnZsV0FqXzJrZjJnVmxIN1B1czVhUk9oV2dRSU9vRWhiT2ZnZVFOSE9Ha0VuVjN5ekdUOUNoT2NkNllzbm9RR2JsXzZzUQ?oc=5"
+ },
+ {
+  "id": "news-d7e56bd2b731",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "talk",
+  "title": "‘Let him go back to making his chips’: Trump defends Nvidia’s Jensen Huang after G20 summit",
+  "status": "Fortune",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ0FSXzBwRU5HSG0yTi02UzVRbkxrS2U2a0QwQWdIWGN3bmxQT2R2MHlSSTdXTmVVamtieHdTdjAzWFBHUEJCSTZSZlV2UXdfSFFVaGZRRmsteFBnOWlUV1ZRenFRbW1ZTE91d3VBRjA5Nkl5QWRadXJzSnBhcHpxN1dGd1k0ZXhENzVDTVgxRjVLbUp2eVAzNml3RmpPanNtMHEtS1BEUWMwTkJ5TVo1cmdRajNQaFN3ZDhIN3JiVk1xS05wbW5yanFYbDllSV9SYnkyXzJja293T0RiRWRYcXpIbHFsZw?oc=5"
+ },
+ {
   "id": "news-b89cd508bb26",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -331,52 +320,8 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1N5OVU0SWJXRDlkZkdvdWxfdVVoNU0wTXBDcnNNdUJIY0JXOUZidDdKVUliZ2V1UGdxb1g2SzlVcERxaFk5R1pobVctbFl1V0JHVWZUcF9ibjBYYWNPQXN1ZEtkQVg4Y0hRZ3k5UGt2NVpoSlVyZmZuSVl4Z3p0T25uZ05YTnZSV0FsMGg5a1pMQllrS0hZdmNHUkFxeG40Z0w4anRLQU95RUJWWHhEdjAyWDc?oc=5"
  },
  {
-  "id": "news-e63b925357dc",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-16",
-  "time": "",
-  "type": "talk",
-  "title": "Trump closes out G20 summit with jabs at Ukrainian leader, defense of Nvidia CEO",
-  "status": "Politico",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTUVqVUpHQkFNWTduX2d2OVdBY1hmVkJwT0FMQzZUUXg3VVlsRGlJb2Y0TnI3UUgtclZwbGM1b2JSVU9ESkI1bE1mb1NRSkZEaGhpN0dwVkVzbjF4dmd6Z29vaC1QZVR2WkxjV3BXRXU2YWtHR1hZYnNXTVA0NFN1dTNjVnpmZGRXZXVWRmFhU0h1dzBFZWYyNUh3?oc=5"
- },
- {
-  "id": "news-316967ff65bd",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-16",
-  "time": "",
-  "type": "news",
-  "title": "Trump says he spoke to China's Xi about Nvidia's Huang",
-  "status": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXBsSnZveWZtOFk3NzFlQ1NHbkFKWElER2VIZHE0MXgtRC01ZGtiaVdOLUc5NUZvTENiWTlSdDM0T2FlbklxTTNyaVpLbEhFSjk4VU40OXZoVnZsV0FqXzJrZjJnVmxIN1B1czVhUk9oV2dRSU9vRWhiT2ZnZVFOSE9Ha0VuVjN5ekdUOUNoT2NkNllzbm9RR2JsXzZzUQ?oc=5"
- },
- {
-  "id": "news-5d510c27d016",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-16",
-  "time": "",
-  "type": "news",
-  "title": "EU has right to vet small deals, but was too late in Nvidia case, court says",
-  "status": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXhrMEJJNDd3R0ozdEZYWWRZQUFkdUg5bzlPd2lyenlCaXBrY2hWNTlpX016akRKb2o3UDZveVpXNUNhd2xfRGxLZEFZaFFMWHBaLXNwN2xNd2JwUHNkand4Xzh4MUVLSldud051cExGcUV2MnE4angwUjFkNlJtaldPU1JNZDYta3pRck1WTUhmV0tjNEFwZXZmeENFSGRSbER4TFNkYnhXd1RQRS13?oc=5"
- },
- {
-  "id": "news-887f84e417f3",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-16",
-  "time": "",
-  "type": "talk",
-  "title": "Nvidia CEO Discloses Additional Relationships With Foreign Nationals to House Panel",
-  "status": "marketscreener.com",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWWtLNHRPUFpMS1hmSkNPVnNKdExMejktNERCcUVhSUQ0eVdrcFJuWWhsV3Y5aV9TTUNmaDBSM3hIQmQ2T1Nfa2JhYkJDRHBidE9OWDVMenA2QjVFRHZHazVycWducWp3MDJuSTZVeWxIUDhHS1pKZnlJNkJmaXJ5OEllZzJCTUFSWUl6T2w1X2dZTXdieHpFOVZLYjJnWTYwR2htbXlLUjVuNTZOWWtBU01fM1VUT0RLQUMyeW9aYndOYWVXUVZPVmlHSTVJZ1M0ZEE?oc=5"
- },
- {
   "id": "news-4d548b2cba3b",
-  "who": "NVIDIA",
+  "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-16",
   "time": "",
@@ -386,25 +331,102 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM0E4VHQ5ZVUxVVFvNDlXSmlRTFpJdlNiUEdZWG9mTTNPdXIyY0JaQ1J0VUQ0ZHFsUlp3VjVBRkdDM1liQ3hDaEg5VDdFZ0ZWRlZZU3lCRFdSWXdveGQ0clhISHBFNElkNmJyTkJMWGVwT3hDX29oeTh1Ny03cFMwSVppcHVyT3RaTEVLc3h3?oc=5"
  },
  {
-  "id": "news-4d3b96855e34",
+  "id": "news-bce65b02bd23",
   "who": "NVIDIA",
   "company": "NVIDIA",
   "date": "2026-12-16",
   "time": "",
   "type": "news",
-  "title": "California police recover more than $200M in stolen NVIDIA chips, arrest two",
-  "status": "FreightWaves",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU2NHUS1fUFB1TkctLU9mUXNnTkkxQjNTU2F2dHczUnFDMGl4X0JMUTZvSzRJd2ZjRUJ1aUk2T3VvcDhBUXo5YmlUYUo5V29pU0Fpd0pNQmtHd0NlRnF5Y1pVT1M3amhxTjNoRWZhWFA5bE8yVklJN0hjZHRqc21VX0ZsVXEyYUZkTkJYYmdVRm0xalNZUXFYdG5pVW5DWDRXR2Rkd2tsajZDMlBR?oc=5"
+  "title": "New York’s attorney general opens investigation into Nvidia",
+  "status": "The Washington Post",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTjREMlFNLXA4WTNjcGhTcnRlVXVvdWJMUGJrQlFlakFLaWEyRnpldWpIc3FzWFlTeXkxMk5FWndMeVVpclB1WFQyQ1VSMk81YXB2eldRS2g5NjNQNnlwa25DYlJPQVNBUGpkeHd2MFBpNlhWVUU2REY0aHB2MkhkQTFfUHowMTcyV1M1d0x5anpyYjNqSW96S1VVaWUtRmZiZThmSFFGdUo1SHNQbTBZ?oc=5"
  },
  {
-  "id": "news-b4aa5c87eb2c",
+  "id": "news-05ad634fc58c",
   "who": "NVIDIA",
   "company": "NVIDIA",
   "date": "2026-12-16",
   "time": "",
   "type": "news",
-  "title": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
-  "status": "Barron's",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy1oaUFfZUxRYVN5VWxSNWtwY3l4bnltc2RsRWY4MWRZV1NRX016eEZ5V0NCWFVpdlAwVkpMcm54S21zbHM0YUdkUHJEdzVlaVBCdDYybDNrSklBc3pmMU4tb29IU2xqWUt3T2ZsRC1Fb1JRYTZIZzNmZDhHc2o1am00eHBEYVJtc3ZYSg?oc=5"
+  "title": "The New York attorney general is investigating Nvidia, a source tells AP",
+  "status": "AP News",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVdIU2pQTnBKMTdvTFc2S2RGQVozUC1xV2tKd0VtYzE2TF9BV0RNRVB2WFFSNTZIUHR1VFNxZkxYVHM0LU95YjVjQURyMmtRc29mdEtzbndTRWtzU1Z0dV9vTVpvNFpySUVHY19TazlWVE51SzAzbDVYb2NDRElvWUdGRGhzREtjWDJWdHZsTlZOOEk?oc=5"
+ },
+ {
+  "id": "news-517ca9666514",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "Lutnick faces Senate over Nvidia scandal with few friends and no plans to apologize",
+  "status": "CNN",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rMklZRlpwcHdzM09YM3lCYWRsU2VicWIxZFlsVlE5SGNoaUpRSDlpZ3dfSnhEYkdqdWRLTzRVaG9YV0ZqdG96V1JKTjBOUjVrbDRNbkhFWlEyNnpOOUd1YzFnQWlYWkc4LWR0MVdB?oc=5"
+ },
+ {
+  "id": "news-5230ba9d6d9b",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "The New York attorney general is investigating Nvidia, a sou...",
+  "status": "seMissourian",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZXNKTjZISkxTLUtOSFZ0ZUJLZFpmX1VBSFM1QnkyRDVHY1FJcUJNQl90bWFDX25UQVdJQ3p5OFNOQTZJdmZ0aTFuZWd3VnZxZmk5RU02NFFJM2xXN2tMNkNzZzAyUHhqRERVcEJPeS1fOE1zbHQtVk15M1I2eUlKTVNSUTkwS0xYZGYwVFZKVWtVZ0hqaUNwVV9DTVBRclpQRkx4dHE0SEhSdTRLeE10V21ydDUxbEVIN2pjTEdoNnRyTTg?oc=5"
+ },
+ {
+  "id": "news-cf36744bc06b",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "The New York attorney general is investigating Nvidia, a source tells AP",
+  "status": "Bozeman Daily Chronicle",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNnliMi02Ump0UFdhSHJJdmVVekltejRwdzdqVFU3WC16TkhYZGpQcVJTQUJ1NEI1dVpzQVlOMm9nNkl4ZHdEcWdmSUg2VzVwOHZPVkRaeVlNSGIzUDk3anJIQkNCOGw1dzRtdFVIZDFEUE9WNVItc05aS00zVnRzNkRneTU0c25lc3hvYXdFeHdzNXhNMzh3b3VOc3lHRlZaMTZ6ZHdNbmNpNjdka05PYS1hWWhzaXhqWFVFV0VFR0VTa3oyZnU5MGxmYkNOTW1hVGlORkZLNHAzLTcxbmhTSG9hRFJOOVpnWEhCZ1NReC1aLUo5WFhpeEhSNXhSV2pHcG4w?oc=5"
+ },
+ {
+  "id": "news-9928487df708",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "The New York attorney general is investigating Nvidia, a source tells AP",
+  "status": "Orlando Sentinel",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWQzh2VUpNWmZGWkdHTU8xdURFcC1qTzk0VnRRRHdzNFF3RG5LbVhIalFhS1JJUVFRV0NJTmxreEVfR1I0c3hCaUwwQ3Y3eW5CWk1YWmR5dlhqaWM4cUdLQ2dpVGFhQjNWNDBoWmFIS1JlYmpEVER4OVlFT2daZw?oc=5"
+ },
+ {
+  "id": "news-45bd317093a3",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "Police recover an estimated $200 million in stolen Nvidia chips after pursuing a fleeing tractor-trailer",
+  "status": "KTRE",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVEZQTmQ1WGMydzhObG5zSEpNLU5fR2JybEZWMC00UHhuaFNrYk9zb0pTekVhbGQwLTNlR1ExSUd2NTBsSVVUOFVzQXk4NjllQU1kbVB1WWdkSDc1Snhjbkp6NWFmYUNhdUNkaHgwRnkxWjlFYkhpenJFbDFOWmR4aVd2Q0diRGViTFRjQkR3aFlDci05XzR5VmRiNllXMGUtaHZKLTRKOVp2U0ZER081MUtvRUphRnZ1YkpZemVJTnlFdjNDcmNGbnVNa9IB3wFBVV95cUxQZlgtdGE1TDROamEyU3F0clYyOHFxNkJNVnp3RzhGTUhSY2VaWEtmME9rM1N1YU9vUXRTTWpxZmg5UlRxbklFNV9tWkl1T0JEazBDelprd2pPN1pPaE44T05kbDJ5aWdaSVVVeUFiUDI4em5TLXM3UDVGVkJBc3l2VXBQX1JzX3JOcTJJTzdPb1NmYzJESko5WnYyNmJ2RWQ4dmVmR1FnR2pLNFpYeWlwSWVFdmotTGw1bXlEU0FKcU5DX3Fna3g3ZjFnLVpqdlhLTDlfRm9GdnhYNFQ3RnBF?oc=5"
+ },
+ {
+  "id": "news-6ec7684e385c",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "talk",
+  "title": "Huang tells Senate panel he believes Nvidia chips are reaching China through smuggling",
+  "status": "WBFF",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQemswNzR5YUZkYWNVSXVEU0JoQ1MtbFRqVjd1UGVmT3Y3VjR2d2Q3bTZIMC1tMllBSHVvUWtHUlBYU3A0WFpiZXpvZTdZVTh6bWVwRDdiQms3MEh5Mmw1OFV0UTVzbERsTld6bUZDQlZEeEFMSEJKZVpyYXBZLTNFVFRtd2dEZ3l3OFFuZHFQRTRXZGdzNXZJU1RNQUptVE9uUVhpMmJ2NVdUdDc0THVnUlU3V1RZX2c4SGRxQjJMQ0d1eGpPdVhGZlEyRDNpM3duSlotSURWcUpNWnF2WW0yQ3IwY3FSRkIyT1FnZTV5YmxCR1U?oc=5"
+ },
+ {
+  "id": "news-84a2c819f0f1",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer",
+  "status": "Seymour Tribune",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmVkTzVsejg5bEl5NEpwZDBoRTdHM3drXzVyZlk4Y2F5NXkzSnhlcjVuMmxPTmRrZkF6RHQ2b0tEUGthRnNiZjVJcUpCYXRJOHR1WGMxcWZTb0gyUDFBMVhOYzdUaEJPS1NvdnJfOWVDNGhtNlVMRVRtXzRVVFJMMDl1cDVPdldwd2ZMTW5qVUtvZnBpMkNtM3NlOUUtTVJQQk1ZWnV1N0loZnZrNk1KR3lpNUFNVkFnank1TEFhZUpYYXVRY0xPVA?oc=5"
  }
 ];
