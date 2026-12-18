@@ -45,17 +45,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcEhMbFJUN3NIaUltdXNZeURzWkJSUXlVRGJOZndkbV9CXzkybE9qQnFrc01TRlpTYU9pZUczUDJYNkpESkNRQ0llNmM5T0NmQVN4Mkp1Sm9XTEpzekM1TUd3LXdoZVM5bGVWT3YzQjBULW5teWhTbTdCMWZfbUItOFJ5Q2xHZEo1LW5MSTVEcVFrOXE5djF5NmZ0X3VCQWI1TjN6YlBFWExpZi15U3g0TkhMSXl1NEMxbWNtTUcwVlR4bUlzRXFFaGZrSQ?oc=5"
  },
  {
-  "id": "news-2aa8a8fb08a3",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-16",
-  "time": "",
-  "type": "news",
-  "title": "Stephen Colbert describes Elon Musk as someone who ‘swallowed a bird cage’ in jab at physique",
-  "status": "The Mirror US - News, Sports, Celebrities and Showbiz",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaUh5SGhDRHdfNkJxTEpFalF2dTY3Qno5TG5saFJMVEk0TzhudGtQV1c5aXpRMHNUd0dVcm84QTZUUFRWdWs2bGhxUDlTbkhRVzlROFF4cTJXcEowanZJT2RjeGlreE56Sk5WaDBKelNoWEdvSVhBNlVnd3lEUWJGa3R6MTBLRktRdmxV0gGQAUFVX3lxTE9KaVZQNkJ2VjVfQXdiTzFpMHNVQmhGREhfNHZTa1VvYkRFUDVnRTNkTVVkVnZQSE9kMkF1ZHRqSmlXTGVTZGFhT0NqWE5Kc3ZVT2NnX1VJRFVPaVk5Qlo1TUJFZ2tod0IteE5HNUlYb2tkZ3ZjREpTakxScHRiNUVoYThveEVPeFVKMkVTV0U5Wg?oc=5"
- },
- {
   "id": "news-c786aa37f352",
   "who": "Tesla",
   "company": "Tesla",
@@ -100,15 +89,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wS0U4YWs2VWxmQUxUZmZlTUpEN2hNakhVczR3TThnd0swRzZyenpELVRhaExkMEJCSnZzQjhTZ3lxa0ZsS0NPbXpIbUFPWTFJZUc4SWV6c05fcUFZNFlv?oc=5"
  },
  {
-  "id": "news-e504205082a4",
+  "id": "news-12d1ee57ab6f",
   "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-16",
   "time": "",
-  "type": "news",
-  "title": "Tesla expands after-sales service network in India with eight approved collision centres",
-  "status": "ET Auto",
-  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWF9PZTFQQWQxX3FfNFVzbFBTaU9aejFrOGVmaFM3UDdqUXFQVERwOTRxVGxLcDRRdW1OUHVETnhkalQ0dkd3cFQ3NnVGeWtqcEF1Q3d5bXR1UUZRdGRRTzJ2WTQwRjlubHdWdTFWVkNmNHFvVEFFRFJfSGk5cW10OWVRXzlTRHktZ09TQXFHS0pPTzMxaVVCU3I0MjlQc2dRRlhmbnJnQjNRdUltY3dqRUpabEpCZVFPNnJWR3UzeDFDWllwT3RFalFfUHNRTk1nQlBheC1ZTG4wZzBEbVFqZ0pXVnhhMkRqZDBfSnFR0gHzAUFVX3lxTE1ETWRMT0NmR3JKZS11WlA4YWQ1SURSUUE3WDJfb1Vndm5FdVY1Z3djenNsWmpqSllhQTkzTENhdWtBWjJTN2VCTWZ2QjVVM2paazlPRkluMEhKSzRJeVZsc01TeWpjWS01Mjc5VzFhSFNVb2JxZFJiZFRLdGY5N05VemI5Y2N6WEx4QzVEb0wxcGJmem5QYmt4dUZEUVUxakMxUVRKWE9pYXUyWHhiSkhJRzZqQUNZS3luSS1BZnhZSG9zcHhYeTdIbmpGSTI0T0Z5ZTI2WnRQQ3NTMFZkUVRtaWNpT25ZR2JwYXkyT3JqRWhvSQ?oc=5"
+  "type": "launch",
+  "title": "Pickup Truck Crashes Into Tesla Cybercab Within Days of Miami Launch, Police Cite Driver",
+  "status": "MotorBiscuit",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNenpsbmdtaVpHR1N1WTdfanRtZWVlVDZvSUpUdTY3ZksxMXlKN1Z5U0FPNC0zRk9KS3kwRHRZY282MlpycEtPNUJZWDFfQ1o4Mm4tcGVraFBHUFA2dWxkNGllZmN0dmpaejVxbHhISGI0OWRGZkloUnlUbnZZY1FKS0NVOTBSUXBXTnpwYzdJMFFqSFVDM2lWdkJadFVGTVZrXzRUSmFnUEZTbm9Vb1REYVJ5UVNzTFhH?oc=5"
  },
  {
   "id": "news-30bff21cda24",
@@ -232,17 +221,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZTNzTk1PazRuRXktVlczOGVFX0ZXcVU4bE9GVVczQm02VnBaaFBGVzVrTEd3U0laRHo4cFduTUhidHR6c2tFTkI1SmVINmhBVjEyd0lrdEZac01OOU9nNHdvV1hYdk1Jbk5SYnZyMUF5NnVDd3JIRTFKMXJQZnNHTFR6bHlNOWN4WDZLdk5kaXFoS01lb3k1WmxjQmlkMHVTOThMMVNkVUtVRm5JMlg0Q3AySzhqRF9HNkkyWmVIX3NhODA?oc=5"
  },
  {
-  "id": "news-77f8170af07d",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-17",
-  "time": "",
-  "type": "news",
-  "title": "Raskin blasts Blanche and Patel over Jensen Huang investigation; demands briefing",
-  "status": "ABC News - Breaking News, Latest News and Videos",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQlZhVEpqZDZ5Y29iUUdYRVNsUnExSGFrOWNGQ1VGb3RYLV9acW16aExSbmI3T19rNFR0UDh1Q2JZbnMzblZ4VDgtOXp0U3dLTjNhQzhRVGt2aWJ2UnV2WG55XzNuQW82RUlJbm9IWllwby1KLU9mZkxHLTBqZDBoQloxdW43aHc1aXo2REZUeW1kR1U3OHM3eThBTEtxYXNKNV93eTlfa0dzamx0YVNN0gG0AUFVX3lxTE5GRG1HSXRZUzBzVnpzWXVrdDhaYTFzWks1OFZZSi14TE1WX2NhQ20yOE42ZXN0a3B4U0lzbWtBSjV3N3BFay1qN0ZkVkloQVBoVmtrVjhUSzVHNVU2TWhZdmtrb25QN3U3VHBQNl9oT01zNTAzNXd6Rk1xSGdubWZXeGR3OHJyRjFmYlhlTFJDc0otdVlTcFB0RUtaOG0wQ1c5dGRlY1FYNzhwSzZJdUtTLVZWLQ?oc=5"
- },
- {
   "id": "news-e8e8f3a992dd",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -252,6 +230,17 @@ window.EVENTS = [
   "title": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded",
   "status": "CNN",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5"
+ },
+ {
+  "id": "news-77f8170af07d",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-17",
+  "time": "",
+  "type": "news",
+  "title": "Raskin blasts Blanche and Patel over Jensen Huang investigation; demands briefing",
+  "status": "ABC News - Breaking News, Latest News and Videos",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQlZhVEpqZDZ5Y29iUUdYRVNsUnExSGFrOWNGQ1VGb3RYLV9acW16aExSbmI3T19rNFR0UDh1Q2JZbnMzblZ4VDgtOXp0U3dLTjNhQzhRVGt2aWJ2UnV2WG55XzNuQW82RUlJbm9IWllwby1KLU9mZkxHLTBqZDBoQloxdW43aHc1aXo2REZUeW1kR1U3OHM3eThBTEtxYXNKNV93eTlfa0dzamx0YVNN0gG0AUFVX3lxTE5GRG1HSXRZUzBzVnpzWXVrdDhaYTFzWks1OFZZSi14TE1WX2NhQ20yOE42ZXN0a3B4U0lzbWtBSjV3N3BFay1qN0ZkVkloQVBoVmtrVjhUSzVHNVU2TWhZdmtrb25QN3U3VHBQNl9oT01zNTAzNXd6Rk1xSGdubWZXeGR3OHJyRjFmYlhlTFJDc0otdVlTcFB0RUtaOG0wQ1c5dGRlY1FYNzhwSzZJdUtTLVZWLQ?oc=5"
  },
  {
   "id": "news-706ac0bc25ff",
@@ -274,17 +263,6 @@ window.EVENTS = [
   "title": "Raskin Wants the DOJ and FBI to Explain Why They Didn’t Investigate Jensen Huang",
   "status": "NOTUS",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4ybDkwc1JsNVlmX1NyZTJ4bnBic2k0WlNrVHRsb0h6RUpCQklkMllDcFZiRGZxRVlwdEt3MnZfSjRtT0FRX1g1SVd5d3ctYXBMeHBKSE9LVWttZk5iOERUTlI1LWRMX2VfYUQ2NWJ4SzhMaDgySTN2ZEdad0RrQQ?oc=5"
- },
- {
-  "id": "news-72908b636949",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-17",
-  "time": "",
-  "type": "news",
-  "title": "Jensen Huang and the hidden cost of ambition",
-  "status": "Denison Forum",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sbkpNd1g2X01NMlRPUGx3X1ZsTjB3eVc4RW9pNzRibGU2MGdXc3hxNG9faWg0XzctSVJWanJfV2lrVW40NFdhejQ5bkxUbEdBLW02YktWWHBMWlpieWhIS0s1TFZ2dW56a2l5V2FaemFERm1vWnJHbV9hOEw4YU0?oc=5"
  },
  {
   "id": "news-58ee41f37146",
@@ -386,37 +364,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYUlkYy1TR0NyNEJEa2ZVejBXREh5cHRieE5pOGlySExpaVkzSGtyQzRCNm10WDFYZ3NvLXY0Q29Tc2NUQ0gyYW9fQmJPMEw5ZzVuVGhVNmdYa25kOFptOW9GLXY0OU93aWpRN2VqeEN1TmdXc0xwTVNydUQ1SHFtVHpVUVo0Zw?oc=5"
  },
  {
-  "id": "news-10ab40b05e09",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-17",
+  "id": "news-26ea8b2b958a",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-18",
   "time": "",
-  "type": "talk",
-  "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
-  "status": "Decrypt",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM2I4TWJYSEY5SC14M1VCbTJqeEd1dnllUGtoNXc1T2ZEWW9FS296YWpNZDFfQU5SQ2pyZHdvMUFfS2pOZDk5dkdDMGd4S1c0MFlFaHE4Zy04LU5WeTNWdmtWQ29jOFUxVXRkdWk0ZTlSNlhWa2xjbW5GUGo2OFdQSXBsSTBTV0s2Y0M2d0lfVE1lNWt1NEE?oc=5"
- },
- {
-  "id": "news-5b089ce532f1",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-17",
-  "time": "",
-  "type": "talk",
-  "title": "US Senate Panel Seeks Testimony from Nvidia Chair and Board Directors",
-  "status": "Modern Diplomacy",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2NDZkpLSFhyYldHWkt4S1FmSDNwbmRYYWE0ZUFKYnJ6bExyYk9COUhpNjgzOTd1eERBOHhVU0t3SmhlV2JNdmdLMDZoSUFMZFRfZGlCbEJqa0VReXQ1ZHNQaTNVWW9NNUp1M2RqbXYwU1NXdnFhRzhVRVFBbVhLVkNBaks5dENZb3JlTXdTamlJSXRrVWEyQXE5eEtlMm9YNmlzRXUwamVTLTh4?oc=5"
- },
- {
-  "id": "news-bdd8d0ae973a",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-17",
-  "time": "",
-  "type": "talk",
-  "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
-  "status": "Delaware Public Media",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaHMxVVowMUNiWmc4WjA2VDFNSk5ZNkVmMFB5eWxJdTRaSGRyLVJRLWxPRFhncFlBZ3E0TFYyek1vLXh0T0dZaldQTW5nMldpUFFLRHA3Ulh5cWY0SGc4SngzdzNZTDA0emt3MWsxYVhJMXcwMU00N3lWLV9tRkV2Rmw4Slk0SjdzVGdSR21fclZrb1h1S3BHVk1PbzhySUZsRTF6dFBDMzB2dFQxVllLQ1Z5c1Z6d09DbWEzY1RpcEdleThDYVhWS2o4eWc?oc=5"
+  "type": "news",
+  "title": "Jimmy Fallon Crafts Christmas Cards From Trump, JD Vance, Mitch McConnell and Elon Musk",
+  "status": "Yahoo News UK",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc2x6RTlZS1ZIVHAwYW5EYlZZckRSVzYtbjY5WVMwUGZTQ3BQTzFMQWszWHhJUlp3ZUhDZV80TDZZZlkzdFI5Sjd1U2cyQzFsMnJqR0lRWEJPamw2czBNUXEzOTM4T2MycnpsN3NxUzl4SWlpMVdQNzJqbTF1cXM4V3VR?oc=5"
  },
  {
   "id": "news-3d3b284ffe98",
@@ -428,5 +384,49 @@ window.EVENTS = [
   "title": "What Tesla’s Solar Roof Exit Means for Homeowners",
   "status": "ESG News",
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OeS1hMWlaMXUyLVpsVGM1NDVwM2dnMWxFbkFmQThYWE5HN0YzYzQ4RTZzZ0drenRva0o3OEtxeWw3OFZWRXNHYUFuODN6U0VLRjdBb29vc3hHUDVFVjU3TGVseDRZZw?oc=5"
+ },
+ {
+  "id": "news-5350707df271",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-18",
+  "time": "",
+  "type": "talk",
+  "title": "'Counterintelligence catastrophe': Republicans and Dems speak out after Jensen Huang's classified hearing",
+  "status": "ABC News - Breaking News, Latest News and Videos",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUWFGdHJoT19Tb0xNajlVN1lOcFVGMUlpdzN2bTNTZ3kyMUp0akpoZER1czJQaldONWFRQ2lNdXZpVGxKR1NRT0NkWjZSOGxpWVJMZktWZkswbENFYm1hdGdTbWJXMDdtSWJjN3dyT0ZVcmNBamk5c1A3dkdMUkRScmV4RF9VQ3F1THFDaXlpR05RUGJsT09PTWZBbnd0WEFGbTlfQTUyVXVMd9IBrwFBVV95cUxNeml2WlZjMUdrcXV6ZjUtZUVxNzY3WkV3VUtRZXdLRVlFbDA2UEFRWnd1N19OOFl2cWp0RWlWZnZGX2pvUU51cFh5QnFZWU16RWt0RU5sRDJab21oMjdLRkVXaTc5Z0I0LUh2Smx3RzBsdlZpT01UbmNHVEZvSHV3Y3IycUJaZFl5dWd4b3dqNnQzVE9Na1FMc3JobEZmQ0Jjenc5SmFjaFNLV1BsMGJN?oc=5"
+ },
+ {
+  "id": "news-d3ec15d93fe5",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-18",
+  "time": "",
+  "type": "talk",
+  "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe — sets Dec. 31 response deadline, Christmas Eve for Lutnick",
+  "status": "Tom's Hardware",
+  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPaVlZQkJLSFh6bWx0TEM4T3B4UXRvMW9xNTJDSzRpb1ZmUDVCaUZfTGRaMXU4NWpQXzhVamtjTlBqNXBCemtuU3lXQ25kWE1VVS1CX05xZDZyUjdDQjZ4RS1RRVNRSnZjVnFPMVZVM3lRVXcxS0Q3Z3ZCOThXUFVyRlhXTU41VUV4SGI0bW1OMGhmb1lvN016cjB0Y1IzUTRwWnFESUZ1MTFkS2RLbUJndHR3TjByczZFc3FSTERoM0tSX1VZeVp1bzhBRjNxS2ZVSTk1Z291QlBWeEs5N0huUFpVTlExY0lSU1dZRGdKa0F2Y3hrZzZ2R3lYREx5ZmkwWXRObHBrZXNzMzd1YkxaWmFn?oc=5"
+ },
+ {
+  "id": "news-1ed14052e0c6",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-18",
+  "time": "",
+  "type": "news",
+  "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5"
+ },
+ {
+  "id": "news-9cf6cc6ba2b1",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-18",
+  "time": "",
+  "type": "news",
+  "title": "DW News. . The US Senate Banking Committee grilled Commerce Secretary Howard Lutnick over China's access to advanced AI chips from Nvidia despite export restrictions. Lawmakers were particularly interested in finding out why Lutnick delayed adding Megaspeed to a blacklist for chip sales. The Singapore-based company led by alleged Chinese spy Alice Huang, who had an affair with Nvidia CEO Jensen Huang, funneled chips to China despite export controls. #DWNews",
+  "status": "Facebook",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNHdQYmZnc18xRFF4WHkyUk5RdzVBSEVpSFdjR3JvSmZ3ZkF4RjBYZnVIVlFsTzl5dE9hUUtHMXVoUUxZY3lYSjFVZDdlTHlSTk1uaXpQbGlZSlhoNmRlaG1CYWU2WVRJVnVsLUJuYk5tTDJJZDdCUVZkaW9XR0VWdDloX2cwY1BMVy14cm9ULW0yTFJsa3ZRLVhlcENHTjJQQ2k5aVdNMmhKR2NvbnVXdG8xa2x1OTRwQ0JtQkxyTm5TOGIweVRVWEcxT2loYWNpUEFsX0NMNFhmTUJ0TkhpbGh3?oc=5"
  }
 ];
