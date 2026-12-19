@@ -23,17 +23,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnhWQ1hPeC1BbEcwcm9leXNNVjBpSERKWE9IaFhXMGQ0Unh6bkU1VzlNWHFoYWl1Y195TXF5Mko0aFJyUkpDbHFXUWctSG9DdzVlQ3E5S0ItOTd4UnMwbXVGVWNaM3ZFVzFZYzhFTkZJYTRZb0pIZ1VhZ3ZUaVNtcFRaZDVjNVVlbkJjd21veHZwdEtLU21pUw?oc=5"
  },
  {
-  "id": "news-81376d4636c8",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-16",
-  "time": "",
-  "type": "news",
-  "title": "Rogan locks horns with William Shatner, defends Elon Musk's Twitter purchase and DOGE impact",
-  "status": "Fox News",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWFlN3pySm9rd1JQYVJjVU5ZRVUzbWxPLVJya2hKXzdJOERoVy1kenpTWVpUNWVHM3p2YUxUNnhWX2g1OUJjeWtlU3pESEFLa2hZUE53dDFFdFE0Um85OUZOSUttdzNnR29kSllQSWowU3hwdGtwYS10azgtVU52ZTN4ajdqQ3pzTlJRbUxlTHE0S2NWOUsxSF9UUjVKTHN2emtqVDNtVHJWYTc3ZzJ30gG0AUFVX3lxTE9VamJ2ejN3SnI4NzJjSjZNTlAxSTh1czJmUVJGNDFJcFAyRUdYZlRUc1BiMGpySWhxSGlrdkVITWRWUHgtRmpJUEk1empqaWRZRFlKLS0yRHBfRWRqTGJJVUZSODZjclZZMWlRZE5EdE1UbUxBNFY3dzFOTFQxZk5pMkFON3AtMU05OWRnd05TS0Z5V1daanlMMVByVmtyS3VfN1g3dGlBcU9GdkY2MDVmajVKSw?oc=5"
- },
- {
   "id": "news-c786aa37f352",
   "who": "Tesla",
   "company": "Tesla",
@@ -45,17 +34,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EX2l0WnYxY0NlS1A1YWJ0QWdfY0pOQ2d6THVoUndQS2tLWnY0QlhWdUtuRlg5Z1h3eTd0VlAtQmZWUy10RkNWMTk1bHk1cWNRTmJXVmt0OTR2dlVCZW5KZHh1MXhrQlhkZUNQd1Jpb0IyTkQtOVE?oc=5"
  },
  {
-  "id": "news-3c21fb48ba1e",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-16",
-  "time": "",
-  "type": "news",
-  "title": "Why Americans Can’t Buy Tesla’s Biggest Rival",
-  "status": "ESG News",
-  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aRFRDaHZ5YlhNN1FwZ0JHYUdmblNIU2lLTmtYeE9OU0U3bWlKUERyd2hQanZGMmtTamJ5YlhqQThiZkd6cGhadXVIQ3lYRTcwZnBFY3lR?oc=5"
- },
- {
   "id": "news-f4b488cd22c8",
   "who": "Tesla",
   "company": "Tesla",
@@ -65,6 +43,17 @@ window.EVENTS = [
   "title": "Tesla Cybercab causes scare after going off course",
   "status": "NBC 6 South Florida",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNDk2ZWRFY3ZVQWQxNnJXdVgwbTFxUDZnbVFsV2kwLTc2NzM5Y1FQSFFXajlOVElVUWx2N05wZTJrYkt6eGFIdFJhSmtvQUJaWXFQaUZkeG1KRS1JSmNsTFgwNHpQd3k5Y2JVaVBZQUhqM2pDNnJjLTdTemdqWmFsSnR1WTBLajZjZFB5Z0J0anp3MWUtUzhWMVdUeTI1SXhRMU9F0gGrAUFVX3lxTE81czU0V3h4SE1Tc0VGZ0NIOTlGTTU0V3JJMmtTd0l6TGNUcVp1SWZvSU9RWi1icTNzeU1uemJjNElCX1Z0QUJpYWkwLUZMNGRDWHJteXdEczVhSXotWmlOSFVwczdCeHh0ZmJ0cDA5WkVvbE5vMkxkQTczanRRVFBHT2ZzOUpNUWlaLVFUcHdHVThvalZaLU1NZzl1ZFV6UkFsaEtlYVNhSWZ5Zw?oc=5"
+ },
+ {
+  "id": "news-3c21fb48ba1e",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-16",
+  "time": "",
+  "type": "news",
+  "title": "Why Americans Can’t Buy Tesla’s Biggest Rival",
+  "status": "ESG News",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aRFRDaHZ5YlhNN1FwZ0JHYUdmblNIU2lLTmtYeE9OU0U3bWlKUERyd2hQanZGMmtTamJ5YlhqQThiZkd6cGhadXVIQ3lYRTcwZnBFY3lR?oc=5"
  },
  {
   "id": "news-056a83161353",
@@ -166,17 +155,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWEpiSUxMWFlOOTc5NlNyQ1RiV0xwMmNGamZ2X2llTlVGVWpiQ1FRVFJDVTdUR0ZRc2dQT3lLSXJ3bE85d2NxSTd2eXRNNk1RcVBFX1FiZURoQ3hYSEJoS2o2VVk2UGtJd3QwbGQ0Z1BFMTgtTkVUekJ3TFdPaWpZY010WWlEcDdtNS16djNBNGNDV2Y4TG1RQlNjdnZxczlDZ09nc01YTWxnMWkxeE9UX1I1d0FkaHYzNlNnVTlQUnk0YnUwd1hSeg?oc=5"
  },
  {
-  "id": "news-b16c1196ad53",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-17",
-  "time": "",
-  "type": "news",
-  "title": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'",
-  "status": "PBS",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZTNzTk1PazRuRXktVlczOGVFX0ZXcVU4bE9GVVczQm02VnBaaFBGVzVrTEd3U0laRHo4cFduTUhidHR6c2tFTkI1SmVINmhBVjEyd0lrdEZac01OOU9nNHdvV1hYdk1Jbk5SYnZyMUF5NnVDd3JIRTFKMXJQZnNHTFR6bHlNOWN4WDZLdk5kaXFoS01lb3k1WmxjQmlkMHVTOThMMVNkVUtVRm5JMlg0Q3AySzhqRF9HNkkyWmVIX3NhODA?oc=5"
- },
- {
   "id": "news-884aa7403895",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -243,26 +221,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GV3ExM1M0dDFSMDBEMHhLbGtTX1U0UmphY1dKNW5MbVB2c0JXNGFyUEl6YUxuWkxuOUQ2UlVGdy1PSzhUUUFjV3FPWDZsT2JsRTA1dzNESk9yV1NlV2hYWdIBXEFVX3lxTE1vNkljTGJQSk9HTXpuRUJDYXRWQjVBWXpLakR3M3pFUXpITE56UG5tZkVxS1REdHhsNEFnbG56SFlIOWQ4QzlRcXZJdi1KTGQtdGhHZUktb3pBQTlw?oc=5"
  },
  {
-  "id": "news-76099e0af920",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-17",
+  "id": "news-7f0545eb784f",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-18",
   "time": "",
   "type": "news",
-  "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
-  "status": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORVNUTXR3SXMzaXVTVmtTZFVMMGxra2xaeUhuOTcwZ2I1RFJPWU1ieTdHSnBtLVFBSXAwNWRISEVYV1hIblpUSENkTUUzVVp4d2R1dFN6cEN5VlljNXF4RjBseFdLeFdJbDVFWUtoOFlfamhXbG1teHp0dVA0MkRHNUptM0g?oc=5"
- },
- {
-  "id": "news-152a66cabc14",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-17",
-  "time": "",
-  "type": "talk",
-  "title": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports",
-  "status": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5"
+  "title": "Elon Musk's Complicated Family Tree",
+  "status": "E! News",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fVnI4WTByWkhtSEYzeVZIVUExMGFST3VVMWEtc2FsdDRIU0llR29MN0pCb3cwLWZQZXhPOUNmbWNobXhwTFFwSWN1bFNSNFN2dmd3ZllvSk9hbVEydGFZdnVSTlJJWDV5MGFR?oc=5"
  },
  {
   "id": "news-26ea8b2b958a",
@@ -320,113 +287,36 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GU01YLTd1enZNNkMyS1l0VG5LV2JPNVJvdW0yb01nR1BJdTZ1OFdJV1doWHRodnlycm5PRWhLdGd1UmdUYVY3Mm16X0JtZnRsRlNmU1dXZWlqYzlfc1I1OUFNdG0wZUU?oc=5"
  },
  {
-  "id": "news-b951edcd7811",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-18",
-  "time": "",
-  "type": "news",
-  "title": "Additional Nvidia, Commerce officials summoned for hearings",
-  "status": "Roll Call",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSzFTQUdac1BxQjNfd3dHcURwMjRQVXRnVUp2eU4zc2JPbWVIN0hOTjFrdnlCcExoeUNuNmRPaHVhQ0hsYU90eGRjaGRnY2V2UkpuQzBSamE3NWZuekF1OUFpMFR0dHF1WkhrMnpxVDJYY2wzY0JzSENwMFdHcnE3Q3RqN2xJb1B1UTExblFucmFJODRi?oc=5"
- },
- {
-  "id": "news-3e7e7da1f2ba",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-18",
-  "time": "",
-  "type": "news",
-  "title": "DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
-  "status": "Virginia Business",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzlZaUZrZDZLOHBFV1p2ZGc0UmkwVVhXanRaanNqdTBQVHN5Tl9GN2ZtTm5NeGxtYVdMX2R5OGMwdzFTUXFMcnFJM29XblVQM28tWlI5WTlyd1BRMV9pSFFzRVp4RXU3V1lRb0RhM1VweFV2LXItejF5Tm80TTI5TExvdk9Za0p1cUR2Z3RCRlRrVmxnTVE?oc=5"
- },
- {
-  "id": "news-1c859e8f4404",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-18",
-  "time": "",
-  "type": "news",
-  "title": "Exclusive-DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
-  "status": "Sacramento Bee",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51WGRjX25SdEVEaUxLYzVBYVZrWjdRVW5YYWFvQXdtMzNVeDR2Y1JqYWdrM2MtT01RbElBUlNBT0NCSUQ0dlR5ektnZzg0ZkVYaHhQcVRRdHJ6c3JiYnBDOHBVU0pLcTlsWXc?oc=5"
- },
- {
-  "id": "news-3001f36f8df9",
-  "who": "NVIDIA",
+  "id": "news-6126c7e77893",
+  "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-18",
   "time": "",
   "type": "news",
   "title": "Nvidia board consulted US national security officials before Huang's return",
-  "status": "Fort Worth Star-Telegram",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFBRYU1Ec3kzYUJ6dko2VDVlMno3NUpfQ3ZhNHZ1SFdSVkhCeWRuZTRtcUZobFMzV0lwLWNPR0RSOWFmZzFWMHN3a2UyT0l6Nm9rcFNaem16VzZ4WHRKUWZxR21oMmNQaGxvLTZmOHFhdkxXUDZGb2hQRlQ4X043Wko2UGU?oc=5"
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5"
  },
  {
-  "id": "news-a02566024c0b",
-  "who": "NVIDIA",
+  "id": "news-0e70289c6456",
+  "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-18",
   "time": "",
-  "type": "talk",
-  "title": "Lutnick Tells Senate Panel Indictments Are Near in Nvidia AI Chip Diversion Probe",
-  "status": "AI Insider",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONWZqSHdNNG90ck9jX2MyOVNXR3dBQVhyUkhxTVhpSFpxbkc2Y0Y3Ym1yZzl0cWNUa0NnbDVVX0dpckVQd2N4SUZEV1I5eldfNm93Snc3VEl4M3B4MmVvMng2Mlc2RkltdXJRZDFtakNJdy00ZVVpMU9uYi1udlFINUFqVjFSMW1UakF1RDFNUlZ4N0JCUkc2TUVWYzVoTjBGQnlLaC1pOENPOVB3ZWRTYWpjdHBubjRuT0k4?oc=5"
+  "type": "launch",
+  "title": "Nvidia board reveals it consulted top Trump administration officials before deciding to reinstate Jensen Huang as CEO",
+  "status": "KITV",
+  "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNbk5Qb0RYbUJiWHZIdnpyd2p2djBlN1FVTGJUMGhFclhHc05QVC1PeTJSYUJqX3o4TzQxcHVtZVAwSm9KeHVTaWkwSFMyb3JvWEVCckxmZDlTM0IwaGF2SEQtUUU1d3Z0c1BERy04ZW90R1B1c2N2ZWpRZldNVFM5SUF4RFpLTmQtTHo0dmlNWDhKeGNUZ2NDczR4cXhmMFhLMVdJR0NWelA2RnU4V2EyREpaTTh4V3BEa3VnNzVzWXNVZktGYXV3bnZyNXJSbUFhN01yNUtFd2JvR0xheXFzZ0ZjdEw2Zy1fWVA3LW1Ub3FIV3o3T0hyTkx0ekdoQXZ0Qk1vWmJ1czhKb3ZyMjdVNDNjWnNaSGpvVlIzRFh5ZEE?oc=5"
  },
  {
-  "id": "news-fef6af54b3ec",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-18",
-  "time": "",
-  "type": "news",
-  "title": "Exclusive-US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
-  "status": "Fresno Bee",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MWE01bnVrdTkyQVZtcmlSV0JpSVlxYldNMTlnTUFhbzU4clRjVzd6eXhFdlJQYXdfMFpWTzhac1NRTzJEM3NPWVllLUdFcVlWemxNc09rSkJfVEZadE5xUVF3eGVwMVE3N0NhVHVDMWdLaU1IMjBsdDlTMlNvWms?oc=5"
- },
- {
-  "id": "news-938634c5e88c",
+  "id": "news-1496e0c8c8bf",
   "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-19",
   "time": "",
   "type": "news",
-  "title": "Nvidia CEO Jensen Huang Disclosed Additional Relationships with Foreign Nationals Behind Closed Doors on Capitol Hill, Sources Say",
-  "status": "Thought Catalog",
-  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZGxFWVUzMG9pb1JHbEJJVkg4bmpzejdLT2wxYWtpX3JRdm1vMXB3bFFNaHVoNU9VOTl2cUlia0ZQZzd0dDNWZFExNHdvQm5IelVWZjlBSHlsbVVvdkgwYW45Z25VWE5famlfUldLeVF2QTNoVTU1MkFhc2FoV2p6aHA0RW1lLWxGQzJ2SURtdmNtYTF6b0lPM2hNVDZRQ05oWkZiaDJqZUZ4UTJTWjZVbWp6NnpaR2FRTGh0LXItMVF2bjU1c2NURENaakpsV3JyWTctbzQtRjZBcGVlY3N4SjQ3UUNoMzhZUUw2eWxNOXRmRGhReWZaX204Z1lGVXZmTDBaOHhLS1dXenBh?oc=5"
- },
- {
-  "id": "news-e433c4108595",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-19",
-  "time": "",
-  "type": "news",
-  "title": "DOJ sought to question Commerce official over Nvidia chip smuggling probe",
-  "status": "The Journal Record",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmJHZTBPSmxKdmkxbTdWbWcwV1hZUUpBZnZ6bjkxVmR6emE1dmh6elRINVY1LUhrX3NlWmQ2WmtKWkdyZWtuQVJEcVlvWHpCVUV3WHg2cVhCYmRjRVY2bEYwcFo4Z1o2aDNXZnBzUUMxV2ZaX1BibzhNM0k0OEY3enVPTE9waVZxdHFiZ0QtRFV1ajV0bVctb253?oc=5"
- },
- {
-  "id": "news-4ed7d1ef294d",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-19",
-  "time": "",
-  "type": "talk",
-  "title": "DOJ Wanted 1 Interview: Kessler in Nvidia Chip Probe",
-  "status": "shattered.io",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGFhNmE1MVFlUWYxZEwzZGxMMnl2bEFuQnhGTEtERmJOOUR4NHVFekxqU0xUQ0Z5d016WFhGbEN3UXBpQ3pYZkFHcFRDUnhEeFZEbGU3c0VFUTZGZVZISDlyUzVxeEN5NzdXaHg5Nl9sSm9aQ3lsT2pQMFJPbTM0UVVQZFBIaWNKNUJRTm5FenVXQVJFbkJvMkJQQ3hmb3Q4aHFWekdIcEo?oc=5"
- },
- {
-  "id": "news-1ed14052e0c6",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-19",
-  "time": "",
-  "type": "news",
-  "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
-  "status": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5"
+  "title": "Nvidia’s Madison Huang turns on charm to rebuild father’s status",
+  "status": "The Japan Times",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTmVscVFWUTMxZ3FBVUNkQ3diWEFxTUVTX2pXY1JHQi1zbzduUktxekZ5QlEyY0NDTVZqRVpBNXItWUg5WGZ1TTcyRk81N2JKUkU2MW9iYmc4TUM5Q0JvYkJOSUhUd0dJcno4R2ZEVjZHb3hXdTVkRHZwcV9fanZ1cg?oc=5"
  }
 ];
