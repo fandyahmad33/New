@@ -12,17 +12,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPem14bnVHSnNSTTZFdU1xLVFyLWxjT1BXcU5EcmJLYUd1cGRGQXRmNGxVcmxQV19Ld2hEMjhkR3RwdGZNcHZ4SUEtODZWY1FFVExQT3pxbGlTS3lZOWhKOFZVSlRuX1I2SjRZYVQ1aTJZdWVvOUFNcnQzckpBTzNHa1RHcUNBdk5KSWI2YzhGd01sUQ?oc=5"
  },
  {
-  "id": "news-c786aa37f352",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-16",
-  "time": "",
-  "type": "news",
-  "title": "Tesla's only Model Y L version quietly gets a $2,000 price increase as delivery estimates stretch into 2027",
-  "status": "Latin Times",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EX2l0WnYxY0NlS1A1YWJ0QWdfY0pOQ2d6THVoUndQS2tLWnY0QlhWdUtuRlg5Z1h3eTd0VlAtQmZWUy10RkNWMTk1bHk1cWNRTmJXVmt0OTR2dlVCZW5KZHh1MXhrQlhkZUNQd1Jpb0IyTkQtOVE?oc=5"
- },
- {
   "id": "news-056a83161353",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -32,17 +21,6 @@ window.EVENTS = [
   "title": "Elon Musk once went for lunch with Buffett’s right-hand man, Charlie Munger—who, he says, spent the meal saying Tesla was a ‘dumb idea’",
   "status": "Fortune",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdUd3U3FtMmJ6aEtRRmZPWFN1LTl5aFQ0eW5CZGVrN25KamVIMk02cEZ5Y00wZFhSN3NpUmtNZDJsVUNleVdqRG41VVFLbXVMX1JycWhDS05CY0cwTWxKOHpIWTl3R0c5akN6UkFOa3BrSzJLOUh3MndBT2FLTFA4dS1UT0ZudC1i?oc=5"
- },
- {
-  "id": "news-705abb602963",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-17",
-  "time": "",
-  "type": "news",
-  "title": "Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dumb Idea’ — And The BYD Bet He Never Mentioned",
-  "status": "Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1pHdW5HYkRZekxHRDVmbTlMTHN6d2h3bl9JcklwdUZzM05weEprQnFOZm9JcEloNFk5NFpfSEJZWllZZVJrT18xeU5GUU1XQktVNXE2bkw5X1c5bldpbFluYnN1bUdHTlRMWk9nRkNNeGdLZ1RHQlVSUTJPWHRSR1JvOUVYRkJvR2p5X1ZJZnN4QWRsNFViWTJ1a09UNl9o?oc=5"
  },
  {
   "id": "news-90f414063078",
@@ -65,6 +43,28 @@ window.EVENTS = [
   "title": "Elon Musk's SpaceX faces a $400 billion debt mountain as AI spending goes wild",
   "status": "AOL.com",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04NXNNYTgycmRDS3Q4SndCM3BnMUVBQW5sVWRlRV9oeWVDbEhoWVU4aThoNENLWG5ucVJIdDUxdGh6WEpQZ2ZrT0tyZHpTeW83VS04SmVMYzFVanVxRG9IWmhiSE9rSnFBaVpWYWl3MS1tdDlNX0ViVkg4cw?oc=5"
+ },
+ {
+  "id": "news-bbf131ea4536",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-17",
+  "time": "",
+  "type": "talk",
+  "title": "“Freedom of speech really is why I bought Twitter”: Elon Musk reacts to Joe Rogan and William Shatner's discussion",
+  "status": "primetimer.com",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUmtzek5LSzNCOXVCODJCOU5pRmJQY2xyT0dWbGhuZGJSbWxFTktfSzBsbHNZRWZ1SlpLY29pMTk3ck5PdnE2NmI1ajdNbzVsWkpIMElBMXZNQldIMHk1SDVWZTRrRTd5ZzF6NnVhQkVIZlN3WnFCT1EwUEJsT2ZoWU5pTXp6ejRvei1jSmEyOUlNS05fTVZsNFVzd2lFdk1aY1F3TUxXNlo4eU01R2pQUW1PQzh5ZGdzMVk1cTdpMVhybEFGb0NOd1FyM2ZzNmlTVk1VSk1hamdQZw?oc=5"
+ },
+ {
+  "id": "news-ef008d7384d5",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-17",
+  "time": "",
+  "type": "talk",
+  "title": "Argentine President Javier Milei handed Elon Musk a custom chainsaw onstage before the live crowd at the Conservative Political Action Conference in N #FirstVideoChallenge #ThePawfectMoment",
+  "status": "NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQSkczQW5KdUlPLWFvWmNHRVZKV1c5TFg0X0VmUnBUVkFacThTQm9EcHM5UUgyYThfM2NWMHBkdzBDckpDdlo0QzZwWDlJdC1FZF9wNV9HSmlkX2s2cjMtemFCWlVvcmlHdzdHczB2SzFkeXdOMXlvRm9hVDJPZVpuV1FkX2dxeHlMMlRWU1V5RE94Z2RncDdHeEZ2UFRmSTJMcnNkRUJwaWE2Wm1QbzhkalZKVFNYNy1RRTA1ZGtmTE93YTNWRTlBVHphR3ZzVldwdWhmVFViZVkwQWxwcThZcDRCbXZPQWNycGJPM3E5QTQ2Z0tlSDJPbWJUYzNNa200WGRETEFRS3NWZjRZLW9mNk8zUUhYWE52TWJ4MDg4VVBOUFdxVDFHYW1DT1FHV2VQLWR5TFRkSVl3ZV9zMVYzUjBGalMxaUlZTm4xVGFLZ1ZqeFF5Qllic2FyaHkzNmpfejk5QVpn?oc=5"
  },
  {
   "id": "news-b06fbb587c65",
@@ -100,17 +100,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWEpiSUxMWFlOOTc5NlNyQ1RiV0xwMmNGamZ2X2llTlVGVWpiQ1FRVFJDVTdUR0ZRc2dQT3lLSXJ3bE85d2NxSTd2eXRNNk1RcVBFX1FiZURoQ3hYSEJoS2o2VVk2UGtJd3QwbGQ0Z1BFMTgtTkVUekJ3TFdPaWpZY010WWlEcDdtNS16djNBNGNDV2Y4TG1RQlNjdnZxczlDZ09nc01YTWxnMWkxeE9UX1I1d0FkaHYzNlNnVTlQUnk0YnUwd1hSeg?oc=5"
  },
  {
-  "id": "news-884aa7403895",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-17",
-  "time": "",
-  "type": "news",
-  "title": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
-  "status": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaGNnVGkyNllMc2owdmFnSkd4THJCd1NUYUliQnNlcGFiMDdOVVg2eXlzOENqT1pFVVBlZHA2aUJhaTM2Y19YNm1JTmhpYlFpQ2ZhMVl0U1Y5ZElpWHJPT25DVGxkUlVSUG1fdGt0dmRBRE9hc3Y0dHBTVGk5YVZlVDJ0UjkyNkhhb2EwaTZ1cXhRcHh3TUIyVGhHRkd1RWg0dGtMMXB0Q0wteC1neTVsRkxB?oc=5"
- },
- {
   "id": "news-e8e8f3a992dd",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -120,6 +109,17 @@ window.EVENTS = [
   "title": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded",
   "status": "CNN",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5"
+ },
+ {
+  "id": "news-884aa7403895",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-17",
+  "time": "",
+  "type": "news",
+  "title": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaGNnVGkyNllMc2owdmFnSkd4THJCd1NUYUliQnNlcGFiMDdOVVg2eXlzOENqT1pFVVBlZHA2aUJhaTM2Y19YNm1JTmhpYlFpQ2ZhMVl0U1Y5ZElpWHJPT25DVGxkUlVSUG1fdGt0dmRBRE9hc3Y0dHBTVGk5YVZlVDJ0UjkyNkhhb2EwaTZ1cXhRcHh3TUIyVGhHRkd1RWg0dGtMMXB0Q0wteC1neTVsRkxB?oc=5"
  },
  {
   "id": "news-2cb3916c7a13",
@@ -133,26 +133,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSWdsdUY5M2RWN0xaUHY0d2xlcjJQcUFUUkNoRmhPT2VLYlFva0ViYTBvX2JKQjg4ck5HUnpHeDM1SF85R3p0eWFwX0hLOE1qUzBQRDBQSU9rWWVWSm52U0k4NWFVM3EwNUV2UnBBREhYS1dCVmN3dGJVY3R6UUYyN1c3WEk?oc=5"
  },
  {
-  "id": "news-d0e2477388d4",
+  "id": "news-7f0545eb784f",
   "who": "Elon Musk",
   "company": "Tesla",
   "date": "2026-12-18",
   "time": "",
   "type": "news",
-  "title": "Musk regrets nearly $500 million midterm elections spending, says he’s not MAGA",
-  "status": "ABC News - Breaking News, Latest News and Videos",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNUIyZnlMQ2YtZi13QkROc2xKZzBQT3B4cXg3QTdzVWE2YmtCS3RLRTh0R3NCb0Q2SjZ1dmxOOHg3cjZsRGRUZ2wzT2RVY3VTU1FRcDk5UVdJZ2lwUUl1ZXJCMFI3M3ZJeFJUMDdtdzE2TURma0ZITGxaUC0ydFVScUNRdWsxNkdWTVZmUDljRF9FSTAwRjB5Z1A3d2lDTWZOenBIWVN30gGrAUFVX3lxTFBxXy1yTGRCR0xxZzBKUExIZHhsZ19SN1g4ZFMyZTJNdGdHcUpIZHR4ZzNnMWV2eGtfcG1GcDdReXU5QjZLQ0VKWUxZUTR6MVJaeHB5R2JpSGVJdHUzRko3S2hWMHF3b1Q2Z1FXdWk4TTFpeWFWRGhoUi1Gdmw0dFpHR2ZWYkNBZ0l5aFdxSk1JVTZ1TnBsTnZGWWZ1WkIzMkpWazduSTRaNnR4RQ?oc=5"
- },
- {
-  "id": "news-5d4730b1dc53",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-18",
-  "time": "",
-  "type": "news",
-  "title": "Elon Musk’s Mom Defends Him Over Her Night in His Garage, Invites Critic to Apologize",
-  "status": "Yahoo",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXd0bzdNVDdoTEZUTFZ1Z1BybDhvZjRxZEZSTVVMSXFoTVpnekh0NzZabG42dkh6TXJERFlMdUREMF95SkdqQXViSjNHRGxRcEdhdG1tWVlXS3F0d0ZsNjVBeFZGdGl1NkpBWWUxcVJEa09nampHZnJoQTJ0VTRYUXdJYzVUSWdyRnVTaHNLY2pLOV9FVWtKVHNpOA?oc=5"
+  "title": "Elon Musk's Complicated Family Tree",
+  "status": "E! News",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fVnI4WTByWkhtSEYzeVZIVUExMGFST3VVMWEtc2FsdDRIU0llR29MN0pCb3cwLWZQZXhPOUNmbWNobXhwTFFwSWN1bFNSNFN2dmd3ZllvSk9hbVEydGFZdnVSTlJJWDV5MGFR?oc=5"
  },
  {
   "id": "news-26ea8b2b958a",
@@ -210,15 +199,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GU01YLTd1enZNNkMyS1l0VG5LV2JPNVJvdW0yb01nR1BJdTZ1OFdJV1doWHRodnlycm5PRWhLdGd1UmdUYVY3Mm16X0JtZnRsRlNmU1dXZWlqYzlfc1I1OUFNdG0wZUU?oc=5"
  },
  {
-  "id": "news-0e70289c6456",
+  "id": "news-a462310857d0",
   "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-18",
   "time": "",
-  "type": "launch",
-  "title": "Nvidia board reveals it consulted top Trump administration officials before deciding to reinstate Jensen Huang as CEO",
-  "status": "KITV",
-  "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNbk5Qb0RYbUJiWHZIdnpyd2p2djBlN1FVTGJUMGhFclhHc05QVC1PeTJSYUJqX3o4TzQxcHVtZVAwSm9KeHVTaWkwSFMyb3JvWEVCckxmZDlTM0IwaGF2SEQtUUU1d3Z0c1BERy04ZW90R1B1c2N2ZWpRZldNVFM5SUF4RFpLTmQtTHo0dmlNWDhKeGNUZ2NDczR4cXhmMFhLMVdJR0NWelA2RnU4V2EyREpaTTh4V3BEa3VnNzVzWXNVZktGYXV3bnZyNXJSbUFhN01yNUtFd2JvR0xheXFzZ0ZjdEw2Zy1fWVA3LW1Ub3FIV3o3T0hyTkx0ekdoQXZ0Qk1vWmJ1czhKb3ZyMjdVNDNjWnNaSGpvVlIzRFh5ZEE?oc=5"
+  "type": "talk",
+  "title": "Nvidia CEO Jensen Huang to testify in public hearing",
+  "status": "Modern Ghana",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrODhUcHk5SDFuNnRtdExsZlRIYnNxYm1YS01wSEFLZENYNHVaT1FCLW83SjM0U2IxTjNJeGdOb04wdGxPQTFGSHR5ZnVPZnZGN3hxaEVOWVItLThDY25jctIBXEFVX3lxTE1ma0kwVE1XOHZXZmdzMWwwN3hxVEcwUDBLa0lNdzh2YXVvTUpnbzZJNkZJTWQzTUhBTjJZRUdQSWM0bXYtQUpzSzJleVhORXZYUmdBbGQyV2p2UEJw?oc=5"
  },
  {
   "id": "news-b951edcd7811",
@@ -265,17 +254,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51WGRjX25SdEVEaUxLYzVBYVZrWjdRVW5YYWFvQXdtMzNVeDR2Y1JqYWdrM2MtT01RbElBUlNBT0NCSUQ0dlR5ektnZzg0ZkVYaHhQcVRRdHJ6c3JiYnBDOHBVU0pLcTlsWXc?oc=5"
  },
  {
-  "id": "news-3001f36f8df9",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-18",
-  "time": "",
-  "type": "news",
-  "title": "Nvidia board consulted US national security officials before Huang's return",
-  "status": "Fort Worth Star-Telegram",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFBRYU1Ec3kzYUJ6dko2VDVlMno3NUpfQ3ZhNHZ1SFdSVkhCeWRuZTRtcUZobFMzV0lwLWNPR0RSOWFmZzFWMHN3a2UyT0l6Nm9rcFNaem16VzZ4WHRKUWZxR21oMmNQaGxvLTZmOHFhdkxXUDZGb2hQRlQ4X043Wko2UGU?oc=5"
- },
- {
   "id": "news-a02566024c0b",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -285,6 +263,17 @@ window.EVENTS = [
   "title": "Lutnick Tells Senate Panel Indictments Are Near in Nvidia AI Chip Diversion Probe",
   "status": "AI Insider",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONWZqSHdNNG90ck9jX2MyOVNXR3dBQVhyUkhxTVhpSFpxbkc2Y0Y3Ym1yZzl0cWNUa0NnbDVVX0dpckVQd2N4SUZEV1I5eldfNm93Snc3VEl4M3B4MmVvMng2Mlc2RkltdXJRZDFtakNJdy00ZVVpMU9uYi1udlFINUFqVjFSMW1UakF1RDFNUlZ4N0JCUkc2TUVWYzVoTjBGQnlLaC1pOENPOVB3ZWRTYWpjdHBubjRuT0k4?oc=5"
+ },
+ {
+  "id": "news-fef6af54b3ec",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-18",
+  "time": "",
+  "type": "news",
+  "title": "Exclusive-US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
+  "status": "Fresno Bee",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MWE01bnVrdTkyQVZtcmlSV0JpSVlxYldNMTlnTUFhbzU4clRjVzd6eXhFdlJQYXdfMFpWTzhac1NRTzJEM3NPWVllLUdFcVlWemxNc09rSkJfVEZadE5xUVF3eGVwMVE3N0NhVHVDMWdLaU1IMjBsdDlTMlNvWms?oc=5"
  },
  {
   "id": "news-217fec43721a",
@@ -329,6 +318,17 @@ window.EVENTS = [
   "title": "Volkswagen Is Taking A Page From Tesla's Playbook With Its Own Chips",
   "status": "Motor1.com",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56d0RpWUQwTERZYzNhaUliRHRVRDAzZHd0X1NlaFJSenhkbmk1UE5WUzV5RHlWVVBMVnc4YVJNWUJXZkE5MjN0V3NEUkptNllUWmhod3FFREVuMk1EVGNjOF9PbHR0YS1SNlRyTV8tNGFpaVhORWc?oc=5"
+ },
+ {
+  "id": "news-7641791a54a2",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-19",
+  "time": "",
+  "type": "news",
+  "title": "Man who decided to live in his Tesla after losing his job working for Elon Musk’s company explains why he made the move",
+  "status": "Supercar Blondie",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlRjBrcnVheWdHdGt3OG9Odjg5UXlUMEZiOG5WbDN2bEhCbVZTVW9nZ3hjbmR2RGNBWnhTNE9mNnk4bWlQOE5ZejNEcGZsTVN0UFdRY0VDQlgwTERBR3ljSk94MEN6Ym9pVEppX2hQb3FreENsS2c?oc=5"
  },
  {
   "id": "news-df59b7220a34",
