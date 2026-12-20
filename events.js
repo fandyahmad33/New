@@ -89,17 +89,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaEpTX0ZzWFhSWjNFZGJ5bnJKUHdieU9OMHRrVVF2V2hoVHk4TlRDNHV3bVZwdzJqYVNCMTJ2ZDVkUktLMHJQWmxDS2dPRlBfS1JLSTUxR3NmZXRsRUpJM0M4aEdaWkVxaUtxM1dONklUSmoyU1VXX1llMEZjVjVra3IwU0Rtb3M?oc=5"
  },
  {
-  "id": "news-3d3b284ffe98",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-18",
-  "time": "",
-  "type": "news",
-  "title": "What Tesla’s Solar Roof Exit Means for Homeowners",
-  "status": "ESG News",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OeS1hMWlaMXUyLVpsVGM1NDVwM2dnMWxFbkFmQThYWE5HN0YzYzQ4RTZzZ0drenRva0o3OEtxeWw3OFZWRXNHYUFuODN6U0VLRjdBb29vc3hHUDVFVjU3TGVseDRZZw?oc=5"
- },
- {
   "id": "news-5350707df271",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -120,6 +109,17 @@ window.EVENTS = [
   "title": "Nvidia board consulted US national security officials before Huang's return",
   "status": "Reuters",
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5"
+ },
+ {
+  "id": "news-b951edcd7811",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-18",
+  "time": "",
+  "type": "news",
+  "title": "Additional Nvidia, Commerce officials summoned for hearings",
+  "status": "Roll Call",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSzFTQUdac1BxQjNfd3dHcURwMjRQVXRnVUp2eU4zc2JPbWVIN0hOTjFrdnlCcExoeUNuNmRPaHVhQ0hsYU90eGRjaGRnY2V2UkpuQzBSamE3NWZuekF1OUFpMFR0dHF1WkhrMnpxVDJYY2wzY0JzSENwMFdHcnE3Q3RqN2xJb1B1UTExblFucmFJODRi?oc=5"
  },
  {
   "id": "news-7641791a54a2",
@@ -175,17 +175,6 @@ window.EVENTS = [
   "title": "Volkswagen Is Taking A Page From Tesla's Playbook With Its Own Chips",
   "status": "Motor1.com",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56d0RpWUQwTERZYzNhaUliRHRVRDAzZHd0X1NlaFJSenhkbmk1UE5WUzV5RHlWVVBMVnc4YVJNWUJXZkE5MjN0V3NEUkptNllUWmhod3FFREVuMk1EVGNjOF9PbHR0YS1SNlRyTV8tNGFpaVhORWc?oc=5"
- },
- {
-  "id": "news-0cfd0350c98e",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-19",
-  "time": "",
-  "type": "news",
-  "title": "Ferrari's CEO Praises The Tesla Roadster: 'We Have To Keep Dreaming'",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFT3g4S000QzVuMER3alVGTndpOTd5N0RnbjNURVpHa3VYWkVqcWpEdUxLSUthdWctX1hBOTdCRm1PUlhKZGtxQU1LbzJfbzEzeGl6eWtLUUpqVFJTb1UwUzAyYUJ2LTNweTdrRWVUQkFJTjN0TThpbUNscHA?oc=5"
  },
  {
   "id": "news-df59b7220a34",
@@ -254,15 +243,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGFhNmE1MVFlUWYxZEwzZGxMMnl2bEFuQnhGTEtERmJOOUR4NHVFekxqU0xUQ0Z5d016WFhGbEN3UXBpQ3pYZkFHcFRDUnhEeFZEbGU3c0VFUTZGZVZISDlyUzVxeEN5NzdXaHg5Nl9sSm9aQ3lsT2pQMFJPbTM0UVVQZFBIaWNKNUJRTm5FenVXQVJFbkJvMkJQQ3hmb3Q4aHFWekdIcEo?oc=5"
  },
  {
-  "id": "news-fb0ec2d20784",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-19",
+  "id": "news-6456787d069b",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-20",
   "time": "",
   "type": "news",
-  "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy.",
-  "status": "The Boston Globe",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZTmpPd1hGYnhrX1NqbW5vNkxHemFJWmxFRDhKdllNUmhaREM3aFZxX1ZqdGVKTzNQZEJ5UnBjeVh0NUptaGI3TEJhRUp6WVJZSmlFbkhQYzc2UTNSaHE0UE5NSGJNcGhQTENxanpERUIyRDdNMUtkV2prSUY?oc=5"
+  "title": "Woman Gets Her Brand-New Tesla Delivered. Then She Realizes It’s Damaged",
+  "status": "Motor1.com",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GV2VBbjJtVF9oRGdtN25tcWgweEVhcS1PNmxrUURpbkdBWF9fT00wNzc2amJmRk45cGZob1E0Y3RsbnJtRk94OFF0LW5VRmRkZUp1QnFHWi1lV0VBWnRna1AwcGlMSGlMV0tR?oc=5"
  },
  {
   "id": "news-2041beefc2f0",
@@ -285,6 +274,17 @@ window.EVENTS = [
   "title": "The Tesla Roadster Reinvents Pop-Up Headlights. Sort Of",
   "status": "Motor1.com",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VYW9Mdjh5VWN3TlRrYk5FRGd5ekxGYVJxR010UXIxUV9PRWJrT0xIcC1iWlpXZkR3TkVKXzcxVDRKbkRpYWdONjFVUU9odzREWW1wVUE5MElEOGQxRkl0Tm80TGdHTklUMjcycThyYVRmcDZpRkp3?oc=5"
+ },
+ {
+  "id": "news-138a7a7aa847",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-20",
+  "time": "",
+  "type": "news",
+  "title": "California Highway Patrol officer, 23, killed after Tesla strikes him on highway",
+  "status": "San Francisco Chronicle",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS3l0dVdCWlJhZHgxWEJFS1Njbm9DM1dCNmx4QU15QlEyUnN3UUZ1RlZDcnk3LXByWkl2QTVCTzBla0JJUzBKbUZ1azdXTDY0MEx4X1hxX05UUTktQWRWUXdIdHQ4Vlo2YTBBM0VRZTVfeDFXcmljZ2h3R29Ld3B1a3d4UVRfQ0l3Q3BoMFJ3?oc=5"
  },
  {
   "id": "news-4296dfb026ba",
@@ -364,6 +364,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwbTFpcVYycEtNeC1iYXhvY3pxc0lXQXFDaUFVdEtSU1RlbDJyNmx6TFdmU1ItSE9ubUtuY0trOWlFaE5vNW1XX1RXRQ?oc=5"
  },
  {
+  "id": "news-49fa1bbd3a5a",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-20",
+  "time": "",
+  "type": "news",
+  "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0?oc=5"
+ },
+ {
   "id": "news-acf822911848",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -375,15 +386,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ2F1OGVfcDBDOWQtNHdkeFp1VUhMVnZhZmdMTTBmdGE0dW5USmVDOVoxeHFVSXRJdmh2THVSN3VOcmFFS3pTR0xwR3NUU2hTeVNROElwdVdHYW5ndWJoLUYtRVNpcmpXNWpYLUZjR042dVEwenFRMHBUcUE3SzlDYWhOVTNPOWhtWnhDOUN1cVZMNVl3TTdCZkdJLWZtUy0xVmVZdEx3ZktvcV9ybjJWSG12SzdRcUcta1drZEt2X2pTUDhQUGs3bXA3ZlZGWHlRUFBoOGtFMWk1REVjWWxrYXJ3?oc=5"
  },
  {
-  "id": "news-49fa1bbd3a5a",
+  "id": "news-6a1656a457c3",
   "who": "NVIDIA",
   "company": "NVIDIA",
   "date": "2026-12-20",
   "time": "",
   "type": "news",
-  "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
-  "status": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0?oc=5"
+  "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+  "status": "Orlando Sentinel",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb1kzR1VHVmR5UGt1dE5DYlRpNmFldnhWQXRvNzJJX1h2RnNZbndjaVJaSXJQZm9jQWtXaTBFTzVzSEVUZ2RUbDlLRm1qcEF0OEtoUThPbkFKWjdBZmlNXzFWTjU4N0l0cGdsT2lOV3E0eWw2Y3VSS1RFbzY5MnFCV3ZqQ2FaX3NZY3V0aEUyT0VXcVVKZnhBTUVKYU9vSWlQcmRJeXkwZFNMT2t1cFRHTWhqd1ItbS1IY1VkdXM0WkFFUmJPcUE?oc=5"
  },
  {
   "id": "news-32bbf95a0648",
@@ -397,14 +408,14 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcjNNUDNmcFRmSXRQdFVLSk1LZmw0cG9Qb1k0dnZvOGcyakJqajFDakgzcnVYLUxpUDdacG5zUWxKUjhzYUNTZnZzX0I2SjlONHl2ZENscm03aDYxcGVUaTVGam5HQ1c4UVB2c2tuZUwycHJJTUxNVHFaUF8wbnU2eDVuZU16djBYVlg4V0NEc3h4OTZFcG55eVp5Rmg5Wl9TeklDZlRNOU9QZ3ZRM0FwR0tRdHlDYkhTeEp6MTZIU1lUV0NCSUloRmg4RFlQR3Ju0gHkAUFVX3lxTE1JMjdKeDk0YllnUzhKVTFCaHFrQ3MwTFdrbFo3MHp0bHBIeUtKcnRjWlFwYlpIR29NOXA5TkstcHM4ZDNlWGZyVW9tVjE2TkZBWk1IR1R0Y091cnhrZ1Y1N013TG43dHFVR0FlSkt2QTIwVWg4Y21LT1F5b0FDWGZUTjlMVDFOZkRkYmhKOUZNTEpDbmVNcU9DQ2VKb2NyeFNKUlFqN2Frajl4QjRxaS1JWlptVVZPdHhRR2NVdEtib1B2bk5PS09NZ296eVZqMnNDeXNJOWJ5anhkS0xDM0M3YUp1Vg?oc=5"
  },
  {
-  "id": "news-66ec5988a4b3",
+  "id": "news-354e8379ba46",
   "who": "NVIDIA",
   "company": "NVIDIA",
   "date": "2026-12-20",
   "time": "",
-  "type": "talk",
-  "title": "White House confirms Sec. Lutnick will testify about Nvidia",
-  "status": "ABC15 Arizona",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzBLcEZNMDVUaUtfdUJoWmtPZDZ3dmxuTWlvdm1YVFZKMW8xMjdlX3NDejhpNWlKbHdVMF9UMVBPSGFwMGt4TnJLSUlRN05xdnlad3E4QzBMTFF2WmthZHFmUGNOTGJ5Y1lnZkRUTzBya1pqNDhodGlvYkpDVEdoSEZYTGxEczdrUXdjeVZrYWlHX3B2NENZeQ?oc=5"
+  "type": "news",
+  "title": "Lutnick deputy next up in the Nvidia hot seat",
+  "status": "Politico",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkUzbklPOE5fMW91dER6cVdTak5Ic2JKb3ZhYUJHQ0E3OG9iejdWQ1AxclVlS3NNb2N0UXpZdlhvNnh1RHNiNzZ0V0VrYUpKOXJ0NnlwdExKNlFGZTFQUkU0XzU5VHdPMWh4MXBtRl9FUWtkb18yYmlWdFYxV1hCSkdhYXc3cklQekl6WENXbzlscWZ3TUpDdzhTdw?oc=5"
  }
 ];
