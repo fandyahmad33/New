@@ -45,15 +45,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUmtzek5LSzNCOXVCODJCOU5pRmJQY2xyT0dWbGhuZGJSbWxFTktfSzBsbHNZRWZ1SlpLY29pMTk3ck5PdnE2NmI1ajdNbzVsWkpIMElBMXZNQldIMHk1SDVWZTRrRTd5ZzF6NnVhQkVIZlN3WnFCT1EwUEJsT2ZoWU5pTXp6ejRvei1jSmEyOUlNS05fTVZsNFVzd2lFdk1aY1F3TUxXNlo4eU01R2pQUW1PQzh5ZGdzMVk1cTdpMVhybEFGb0NOd1FyM2ZzNmlTVk1VSk1hamdQZw?oc=5"
  },
  {
-  "id": "news-ef008d7384d5",
+  "id": "news-dd60a38cbf4f",
   "who": "Elon Musk",
   "company": "Tesla",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "time": "",
-  "type": "talk",
-  "title": "Argentine President Javier Milei handed Elon Musk a custom chainsaw onstage before the live crowd at the Conservative Political Action Conference in N #FirstVideoChallenge #ThePawfectMoment",
-  "status": "NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQSkczQW5KdUlPLWFvWmNHRVZKV1c5TFg0X0VmUnBUVkFacThTQm9EcHM5UUgyYThfM2NWMHBkdzBDckpDdlo0QzZwWDlJdC1FZF9wNV9HSmlkX2s2cjMtemFCWlVvcmlHdzdHczB2SzFkeXdOMXlvRm9hVDJPZVpuV1FkX2dxeHlMMlRWU1V5RE94Z2RncDdHeEZ2UFRmSTJMcnNkRUJwaWE2Wm1QbzhkalZKVFNYNy1RRTA1ZGtmTE93YTNWRTlBVHphR3ZzVldwdWhmVFViZVkwQWxwcThZcDRCbXZPQWNycGJPM3E5QTQ2Z0tlSDJPbWJUYzNNa200WGRETEFRS3NWZjRZLW9mNk8zUUhYWE52TWJ4MDg4VVBOUFdxVDFHYW1DT1FHV2VQLWR5TFRkSVl3ZV9zMVYzUjBGalMxaUlZTm4xVGFLZ1ZqeFF5Qllic2FyaHkzNmpfejk5QVpn?oc=5"
+  "type": "news",
+  "title": "Elon Musk says he’s not MAGA. What is he instead?",
+  "status": "The Atlantic",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wQzhHMEwtNU1hajZQTXNDcjg5OWpCejZ6Z3lwbUZ3WDBLa3h0dEtZaFlaMm5qdGVORElPNlNUdkVaQThPZm1uX2xySEdiVmE0MWFqX3oyNldzcXhfQzZXOEFVZXpZUHNqVFcxRDQyUnVIQQ?oc=5"
  },
  {
   "id": "news-7f0545eb784f",
@@ -100,17 +100,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OeS1hMWlaMXUyLVpsVGM1NDVwM2dnMWxFbkFmQThYWE5HN0YzYzQ4RTZzZ0drenRva0o3OEtxeWw3OFZWRXNHYUFuODN6U0VLRjdBb29vc3hHUDVFVjU3TGVseDRZZw?oc=5"
  },
  {
-  "id": "news-b69399f18870",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-18",
-  "time": "",
-  "type": "news",
-  "title": "Tesla Cybercab Cyber-Crashes In Austin While Taking 'Evasive Action'",
-  "status": "Yahoo Autos",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSnpFSkVjcXF4dnExWjFCVGQ3UlVsUFo2dUMyeDZ5RW9DeHQySEoxUmdXakc4VmljYUJZdmxfbW1OaGZybE5jQTlHZHpFbldxX0hfNDNMenpKNDQzR1BGZUdpV0p0RWZEMTJLYURoS0FhT1VJXzhzT0c3cnV3RFI5amlvOVJhMUhNV3pWQjE3UzVkUEplYVdRTzYxNFhaZDVrTzJ6UUxmVXQ0dw?oc=5"
- },
- {
   "id": "news-5350707df271",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -122,70 +111,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUWFGdHJoT19Tb0xNajlVN1lOcFVGMUlpdzN2bTNTZ3kyMUp0akpoZER1czJQaldONWFRQ2lNdXZpVGxKR1NRT0NkWjZSOGxpWVJMZktWZkswbENFYm1hdGdTbWJXMDdtSWJjN3dyT0ZVcmNBamk5c1A3dkdMUkRScmV4RF9VQ3F1THFDaXlpR05RUGJsT09PTWZBbnd0WEFGbTlfQTUyVXVMd9IBrwFBVV95cUxNeml2WlZjMUdrcXV6ZjUtZUVxNzY3WkV3VUtRZXdLRVlFbDA2UEFRWnd1N19OOFl2cWp0RWlWZnZGX2pvUU51cFh5QnFZWU16RWt0RU5sRDJab21oMjdLRkVXaTc5Z0I0LUh2Smx3RzBsdlZpT01UbmNHVEZvSHV3Y3IycUJaZFl5dWd4b3dqNnQzVE9Na1FMc3JobEZmQ0Jjenc5SmFjaFNLV1BsMGJN?oc=5"
  },
  {
-  "id": "news-b951edcd7811",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-18",
-  "time": "",
-  "type": "news",
-  "title": "Additional Nvidia, Commerce officials summoned for hearings",
-  "status": "Roll Call",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSzFTQUdac1BxQjNfd3dHcURwMjRQVXRnVUp2eU4zc2JPbWVIN0hOTjFrdnlCcExoeUNuNmRPaHVhQ0hsYU90eGRjaGRnY2V2UkpuQzBSamE3NWZuekF1OUFpMFR0dHF1WkhrMnpxVDJYY2wzY0JzSENwMFdHcnE3Q3RqN2xJb1B1UTExblFucmFJODRi?oc=5"
- },
- {
-  "id": "news-3e7e7da1f2ba",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-18",
-  "time": "",
-  "type": "news",
-  "title": "DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
-  "status": "Virginia Business",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzlZaUZrZDZLOHBFV1p2ZGc0UmkwVVhXanRaanNqdTBQVHN5Tl9GN2ZtTm5NeGxtYVdMX2R5OGMwdzFTUXFMcnFJM29XblVQM28tWlI5WTlyd1BRMV9pSFFzRVp4RXU3V1lRb0RhM1VweFV2LXItejF5Tm80TTI5TExvdk9Za0p1cUR2Z3RCRlRrVmxnTVE?oc=5"
- },
- {
-  "id": "news-1ed14052e0c6",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-18",
-  "time": "",
-  "type": "news",
-  "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
-  "status": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5"
- },
- {
-  "id": "news-82ea6792d50c",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-18",
-  "time": "",
-  "type": "talk",
-  "title": "Watch Live: Lutnick Testifies Before Senators on Nvidia Chips and China",
-  "status": "The New York Times",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXBDS1NQXy1GRGQzM3FaNzdxZkhJQ1Fqa3lSUXR1dzc0SThYa252OTdoTWFWd3VNbnYxMEQ3Wl9BVldWRmFxR3M1NlZsVi0tSTF0c0hoNHpHdVY5ZWlObkFJVFB2Wk1HdGFQOXR3aDk2RDFSalh4bTA5TVZPTDY3YjJENGdiQkE4VkhlNmdHQ3BCQQ?oc=5"
- },
- {
-  "id": "news-1c859e8f4404",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-18",
-  "time": "",
-  "type": "news",
-  "title": "Exclusive-DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
-  "status": "Sacramento Bee",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51WGRjX25SdEVEaUxLYzVBYVZrWjdRVW5YYWFvQXdtMzNVeDR2Y1JqYWdrM2MtT01RbElBUlNBT0NCSUQ0dlR5ektnZzg0ZkVYaHhQcVRRdHJ6c3JiYnBDOHBVU0pLcTlsWXc?oc=5"
- },
- {
-  "id": "news-3001f36f8df9",
-  "who": "NVIDIA",
+  "id": "news-6126c7e77893",
+  "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-18",
   "time": "",
   "type": "news",
   "title": "Nvidia board consulted US national security officials before Huang's return",
-  "status": "Fort Worth Star-Telegram",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFBRYU1Ec3kzYUJ6dko2VDVlMno3NUpfQ3ZhNHZ1SFdSVkhCeWRuZTRtcUZobFMzV0lwLWNPR0RSOWFmZzFWMHN3a2UyT0l6Nm9rcFNaem16VzZ4WHRKUWZxR21oMmNQaGxvLTZmOHFhdkxXUDZGb2hQRlQ4X043Wko2UGU?oc=5"
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5"
  },
  {
   "id": "news-7641791a54a2",
@@ -287,17 +221,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON2YxZ1VHbVNhV25BS1FBdDB2SnpzamxGYWhjTFZyeFd3dmdxTl9pcTRUUDVmQjFuRkVQQXlFMk5HejBIZGFQN0hVSDM1YXQ5S2FDeHRYVzMwUnRyRDVQWmZEaF9fdGVuLXROajgzVXVwNlVzOXhVbnA5X2oxUVh2bGJObzFUM3pLeGpHRVZmSXdPSEdCcVdLZg?oc=5"
  },
  {
-  "id": "news-aefa171d9c47",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-19",
-  "time": "",
-  "type": "news",
-  "title": "Trump invited Nvidia CEO Jensen Huang to China despite Marco Rubio’s spy warning: Report | Hindustan Times",
-  "status": "Hindustan Times",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOd3NXdGdZZUFUNjNyYkluWmpINFluTkVNRXJPczdTWDBVUXREcS12WnlYTVl4WGhEaE9WN1F4dDR4NjgtUHNsX1JGVW5ObkgyY2MzWk02MzJFNjQ5SnRTb1cweU1JWHFrYnF1QklqVzBWQTRNc0pmNWRlT2JBZFZEVWI5VnZubnJuU0N0NzZZdU1xaUxYNmgxdkV0V3RnQzVRQ1FMVjVJSXpzSVBpbU5GNkhMbU5OQkdCQUVZWEpqbXpaU3p0Q2swRjJNZEE0RS1nUjVXQU05b2RWVnhSdnJaM2hXeGtnb2_SAewBQVVfeXFMT2I0LTE2NTRsMUpHajhWZlVNaEc4TlBQemNnRE5ZUUlqWlhIbW51djQ5cndSd05VdUZfWFVlUGpOS3dtc3NRY0lFT0lVY2FMZ2FqajhGeloteGhiSUNVRXA1elRmV2F5VXBMSEZ2MnM5U1FqQWpvQml3eEpaQWhnY0pGMThHZTU5SmhNS3o0ZXkwQ0o3QURFR1JCVGNhcDJIVWd0VExMQjN3UW9zQXJiRGoyYnNBbndDaWdMWnhRWlFVNmhlbTVadzJiWnI1d0FmWHl4emRiTkJvY3hLbm9TVVBMdktoQWFDalMyTnA?oc=5"
- },
- {
   "id": "news-1496e0c8c8bf",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -331,15 +254,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGFhNmE1MVFlUWYxZEwzZGxMMnl2bEFuQnhGTEtERmJOOUR4NHVFekxqU0xUQ0Z5d016WFhGbEN3UXBpQ3pYZkFHcFRDUnhEeFZEbGU3c0VFUTZGZVZISDlyUzVxeEN5NzdXaHg5Nl9sSm9aQ3lsT2pQMFJPbTM0UVVQZFBIaWNKNUJRTm5FenVXQVJFbkJvMkJQQ3hmb3Q4aHFWekdIcEo?oc=5"
  },
  {
-  "id": "news-aef106cf4b90",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-20",
+  "id": "news-fb0ec2d20784",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-19",
   "time": "",
   "type": "news",
-  "title": "The Tesla Roadster Reinvents Pop-Up Headlights. Sort Of",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VYW9Mdjh5VWN3TlRrYk5FRGd5ekxGYVJxR010UXIxUV9PRWJrT0xIcC1iWlpXZkR3TkVKXzcxVDRKbkRpYWdONjFVUU9odzREWW1wVUE5MElEOGQxRkl0Tm80TGdHTklUMjcycThyYVRmcDZpRkp3?oc=5"
+  "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy.",
+  "status": "The Boston Globe",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZTmpPd1hGYnhrX1NqbW5vNkxHemFJWmxFRDhKdllNUmhaREM3aFZxX1ZqdGVKTzNQZEJ5UnBjeVh0NUptaGI3TEJhRUp6WVJZSmlFbkhQYzc2UTNSaHE0UE5NSGJNcGhQTENxanpERUIyRDdNMUtkV2prSUY?oc=5"
  },
  {
   "id": "news-2041beefc2f0",
@@ -353,6 +276,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TM1dPVWRITGlqa1FtX2NaeFFwNmlLS0RXek1QOHNhU2psSklBVkV4aVI2Q2tKTzlDbkRTc0tnS2V1ZnBxbFZxZmhUWElUX3dVYk9JNXlvYnFVUktZWDhtR1RDSE5zeGxMYUNKUWlING9HVTJzTGRn?oc=5"
  },
  {
+  "id": "news-aef106cf4b90",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-20",
+  "time": "",
+  "type": "news",
+  "title": "The Tesla Roadster Reinvents Pop-Up Headlights. Sort Of",
+  "status": "Motor1.com",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VYW9Mdjh5VWN3TlRrYk5FRGd5ekxGYVJxR010UXIxUV9PRWJrT0xIcC1iWlpXZkR3TkVKXzcxVDRKbkRpYWdONjFVUU9odzREWW1wVUE5MElEOGQxRkl0Tm80TGdHTklUMjcycThyYVRmcDZpRkp3?oc=5"
+ },
+ {
   "id": "news-4296dfb026ba",
   "who": "Tesla",
   "company": "Tesla",
@@ -362,6 +296,17 @@ window.EVENTS = [
   "title": "Tesla Invites Select Buyers To Purchase $29,990 Cybercab Amid Crash Concerns",
   "status": "NDTV",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOWZxZmZqMmROUmlWWVJfZ1ZTdjhSUkxreVloV0xacnlQVkRtOVlmYkVaT25NVzNXV0l0dk9Pb21VNGh2eWJYQ3JiSjJEdm94ZEpOZ0pDdUNLUXYxZmZEeHY4cndvcTFtem1rWkVRNkg4VEJWN0ViZXFNVDhLNnVUTEd2SEI4TEYxUk1mYnhOMjJiVkVxOEhCRjFzT3NkQTJOOWh1eXZCSjFyWi0xSEY1dkE3Z9IBuwFBVV95cUxNYkFEVlFwdDdzUTR5bDd0MnBXQ3ZTX25lX0xJQUZfcE9HQ0hBSXR1NGdfUlUwYUVmQ2pvWHV5LTVrM09pYmpUWmQ3V3A0QTZXV0Y5NUpuYy1HRDN5d19XLXROcmpNVTR3aWR4c3ZXczhUSEI0ZkdjLUk5VXhXOFd4U2JqRERIV18zQ1cwUzdEWlJqR3FSTXVoamkyLTV2N01kX29IR05Ed2lpSHJBSnF6QTc0VEtIQ09BU0Fj?oc=5"
+ },
+ {
+  "id": "news-c0d0767460df",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-20",
+  "time": "",
+  "type": "news",
+  "title": "Tesla Needs Thousands More Giga Berlin Workers to Build the Cybercab",
+  "status": "EVXL.co",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTE9aMW1vMzNycGtNU2dUcmNPYkdpRjlQNnZ4YlQtQjNyM3BDZExOYmcybWdtN1oxMnRBdExxVDktdEhzSDBJaVVWR3lRWG5vRmJ2czJyR1lGRkZhUVFmQmZwRVFfNXJqNlZtU3E0OVhRdkhScWM2X3pJRW5uRDFqYUZrUkY?oc=5"
  },
  {
   "id": "news-f9e5254a810c",
@@ -406,5 +351,60 @@ window.EVENTS = [
   "title": "'It just clicked': How Nvidia's Jensen Huang won over Trump",
   "status": "Israel Hayom",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRTdLbUZZS0t1MnBRMFQzWVlRVWpZcDZuS2FndUx1bDMwNjFZSUg4N29RWWtNVVZ6bHNxd0RYcGplT3dlekdkbmxBNXZ5bjBIazI4ZDFaQzFNeVNUNjgtWHF2ek0tQ1J4ZXFLYlAwMjV1MFh1NlZnN3NiQzAwVjVVOEloa0N5RHRx?oc=5"
+ },
+ {
+  "id": "news-f0f0fa0980f1",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-20",
+  "time": "",
+  "type": "talk",
+  "title": "'Nothing to hide': US Commerce Secretary to testify on Nvidia",
+  "status": "AFP.com",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwbTFpcVYycEtNeC1iYXhvY3pxc0lXQXFDaUFVdEtSU1RlbDJyNmx6TFdmU1ItSE9ubUtuY0trOWlFaE5vNW1XX1RXRQ?oc=5"
+ },
+ {
+  "id": "news-acf822911848",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-20",
+  "time": "",
+  "type": "talk",
+  "title": "Tim Scott says it’s ‘hard to tell’ if Lutnick’s Nvidia testimony was ‘truthful’: Full interview",
+  "status": "NBC News",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ2F1OGVfcDBDOWQtNHdkeFp1VUhMVnZhZmdMTTBmdGE0dW5USmVDOVoxeHFVSXRJdmh2THVSN3VOcmFFS3pTR0xwR3NUU2hTeVNROElwdVdHYW5ndWJoLUYtRVNpcmpXNWpYLUZjR042dVEwenFRMHBUcUE3SzlDYWhOVTNPOWhtWnhDOUN1cVZMNVl3TTdCZkdJLWZtUy0xVmVZdEx3ZktvcV9ybjJWSG12SzdRcUcta1drZEt2X2pTUDhQUGs3bXA3ZlZGWHlRUFBoOGtFMWk1REVjWWxrYXJ3?oc=5"
+ },
+ {
+  "id": "news-49fa1bbd3a5a",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-20",
+  "time": "",
+  "type": "news",
+  "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+  "status": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0?oc=5"
+ },
+ {
+  "id": "news-32bbf95a0648",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-20",
+  "time": "",
+  "type": "talk",
+  "title": "At Issue: Dec. 20 features interview with Virginia’s Social Services Commissioner, roundtable on NVIDIA scandal",
+  "status": "WDBJ7",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcjNNUDNmcFRmSXRQdFVLSk1LZmw0cG9Qb1k0dnZvOGcyakJqajFDakgzcnVYLUxpUDdacG5zUWxKUjhzYUNTZnZzX0I2SjlONHl2ZENscm03aDYxcGVUaTVGam5HQ1c4UVB2c2tuZUwycHJJTUxNVHFaUF8wbnU2eDVuZU16djBYVlg4V0NEc3h4OTZFcG55eVp5Rmg5Wl9TeklDZlRNOU9QZ3ZRM0FwR0tRdHlDYkhTeEp6MTZIU1lUV0NCSUloRmg4RFlQR3Ju0gHkAUFVX3lxTE1JMjdKeDk0YllnUzhKVTFCaHFrQ3MwTFdrbFo3MHp0bHBIeUtKcnRjWlFwYlpIR29NOXA5TkstcHM4ZDNlWGZyVW9tVjE2TkZBWk1IR1R0Y091cnhrZ1Y1N013TG43dHFVR0FlSkt2QTIwVWg4Y21LT1F5b0FDWGZUTjlMVDFOZkRkYmhKOUZNTEpDbmVNcU9DQ2VKb2NyeFNKUlFqN2Frajl4QjRxaS1JWlptVVZPdHhRR2NVdEtib1B2bk5PS09NZ296eVZqMnNDeXNJOWJ5anhkS0xDM0M3YUp1Vg?oc=5"
+ },
+ {
+  "id": "news-66ec5988a4b3",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-20",
+  "time": "",
+  "type": "talk",
+  "title": "White House confirms Sec. Lutnick will testify about Nvidia",
+  "status": "ABC15 Arizona",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzBLcEZNMDVUaUtfdUJoWmtPZDZ3dmxuTWlvdm1YVFZKMW8xMjdlX3NDejhpNWlKbHdVMF9UMVBPSGFwMGt4TnJLSUlRN05xdnlad3E4QzBMTFF2WmthZHFmUGNOTGJ5Y1lnZkRUTzBya1pqNDhodGlvYkpDVEdoSEZYTGxEczdrUXdjeVZrYWlHX3B2NENZeQ?oc=5"
  }
 ];
