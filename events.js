@@ -12,28 +12,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYkJianVPNFN1c0VKUkZIMlJzTFYtcUVZS2YzTWFzY3piODdaNGRORGJoQWFBY1N6Umg2ejh2a3hjQldkUHRUNDNwWFRDQWViS3hyU1NxWVRRUVR3Z1VCeDlHdm9LYkV4Y3hmRUdLdWdNUGRMalpLUVFyU0hlR1JoUy1hazNGajZvdGJrVmF3Sm5wbHpTaU5tWVEtVjU3alJjbnc?oc=5"
  },
  {
-  "id": "news-5b3e422c547e",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-21",
-  "time": "",
-  "type": "news",
-  "title": "Your baby could be eligible for a gift from Elon Musk of $308 in SpaceX stock. Have you claimed it?",
-  "status": "Fortune",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZlB2TmlIU2h5WHg0ckVNOFBZaFd6TFZNQ2RLWGFQSGgySFNwaWZFUldicmoySVJ4REtFYzluc1diMkJBRllybUFueWxrcDZpbGZzU2Z2NmIyNHJpZHVZa0ZRWENJemVDcklqd2dNYnV3Zi1TaEpsdjJQS2djMFE0TDFwR0thTDhSQ1RCY0MtVmROOXAzU0tPdjI2eGxwUjdzMXk5bA?oc=5"
- },
- {
-  "id": "news-8e684cdf1d93",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-21",
-  "time": "",
-  "type": "launch",
-  "title": "Elon Musk to unveil self-driving robotaxi on August 8",
-  "status": "TechPana",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SOFRwZkxvM2xtUkM5Z0lBS3NWQzBxalZBUUhSMVlDZ3BDT1FoMlhHaHh4V19CYTlpTXlRNC1PUkUtbE9YWXlXdm56Q20zSkpa?oc=5"
- },
- {
   "id": "news-aefe76cac629",
   "who": "Tesla",
   "company": "Tesla",
@@ -56,28 +34,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOEkwa0dGemFRclA0dU1FYXZGUlRhTGxHa2JwQUlDWU5MQXgweUR1alpGWXNicFNlNW5OX3BsbFZrcVZ2enExSHZJaXdDcmh0a3Y5UHlfMllyMkdLNHZiMzZ5aTVQcHg3bE13X2ZBamRqdEFldWwzTHJuTUlqd3R1M3hpNHpiUWdjR1UwREFmeFo2dkdudUtHc2NLTUY2XzBUZ0dKM1ZXVHNCLVVtc0JDRG1mUE8tMXQ3bHJpblNsY2tFdV9wcDk2LWlVOFJ1YmowWTgta1RLYU5XVWlNYXc?oc=5"
  },
  {
-  "id": "news-6660a331ddce",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-21",
-  "time": "",
-  "type": "news",
-  "title": "Tesla Cybercab Buyer in Austin Expects Delivery Within 48 Hours",
-  "status": "BASENOR",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOTFEaWFVN3N3RVBzTi1yN3lJYVowT010WXVTWnRpWnJXM1pZUmNrek5rLVJOYmMyQzRjVl9rd0U4Q21wcTdFSFpIOHBhQnNvcktoVkxVY2F2c0t2V0M5eFZFOXRtNWhYUUJGSHA0UG5tREhSeEgya3pPODlTTGJqakRTTlZPSWJraXVjQmFXbzJ1RF9relA1NEY3c2xRMVU?oc=5"
- },
- {
-  "id": "news-2d4ccf6213db",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-21",
-  "time": "",
-  "type": "news",
-  "title": "Meet the First Buyer of Tesla’s Cybercab | The Wall Street Journal - newspaper",
-  "status": "Magzter",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTd5eGc3c0Nsc0dJSHlvS0JOamtja1FXSFByTWFFTnc4YnpPMkpCc1ozanMwS3FMbnJSQ0R1NFhTYTZYRzZ5VURBTVBDaWlVMUVxSkhtYjNWVTZkWXBWeTl2am90aFF5ZTBwNVQ5MlFJY2ZUTHo2cnZOUjdWZ0hIRUIzZEtCLVVoZ3FvMUdxT0F4d1QzbVc4bmRoakpqdmFxTFFqYlpvaEQ?oc=5"
- },
- {
   "id": "news-465bfa6a80a5",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -87,6 +43,17 @@ window.EVENTS = [
   "title": "Rights group calls for Elon Musk to testify before Congress over rising anti-Muslim hate speech on X",
   "status": "ShiaWaves",
   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeWU4LXY1NXRteTN6VzltNVNvSGRHQXlZdFAzalBGYUUzNWNDQm1nX0l1SjlvQWxMSTlqbl9reHlFRVlSRS1FOEQyaGstd1Q5OHJRQ1ZZMzRlMS1BaTN2R1JtcUdhMHFWT3RLRTdHVFFIVW9haDF0eEdGMk92VXBmRF9ldGZhMmFQYjNTeTlqd1Z1MUZMMk11YUNoUl9uVWhFQmNjS0pjQ0dLUWxuMlBxSVRSc2VJNnBtTDFkNlRSTHhMT1BESGZTTjJ3N1F6QzRjUDJhdlFQVjd3OExLT1dtNjhyMG03cGs?oc=5"
+ },
+ {
+  "id": "news-26e5d5ec6cb8",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-22",
+  "time": "",
+  "type": "news",
+  "title": "Musk’s SpaceX shares land in Trump Accounts for US children",
+  "status": "Malay Mail",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZzZLWld4WlkyeTVsVVdQZ3JHOU54TEtfOC0wTHVRWHNic0JwWjg4ZzVmSzlHQWx6WDZpN1RCb2xRbWhON1FZQWlkT09YQUhoSERpU0FmS002a3A5RlpZNExpbnRFenczcHlPVFh1eV9FQ3F0LXJlY0Z5RXk3S1lwcHlpZHVsVjROOTJOam85T3NEZFJ6T0g5cW9VRVNoMjNZTXJlT1VfNDJvZ0xtSFR3MEk2UdIBuAFBVV95cUxONG5zLUZQY2xuRTBieF9wX2szX1VxbWhFb3kxX2VYUGlpU1I5YzUwMUlYbl9aMDR0ZUVRdHROQ3JYc092MkJKQ011MUFZMFMxWmxTbC04OWtJSWJpUlJfOUtVMEE2Mi1zUWVLLVN2M3V5WEtkQXZzUUw1QW1GSnpZcUJ4RzVTWTZId1M4dmNUdDBGcFAxRE1kZl9mQVF3dHpqY05vOWNYalJWb2VFOTdTUUc0c0kwVUta?oc=5"
  },
  {
   "id": "news-d2864bc2bb30",
@@ -133,6 +100,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRkZjRGxvTjVyY2Vuay1xaDc4SDNrb3lTcXctUVNFUE9rcXpLOWFIVXp4MHhDOXRZMUhGaXZxcFpzT3JTRjJVc1I1d25Qay1WY1I2UmMtSHY4eGppUGRqWUxYcFNCaVJnRVFpUVY4NDFucHZoa2ZfdFZUYTk0bE9ZMEZ2MUNETHVISUktdGVKTG5nRy0yT1lYSENHWHpIUTZvQWQwNWUzaWJ3alc3TUtpalJyazk2dGFQNVRwYi02N3VEbUp2bjJhU253YWlPUnlBOXBOY19hXzlwem92MmZ0THdZcVVsenhneWdLNG1CbDdkamhkRFlsVFlwOXpSZzZa?oc=5"
  },
  {
+  "id": "news-0d810f20bf91",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-22",
+  "time": "",
+  "type": "news",
+  "title": "Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash",
+  "status": "FOX 32 Chicago",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHFlZWwtRnNRR0c3WGdLS3dlbGVhNXo5eVBvTDF0SWcwaGpDTzlMOUhuUkpVcWxIN3poTkFhSjJ4RkItVGtZZmxLWFFwSE1mSXEwWTgxcXNjWnl4TGNpN2M4X2VKMkhBWVFiUXlPX0FnVzdCbWFsRTZ3OHBJWlVwU2Zha25paEIyMEVJdnk0M25PRFhjT1ZfR01Qb9IBoAFBVV95cUxNb3BrU2g0OEVlUk5iTHI0a09YRU5qTXM1N0IwMHZkV0s0YmtJX1F1MFMxbndURU9WMUN4TTd0cmlfSTI5c0lrLUZUNmRzODNObEtyVHdMNkFVQXhtN2YyeldLWVBYODgtbzRHT1ZlTFhfa0NtWFZqOEl4NkxJd1pmOXYxTjUtTUhiNGZ5dm5oN2otQVo3VmFHV09qZjRxNEVu?oc=5"
+ },
+ {
   "id": "news-a0f4f0370237",
   "who": "Tesla",
   "company": "Tesla",
@@ -177,30 +155,8 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTZiZk8tTXVnMkF5cDJ0UElVTjFQMThXUUNEYlpEOEdRRjhJa2dOUzVQMUpRNzRSZThKaGJZZ08xRjB6Zk5YTmVDV0hKSDVsS3R6NHJGMFI0R0EtZE10Wjl3cHFtT2xKMjFZQ2ktSjktSUVFdnhRdUF6WjM3VGt5cW9fY2dMRjUyNE84?oc=5"
  },
  {
-  "id": "news-838c54456037",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
-  "status": "Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORHNmck14SE9taVdyT3l2YXU2UmFDSHIwRkF3cGVvNVBpc29NdnpkRDlUeWlFQm5JU2pKZ1NqU0VZU0lHQkV1QXdrcmhzQ1RzUlRKTGhjWVRyUGtmT2JTXzBTX1JmWlJXUHdIbFBNdER2TVNqamNKYUgxeTZiMmszbjR3TU5zX29KUnZMcWtyZ3pZUlZrdU95djF0TUVla3FYYTd3blZHMkJid1BRWlFCSi1Wam5tQS1mRm5Wb3VJbTM4WWFyUklQU0drUmE0TGc5WEJBeU45Uk54aUF5VURGdXh3TWVDWVRYN1BpMDdlZXZ2MVlsME9Z?oc=5"
- },
- {
-  "id": "news-c7fee9a9a566",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "Huang admits hurting \"the American public\" with affairs",
-  "status": "Axios",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtTHd5UjhJNHBWUlowVHZqaUFsTFgzNkZkUVBSc2x5a0JhSWQ3R1JwTXBnblN3NEdxVWN6MlRQSmRJR2ljQ1pwemRBdUtkSFRwWjUtYTktVG8tNUoxRDFwSjFfY2hyaDlmLU9jRWtBeWY3UXc?oc=5"
- },
- {
   "id": "news-1bb0749be552",
-  "who": "Jensen Huang",
+  "who": "NVIDIA",
   "company": "NVIDIA",
   "date": "2026-12-22",
   "time": "",
@@ -208,28 +164,6 @@ window.EVENTS = [
   "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
   "status": "Reuters",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5"
- },
- {
-  "id": "news-593d1c9d3b46",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
-  "status": "Santa Cruz Sentinel",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYXozZXJacjMyaTg1NUx1Vi1ZckQ2TzhHcFlDdTZLWjdpUWw3Nk5OQzc1dXBGMVd5ODg4YnVIb0VpMjhoS3pMY0MxYzRGQ1dlRXZJeU9lVlEzUmR6X0VQZnV6SDdQN2hYNkp0dmJoQVBIOUs4XzgwZF9YbENnaWhESnpyNmV1ZVVSNGc?oc=5"
- },
- {
-  "id": "news-9ee3066d4565",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "launch",
-  "title": "\"We didn’t want to have an heir apparent\": Jensen Huang reveals Nvidia's emergency succession plan after recent crisis",
-  "status": "CTech",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GRmc4b1J3V3NERTI1a1JfVlp6RG8yUFVqWVNPZDRHRFowS1N0SlVJVG9semdPZlg0YnZ5U0dJT01ZTXRWNGJldnRQQzgyeWQ5RXBBazIzTzM4eXo0NEE2T0ItTU93Vms?oc=5"
  },
  {
   "id": "news-3cd9c8c64731",
@@ -243,6 +177,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkJWWG9vcVFJeWJ3UXFFS2lfemplTGVSZkJ1WFN2SDFRRnl2MnRMQWNqemFWaHFSME1lWXRMRnhGSUFTN1lCQWVUZ21ybmZDQ0F1dmVDWUt6ZmxwQU1NNDNMaDNDQW5fOGtZLTYzS3B4Z052ZUZjczFrdjVTakdOSmRVTjJ0LUZITHd0cFNQU2ZlU0h4cDRjcEtFYjlxbkdCX0VEMzVKZU1ZbzdueVE?oc=5"
  },
  {
+  "id": "news-9ee3066d4565",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-22",
+  "time": "",
+  "type": "launch",
+  "title": "\"We didn’t want to have an heir apparent\": Jensen Huang reveals Nvidia's emergency succession plan after recent crisis",
+  "status": "CTech",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GRmc4b1J3V3NERTI1a1JfVlp6RG8yUFVqWVNPZDRHRFowS1N0SlVJVG9semdPZlg0YnZ5U0dJT01ZTXRWNGJldnRQQzgyeWQ5RXBBazIzTzM4eXo0NEE2T0ItTU93Vms?oc=5"
+ },
+ {
   "id": "news-8ed92f0a6d77",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -252,6 +197,17 @@ window.EVENTS = [
   "title": "Hugging Face CEO tells Sen. Elizabeth Warren not to scrutinize Nvidia deal",
   "status": "Baltimore Sun",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUmpZdW8wcFJLN3hCSHNJMW55OGdva00ybThja192RjFiTEY4eHI0ekJfckEyZDBOSlg5UmZYZmFkWGxIQ3pSc2pGV1h0OVlhczVXZk5XMGd1X1FXbGVDOG1QdGtXeU1XbEU5T3g3cVVFNVlqLUViWThvQ3d2QjZBU2p1ald3Rm1vUXlIOE1GQUxFcUFQMDZ4dmlBV2preVNHczljWkw1ME95SW9CZGJrdlNPV0k?oc=5"
+ },
+ {
+  "id": "news-973a450712b4",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-22",
+  "time": "",
+  "type": "talk",
+  "title": "Nvidia GTC software developer conference in San Jose",
+  "status": "The Lufkin Daily News",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbmljdEpYS1JORDlqSEZQclZwMWgtNjIzY0JPTHhsRmFXaVBvSE41YkFyOGFRclk0c245MHp6bl9VLXBENlA4ajF5N0NIS21fM196QjJMMXRhVlFSZ09WQUVmUkRPb1NIZFFvNDdQR1NCWEFXcXlNWW92VWxzSVVtWUdibUhadVIwam11WjFPTFZMRUJIaGJFZDVPWlhlS3htcU9sMTloQWZ3YU8zMTJkZm9KU0xHaG5rMndyTzhpMUhSc014aFdHZ3M0Q0U3bV9PeVppRE1RR2VxV2lJeFp6S1JJSHY?oc=5"
  },
  {
   "id": "news-5daa204df968",
@@ -265,17 +221,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlVvS05kOEJZaThYS0pqMXRSM0tUNHgwbzVqb210MGxlMzBnSU9jd0Z1NkVQRVFxNmhPUzA0anN3NFEtRTRGNFlBUWxCS2h5N0ZaRmtIWW9mOFk1RC03NkFaUklqazFlb21JR2JQNkV0bEhHcTVGZk1TU2pwbjIyMG1RY2otdGVCX1I1QUxMN24tUmxYc2RMcWp0bnpnb2dLbFQ1cUZR?oc=5"
  },
  {
-  "id": "news-b229e5ce2765",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "talk",
-  "title": "Nvidia GTC software developer conference in San Jose",
-  "status": "The Daily News | Texas' Oldest Newspaper",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMVkwQzlCMmJ5Q1h3V0RRcXlhXzk4aVNvRy1vNXFCN2lWcmw3d3l3elR6bE1CVm1uVGs3R2lQUXJqZ2otNWtzeW4tQXBJa0VQWXI3ZjFRY05NSU5BV1ZXU2dKejNVT3FzNkhiai1hRm04b2syYmc1NGozQmdMbWctQ2VzUWxZeXFJeGRQZGNxeXR3NWpmODVaV2YyOVdqejlOdTBERHhSRlp5VFdjRlZ2d0lhbzREZ18zWnVpZU0xclJlc1JibWx3QlpQVjVST1V5a01WWTVTeGJoNzhaMlZ4QQ?oc=5"
- },
- {
   "id": "news-9fc39042ab63",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -285,28 +230,6 @@ window.EVENTS = [
   "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
   "status": "East Bay Times",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWtuNXZqV1JXS3BjVV9QN0lPQUJoSm50c1k1RFpfaFQwZVFhZUhQY2NDSVFLSkY0S2N0dHBIY0RCeTNhWGhPTURHaDRodnNxTFBPSDFUUnZDbkZvZTB5enZKcHQ0Q3lqYlV1X1dsM2ZrYTl1Y1pHMTd3bXFiaU92U3JmMA?oc=5"
- },
- {
-  "id": "news-db22c1cbbd7f",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
-  "status": "KRON4",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa3dMUExrSFZ1N3NCeVFsMWJiQ1VRVDYwRGZZTS1KR1YxcEtCMDJ4OTNYOHRxdC1zRnl4c1MxVXc1bC1LNnlzejB0R2ZhRXhyMWdWV0lnRVBUYXhBdGFiaXVfNG95Si1KMjBxWWFSYnNhTXRhVlZ1X19INVlKcmdiSzJObml5Y2NwVDY3VkZYZlE4MXVYZ3FRVmFnNUR2TFpiNHczT3liVjBEbnJLZ1g3Q1J6WkRpaVp1XzBMZFpzaDVFWUxPbEQyd1FOUkVmTENRTUx0c1lySWdmSjDSAeABQVVfeXFMUEMtTUNSRGtWUmpxQ05GRXhRNG5VaVJpM2lLeXdFX2VBTkYyUGlZZTRDNEdUSmNQN0thU0tZU0twaE1iNlZERkhJOTFKaG5OV2RJVmJVcUdRZGVDanMxU0ZpSDlNU3FsOWRqekxqWVBkVmxEQ2F2UkJGNUtsUGl1WmptX000TTlHMGFQMlZGZlFzZkhFcmZ0djYyOVA5c0c2Q2J2WFBXTGY1eGd1MndQa3lIb1pxUGxoSGNCaGtyUi0tZXE0RkV5QWJUN0ltcklJWGJuLTNydjl2eG9JM2lVQ2U?oc=5"
- },
- {
-  "id": "news-7c6ef0647975",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "talk",
-  "title": "Jensen Huang says he’s “100% back” in his first interview since returning as Nvidia CEO. Nvidia’s board reinstated Huang in November, 11 days after accepting his resignation. On the No Priors podcast, he also said Nvidia will keep ownership of its chips whe",
-  "status": "Yahoo! Finance Canada",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xUkVUb1JLU0RNTFQzNzVmU2YtN2FpVTdiWnljRWpiUEdObEo2eGQ1RW1BODM0T2JEbXowUjlJU0c2Qk1QU0RRNVFjUGQ4Wi1jeFh5WWFJeG52UzRxMDYtekhSV1gtVE9rZWdJMVJuUjJyNDVHdFJ1Q0NSdktHZw?oc=5"
  },
  {
   "id": "news-6893afdcd0da",
@@ -329,6 +252,28 @@ window.EVENTS = [
   "title": "‘Shut—Up and Drive Fast’: Joe Rogan Tears Into Lewis Hamilton Over His Feud With Elon Musk",
   "status": "F1 Chronicle",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDhLMGxON1ozQmxvNG1UUXFpQjlyS1MxckRNMjFhdVhZZDFFdllWQlhnZENYWTRtWUZKMVI4S1BXNGpfZXpUckZTOGVJcXNDbW11Y1BJMVd1bDYya1NiRzl0Q3ctLVdlY2Vzd1VVMEdfdUxWNWRZWjFBb0dlLXVXRQ?oc=5"
+ },
+ {
+  "id": "news-2364c0b5eea3",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "launch",
+  "title": "Elon Musk announces Neuralink Blindsight is ready for human implant, capable of allegedly \"restoring sight to people who are completely blind\"",
+  "status": "primetimer.com",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNa25lZW9tUmZoT1czQUVPRWNRUmIyOHlzdHdiVVY4M3dUU0VrNno3LWZBX2xoN2tpc21MTjVSNkltSHU0TDY4VmtmSUR5S041ekZQODdaY2xRQTVvaHFDTXZLOFI4czRaN0x4ZUg3UW8tT0RXU0tWYVRXNGxPQlNPOUR2MXFta2ZTa3Itc3dvS1RCaVdFV3A0elEtZUEtMW9sb1JLcklNdUtFVnI2SDZrdXhuTmFMekZobFozSlZ1T1J4ZC1Fbmkza2VUT1VMZUo2WTlUQ2Y2OHFjUEZBNjl0ODZzRHhfR20wcnNFRnBJUjNnN3g5bFk2OTlrWVNiS3o2?oc=5"
+ },
+ {
+  "id": "news-0f13a12b2bb9",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "news",
+  "title": "Tesla Prepares To Deliver the First Cybercab to a Supposed Customer, but It's All a PR Stunt",
+  "status": "autoevolution",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb25STEk5ZXZYTUtBRDI0UklRSzJjdEFnV3hxRkE0TVhtc18yRTNwdVZTM2pYTDc5bmYtRTMxUklhaWh2U3c0YjI5SW5Bbko5MEk0NXJsbE5VUHVIa2JMLTUyLWtQd2xmNGl2dHc4VnFJRXZaZTRNcV9tYURWNmVmZlVlVURnWXl0MXRnZnhIVV9Sd2FZMlBsRWhvMU1UdFFsYTZvZmJDcTNMMVo4T1hOaGNMUlByWmVHdTdTNUxELTZOdFFQN2lILW9rY2pzMGkwdFJlYg?oc=5"
  },
  {
   "id": "news-0cfd0350c98e",
@@ -364,6 +309,28 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTVJOZGNaandsRTlPaGxsNE52N2pOR3lUV2x6eURMLUROWHNjd0cyY0Q0S1JRVGd6enNKLTRndUhWWlZMdVItczRVY1NOMVpsUmNJM1VnYzVDc2tqa05XYlVfS2JYSjJMMVdTcXNCcUpuNGl5YVNQbGZvTUotdXFsUFdWd2w0X0JZVlBhRmZqTF9XNEVK?oc=5"
  },
  {
+  "id": "news-e95818adf03c",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "news",
+  "title": "'I made the deal': Trump says he 'convinced' Nvidia board to reinstate Jensen Huang",
+  "status": "ABC News - Breaking News, Latest News and Videos",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1BycWdUdWhjNlNFMEs0YlM3NWQ0WnFoSXg3bXFwMW45cUQtNnVzNFZ3Y2pEV2RYMVVzN2JUbXI4ZTFLa2cwc3NMWHlxbXN3NXFGa1dfOGpvR09rRjFqaHZucDVvWFFhOERZbTFCWXVrNGxQUmphWFNrdnRkbFN1OWtNQUdtdWxyODZhZlluUk1aSUtFRUViQ09mZ2h6Xy1FQmZUVTVn?oc=5"
+ },
+ {
+  "id": "news-fff15c0ac852",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "talk",
+  "title": "PwC boss downed whiskey with Jensen Huang, appeared to slur speech at 'fireside chat': report",
+  "status": "New York Post",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUXI2QTR4WHZ4THZYX2t1S3FlMUpOV3JhVm1XUG1xMVRSLTlMNEdXdllpZkg0dmRKcjlJTWhhZW43SVJ0VVZEQnVVQXdpQkx1ZjVyQ2twQW1vbDBsSVVVWTdjS0RYVkh5anNBanhiUmtMRXFLXzJaWWU0RkhtX0l1clhkemVyWGt6Q2FBX3ZDdzBGMXJDSHdZVFl5Zmo0WmpaY3pYX3YxNHFtSFA5QUE4X1pabGd6YUxKTjE2NFFJRmtlYUNzSEpXRQ?oc=5"
+ },
+ {
   "id": "news-283a8fcb8d8b",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -375,6 +342,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTlfSkRIVWdwNWtPQWtqOHhKN21wbVRkWFNiZGo2cUsxRUwwaHI5c0hNZkJjRzRBUFV4V1JkNk82eXJhYzVMUGU2TDE2a2E1c3lwN1I5c0VGS0s3bExxWDAwcDNRbXZFLTMyZ3NfXzZLM0JtUENfZ3o3RkRacmVLWG11ZFI?oc=5"
  },
  {
+  "id": "news-26e56b6f0e71",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "news",
+  "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
+  "status": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOGVvLTQtT1hBMzhpTno0dTNlV3lEb3hfa2E0aVQ3MEd4cGJ0cWc3NlFHb0pCS2x4R0tsTlc2UzN2TWRwMm9nNzNxUnJTa3IzSmlzNjNjNllKXzdESXM2VUJUVFJTUGhWNVdwc1lnQVRrZ3hEaDByT3F2d0hoUVVSLXNvSW5zd3VjeFQ3NUQ5eVdqMzBsQ3lTNjJfRDg0SlhzS2dfNjFXNXlQREs2Y1lYUDJHX0RzWkFoSFRpVTRn?oc=5"
+ },
+ {
   "id": "news-b9f4f98028e2",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -384,5 +362,60 @@ window.EVENTS = [
   "title": "Jensen Huang Has Not Yet Appointed a Designated Successor",
   "status": "36Kr",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UMHllS19kem5DSHRpWDFMeUs4cS12UkhGNVROVUVLd1Jja3h3S0E0bWkxNU5LY1NSWVU4YlNXZEpxZjMtYmJfRU01YUpISUhVblln?oc=5"
+ },
+ {
+  "id": "news-8fb213e9b267",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "talk",
+  "title": "Jensen Huang's First Interview After the Controversy: Business Model Shift, a 60-Person Collaborative Structure, and a Succession Plan",
+  "status": "PANews",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oa21XRnoyZFR1Z2JNdWpPT3FKeElKeHkxeUVLU0dIQzl5RnU3Tnd0emdDTVAwU01MaE5qa3hWSkxEY0tvQ1dKaDR5SmJvbDVib0IySk5yQ0NMZ3dyRTJvNWlNX3A3cW1mUUxKMUUxMi1IbktIV2RIVGd0QkhQcnM?oc=5"
+ },
+ {
+  "id": "news-3677e3cfc614",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "talk",
+  "title": "Jensen Huang's Latest Interview: After Public Apology, \"100% Return\", Chips Shift to \"Rent-Only, Not for Sale\" and Trus…",
+  "status": "深潮TechFlow",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1Ul92M1JsenYtZnJwMEswZ3hUczNBNWRta2ppNDQ0YkFPYk9CQzhYQzZzVnlSUWk5NkNENDFWVV9LTkZncVdPTE9uY2I2d1Z1ODl4Y05FQjdMU1M0SldYVDNXbHpHcnJXQjdFRFdIWm1pTm1sUk93?oc=5"
+ },
+ {
+  "id": "news-ceb84484a3ba",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "news",
+  "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
+  "status": "Los Angeles Times",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWXB0ZFJ0eU1JbGxjYzlRanZRMGdYMjUtQS1yM1pMaFEwOU5mcm9ZWGNtaGloeHhQRXpxX3k4aFpRYnZZRjh5V2RGc2RKM0RLeElZcWcydHBsUFBoT0NDRGp5OUFYamlpZ282SXdZMThvRUFyMTZOeWNEQnh1WnYzTlVCUGdSOWpRNUdlVl8xUVEwZ2VRMGFzT0h4amp5cHhUT0x0RFhveUtwR2k4eDM0NnBXSWl2V2NjMHNOVVlnNllMRG1VVy1vT19hQTg2bUNBblMyUFpSVVpJZw?oc=5"
+ },
+ {
+  "id": "news-b5bb6978e98d",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "news",
+  "title": "San Francisco Startup Founder Accidentally Uncovers Banned Nvidia Chips in China",
+  "status": "GV Wire",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR01HWG00dFNHWkJGdy14T0NYaXRqa2hIR2dRbGY1OEJFejNMVWhGdnlYNC1rN0Y0aDJLRldhTFNxeGhNTzRsTGhZYTZJNS1lR1otdDMtWk83N0pXMU11WjBvYlh6eDVhUW5HWHh0OUloSWJ5cWZHWkFsNV9zZXF5MlF2dldUMHpSYXFqSmpYMnhPQk9iX2Nzd0xzUW8wMGpHS05YYkRkY0k3aUZ1UWdRVw?oc=5"
+ },
+ {
+  "id": "news-3d3a552b0a1b",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "news",
+  "title": "The S&P 500 and Nvidia are flashing warning signs heading into 2027, says Todd Gordon",
+  "status": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVU0wbVNlZFlTeWxTa25WY0ZQZ0hIX01jLWRfS1FNNndKX1RJWFVnS1RWZUhLS19Sa2xWQk9RRDg4eHo5Y1dQb1NtaXZSb0JCMldqdlJSdkNreTFoRHBVU3h4eExqUlR6MV92UjNoRHc5Uzk0bk9ZY21QcFFFallwWkRNMnJTYjNXUzJ4UlR2SnBkczVRaUZKWWRVTzBOb1NlVW9MeF9qa2tkd0xsOTN4NUN4SS12T1FQZ2FMcy00bGRLSng0?oc=5"
  }
 ];
