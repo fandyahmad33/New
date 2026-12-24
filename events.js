@@ -12,17 +12,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZzZLWld4WlkyeTVsVVdQZ3JHOU54TEtfOC0wTHVRWHNic0JwWjg4ZzVmSzlHQWx6WDZpN1RCb2xRbWhON1FZQWlkT09YQUhoSERpU0FmS002a3A5RlpZNExpbnRFenczcHlPVFh1eV9FQ3F0LXJlY0Z5RXk3S1lwcHlpZHVsVjROOTJOam85T3NEZFJ6T0g5cW9VRVNoMjNZTXJlT1VfNDJvZ0xtSFR3MEk2UdIBuAFBVV95cUxONG5zLUZQY2xuRTBieF9wX2szX1VxbWhFb3kxX2VYUGlpU1I5YzUwMUlYbl9aMDR0ZUVRdHROQ3JYc092MkJKQ011MUFZMFMxWmxTbC04OWtJSWJpUlJfOUtVMEE2Mi1zUWVLLVN2M3V5WEtkQXZzUUw1QW1GSnpZcUJ4RzVTWTZId1M4dmNUdDBGcFAxRE1kZl9mQVF3dHpqY05vOWNYalJWb2VFOTdTUUc0c0kwVUta?oc=5"
  },
  {
-  "id": "news-f6ed7d12b68b",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "‘Basically a salad’: Elon Musk claims a McDonald’s is ‘not that far from a balanced meal’",
-  "status": "thecomeback.com",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRzBTQ2steHZCWWdYdlo2VVdwRkpibFpyejB6TzBGenhtYjU1X2xTVk5XV3B1OFNKX2hnV05rSzhiOE9WNFF5eHpzTFExdi1TZkNXLW1lZlBfU08yVWR5dlRZeEg5bTRGSkNxblB4SjJyX1p0Snd0SjdfNHdXWW5OcEFHdVVOX296TnZFVGczeTU0blpMV1gtRGtCdTduM2RRRGljaXduczhQX0lzSm00bG5VaWJOT1IzanM4eA?oc=5"
- },
- {
   "id": "news-d2864bc2bb30",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -45,26 +34,26 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ3N5UHR5emxKMzhObEhOSWtZd0JkT29fSWNSdmRGLUtkUm9CNVJZZnRXWWM1Uy1mMUduQlhfbHNqaFpPZkVkTTNwS1NHNk5ZNXd4M2g0MFRlX3hVZTVWMUxiOW9NMzg3VTdzUU1oUUI3Ti0wWGx4ZEUyWWpSc18tdzM5NnhhZHhYcEwxemFjN3BOM3hhTkU2QVY5eGJzaDczSDVzUnFVUjU5ZzRPYklheFJGUnJCcGVXTTNJ?oc=5"
  },
  {
-  "id": "news-9617150adcf7",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "launch",
-  "title": "Nvidia CEO Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
-  "status": "WSJ",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbGFueW5sUXk3NkN0cjh1RmFjRmRCUmlMZWRNV1FydTREdEt0alh4YWdRMFpuczdiZ3BqbjRLd2JGX3d4c2sxdE42VEZQTjBndHdDMG9sSmRwSmktY0ZpZXBEX3FCQ25NSXBiZGQ1eXBXVVZnamxOOUJlM3d3bjBDOUxGZUwxcjV3VFh0UHhCSnktbzUtNzMyaGNWb2piLXhBdjEtWg?oc=5"
- },
- {
-  "id": "news-db213af59c66",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
+  "id": "news-dfb691304673",
+  "who": "Elon Musk",
+  "company": "Tesla",
   "date": "2026-12-22",
   "time": "",
   "type": "news",
-  "title": "Jensen Huang says he’s ‘humbled’ and ‘ashamed’ by his scandal",
-  "status": "CNN",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTZiZk8tTXVnMkF5cDJ0UElVTjFQMThXUUNEYlpEOEdRRjhJa2dOUzVQMUpRNzRSZThKaGJZZ08xRjB6Zk5YTmVDV0hKSDVsS3R6NHJGMFI0R0EtZE10Wjl3cHFtT2xKMjFZQ2ktSjktSUVFdnhRdUF6WjM3VGt5cW9fY2dMRjUyNE84?oc=5"
+  "title": "SpaceX and Musk deposit two shares into 9.2 million children's Trump Accounts",
+  "status": "www.razonysaber.com",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdU1tY1NRa2pDd3BVaWNUc0JrZVA2WFJ0NnBrRElmbGpGbTBjVUtZS2dQdUxJWkdFYVRxa1p5RmVNc3dxR0k5SW5Bam1JSVdFcGpsOFVoWVFFMlBfLXpRdlNYckJjN3NZTEkwWmZxOGVXZUtjZnBVOGtwT0lDS203clhyLUh6SDJ3YnNzNVQyWFZNSjdhWmtPZGZ5SVVzWHZTeDBqU09OQVMzR1NPX1E?oc=5"
+ },
+ {
+  "id": "news-1f980ebb2f9d",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-22",
+  "time": "",
+  "type": "talk",
+  "title": "A viral AI video shows Trump as Donny Stark introducing his “AI Avengers” featuring Elon Musk, Sam Altman, Mark Zuckerberg and Jensen Huang",
+  "status": "primetimer.com",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRkZjRGxvTjVyY2Vuay1xaDc4SDNrb3lTcXctUVNFUE9rcXpLOWFIVXp4MHhDOXRZMUhGaXZxcFpzT3JTRjJVc1I1d25Qay1WY1I2UmMtSHY4eGppUGRqWUxYcFNCaVJnRVFpUVY4NDFucHZoa2ZfdFZUYTk0bE9ZMEZ2MUNETHVISUktdGVKTG5nRy0yT1lYSENHWHpIUTZvQWQwNWUzaWJ3alc3TUtpalJyazk2dGFQNVRwYi02N3VEbUp2bjJhU253YWlPUnlBOXBOY19hXzlwem92MmZ0THdZcVVsenhneWdLNG1CbDdkamhkRFlsVFlwOXpSZzZa?oc=5"
  },
  {
   "id": "news-2470905b024e",
@@ -133,28 +122,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlVvS05kOEJZaThYS0pqMXRSM0tUNHgwbzVqb210MGxlMzBnSU9jd0Z1NkVQRVFxNmhPUzA0anN3NFEtRTRGNFlBUWxCS2h5N0ZaRmtIWW9mOFk1RC03NkFaUklqazFlb21JR2JQNkV0bEhHcTVGZk1TU2pwbjIyMG1RY2otdGVCX1I1QUxMN24tUmxYc2RMcWp0bnpnb2dLbFQ1cUZR?oc=5"
  },
  {
-  "id": "news-7c6ef0647975",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "talk",
-  "title": "Jensen Huang says he’s “100% back” in his first interview since returning as Nvidia CEO. Nvidia’s board reinstated Huang in November, 11 days after accepting his resignation. On the No Priors podcast, he also said Nvidia will keep ownership of its chips whe",
-  "status": "Yahoo! Finance Canada",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xUkVUb1JLU0RNTFQzNzVmU2YtN2FpVTdiWnljRWpiUEdObEo2eGQ1RW1BODM0T2JEbXowUjlJU0c2Qk1QU0RRNVFjUGQ4Wi1jeFh5WWFJeG52UzRxMDYtekhSV1gtVE9rZWdJMVJuUjJyNDVHdFJ1Q0NSdktHZw?oc=5"
- },
- {
-  "id": "news-39c6d136350e",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "Nvidia’s Jensen Huang says he’s ‘100% back’ after disastrous Capitol Hill testimony",
-  "status": "New York Post",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0UtLU02TGhkbEZzZVFUOVJhbHA2OHRUcHMyQ3M5X3pWWkJ3RmxlM2VnRnlHTnFWUlcyenhIV29nckZlOUtKdlQ2WE9jRkktYzIxSkNfWi1sTjI2T3NKREpmLXNVUXJHc1RUWlB5eU9YQ09NY0xvNFR5T2hacEd4LVVCZ1V1NE0tVzYtWjVtd1BaTEhfWVo5V3JmcWlSV3dzWWxXS0hMX0ZNM1EwUEdhaTI3bnV5U0lvd3c?oc=5"
- },
- {
   "id": "news-6893afdcd0da",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -175,17 +142,6 @@ window.EVENTS = [
   "title": "Elon Musk has a new take on McDonald’s burgers",
   "status": "TheStreet",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR1RRelZITEFSOF9JQkIya0NwX0EwSmlWLTVGUXNmTTFtNVJuVzhaVk8yeDJoU3BpYV9raWlYQi1JSExKaUNYb3NNdEtMcmE4Tjd0NVlyLV9Kb21uaVdBM2ZpQy1xXzEwcGR6ZC1WRnlvQ0d5cFA2a2xUb2FXMUI2QWlpMlVDVXVfY29MaGR2Yw?oc=5"
- },
- {
-  "id": "news-d6e86a81ec11",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "news",
-  "title": "Elon Musk Sparks Uproar With Baffling Confession on Ukraine",
-  "status": "The Daily Beast",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZGlGaWIzN1BzeUV2eTdRZVQ4dG1ZY1BLNU10RExORFNidW5sTklBZ212ODloVVlibWZlRlluMUtidHM4OWlUTkhWTVgtaFRzLWpGQ0xPMUZBZmxRZUJHdDd0eEhaQWJtZ0M0bGt6Ry01ZHBjdW9lX000ZmxjdjNFRUVDejFleUI2T2hVVjRpM1UzMXM?oc=5"
  },
  {
   "id": "news-a6d7d0546f22",
@@ -232,39 +188,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb25STEk5ZXZYTUtBRDI0UklRSzJjdEFnV3hxRkE0TVhtc18yRTNwdVZTM2pYTDc5bmYtRTMxUklhaWh2U3c0YjI5SW5Bbko5MEk0NXJsbE5VUHVIa2JMLTUyLWtQd2xmNGl2dHc4VnFJRXZaZTRNcV9tYURWNmVmZlVlVURnWXl0MXRnZnhIVV9Sd2FZMlBsRWhvMU1UdFFsYTZvZmJDcTNMMVo4T1hOaGNMUlByWmVHdTdTNUxELTZOdFFQN2lILW9rY2pzMGkwdFJlYg?oc=5"
  },
  {
-  "id": "news-15d22ff2f53f",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "news",
-  "title": "Has Tesla delivered a Cybercab yet? Yes, the first went to a private owner in Austin",
-  "status": "Nacionale",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTVNhM2hSUDU1NGVfdEhaRENyNjVoSUZ0YzF3bWtzZWJkekEyZFR3Rng0VG00RVhfb3hPZE00ckFGQmgzLUJFcllGWm5WR21Qb2JrMFFmTFl3dy1OYklvM0dXLWNkLUdGTjdnUkN1RjFRbHJJQll5ZEUzNUVYaTN6QVZJMDQwQmlKdmU2cmFxOFRmTmZyN25iUDdjZW50UnBPRHpCRDB3?oc=5"
- },
- {
-  "id": "news-18bd79bff962",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "news",
-  "title": "Tesla rolls out FSD v15.1.6 to Model S and Model X",
-  "status": "Drive Tesla Canada",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrUDBFWkN0NldGVXNVeHlfWGRBUWl6NWtNb2FpNGt0aWtUTXFZR2xTWThtdWpaNElMZWFoWHY4eW9qZjk1NXU5ZnlwY2tmUEk5WmNfcTVvS2p2RFRtVmNyaktUcU9EbDE5VVhpR01jbE1DWjN6X1Y1TE9B?oc=5"
- },
- {
-  "id": "news-a2896baa4452",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "news",
-  "title": "First customer deliveries of Tesla Cybercabs scheduled for tomorrow",
-  "status": "techAU",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTVJOZGNaandsRTlPaGxsNE52N2pOR3lUV2x6eURMLUROWHNjd0cyY0Q0S1JRVGd6enNKLTRndUhWWlZMdVItczRVY1NOMVpsUmNJM1VnYzVDc2tqa05XYlVfS2JYSjJMMVdTcXNCcUpuNGl5YVNQbGZvTUotdXFsUFdWd2w0X0JZVlBhRmZqTF9XNEVK?oc=5"
- },
- {
   "id": "news-fff15c0ac852",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -298,17 +221,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1Ul92M1JsenYtZnJwMEswZ3hUczNBNWRta2ppNDQ0YkFPYk9CQzhYQzZzVnlSUWk5NkNENDFWVV9LTkZncVdPTE9uY2I2d1Z1ODl4Y05FQjdMU1M0SldYVDNXbHpHcnJXQjdFRFdIWm1pTm1sUk93?oc=5"
  },
  {
-  "id": "news-370450f38afd",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "news",
-  "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
-  "status": "AFR",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONVRJa0RGZ3BqQXFwb1hlUUJUZGVVZjZBS3h3azFGT3lYZDFRbE1jaENPLW12Nl9IakNZSFhMc3BWTlZIWWl3V1FXZlV3ZG80cHc3aEtlUkpjRm5KRnctdzVWVHBMZ0xheWhQTDN5NDFjcEJRNXdCZkZ4R3hiakVSaUEtcW1IOEhCLXB4b3RhR0F3bklXaTF4Q3pHWV90ZGxJaXZjdUNpY1d4QzVVRHIyYjdwS2J2M3VHS1dOVFZhUlNKVnBmUy1VX1hKZ0N3UVpvOEdvMA?oc=5"
- },
- {
   "id": "news-2fd343965d65",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -329,6 +241,17 @@ window.EVENTS = [
   "title": "NVIDIA CEO Jensen Huang Vows to Revamp Business Model to Prevent AI Chip Smuggling to China",
   "status": "조선일보",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONm5IdVQ5T0xjWE4taV9iNzVzSXFPQ05LTkQxQkpmUHM1ZlQwajl5cGhqXzJrN3duV0NUQ2JRbnY2eEtoZnFXb29nSG9BS1FxTkxET3YzYXJlbjlJVHQwLTF6dm5CQkpQOEk1ZTNEeUNxRTZBRThnelFrdlN4YW5TRlpaTS1Bai1F?oc=5"
+ },
+ {
+  "id": "news-370450f38afd",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "news",
+  "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+  "status": "AFR",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONVRJa0RGZ3BqQXFwb1hlUUJUZGVVZjZBS3h3azFGT3lYZDFRbE1jaENPLW12Nl9IakNZSFhMc3BWTlZIWWl3V1FXZlV3ZG80cHc3aEtlUkpjRm5KRnctdzVWVHBMZ0xheWhQTDN5NDFjcEJRNXdCZkZ4R3hiakVSaUEtcW1IOEhCLXB4b3RhR0F3bklXaTF4Q3pHWV90ZGxJaXZjdUNpY1d4QzVVRHIyYjdwS2J2M3VHS1dOVFZhUlNKVnBmUy1VX1hKZ0N3UVpvOEdvMA?oc=5"
  },
  {
   "id": "news-f1acdb9290d8",
@@ -353,6 +276,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSHEyN2FtYmFsQzdwcTktUDRBdW9EZERPV2djcGV1S3BINXBsd0VfNTM4YnZReXU2MDZ4UHJpT19JN1pINXduVmtxcmd2QWxtdVhuMHNZUlQ2cTU0eFdqQlRnLUgyajdaOVhLSjFRXzQxTzFTXzJKZ2swZ3pwTXhVbEtKM0h4RzRrTmpHem4xcDV0dy1ILWlxelJURm9OaE1ySDhFVXJjZ0pOMDhlRnlyOUlhQWZwcmRpZjdJb1FOTWlwMEdQcVkzd0FzTllkMTB0OXFPNVFhNk83Z9IB3wFBVV95cUxQNmJBdFZ4VlJDQVl5dFZLLVZZZ0g1RjdId0FCc2xyTkRDSEk1cDY5TFZJbWVDREY1T0VodnBKNXozT2phSzZ6aXJCd0FLVEZvQXhyN3FIdElfY3ZQaGlERjdnN1UtRHc5aGtiYXFRbUdTYzl5UDFyajVKa19OTE50M3Zha3lSVXl6eHJzUXhGZmF0a0J3bTB4Um5ZXzBsbjltaC1ENnhLc2IyVk1CSkRwNTdleXhjZERtbWJXRHp2c29PX1VfVENabXZJcFFPX1U0LTdHYUVwRk42RFZXMmFr?oc=5"
  },
  {
+  "id": "news-acbb8b10b4bf",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "news",
+  "title": "Jensen Huang Pushes Open-Source Models: Hand 99% of Security Defense to Free AI, Closed-Source Giants' Pricing Power May Strengthen Further",
+  "status": "BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ybXcyaFdJMDI0cl8tamxxS0dkQnEwZEtBQWJDejMyZmtDVHRiRXVkYVIzZ2ExRjBzcWtiS3g0XzgzZlpuMzVRUUdBWm5yTk1PX2wxVEU5UTZoQ0ZkeVNCeVMxWXlxMUU3NjRXZUszNFl3ZWV6RHc?oc=5"
+ },
+ {
   "id": "news-ceb84484a3ba",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -375,6 +309,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR01HWG00dFNHWkJGdy14T0NYaXRqa2hIR2dRbGY1OEJFejNMVWhGdnlYNC1rN0Y0aDJLRldhTFNxeGhNTzRsTGhZYTZJNS1lR1otdDMtWk83N0pXMU11WjBvYlh6eDVhUW5HWHh0OUloSWJ5cWZHWkFsNV9zZXF5MlF2dldUMHpSYXFqSmpYMnhPQk9iX2Nzd0xzUW8wMGpHS05YYkRkY0k3aUZ1UWdRVw?oc=5"
  },
  {
+  "id": "news-08ce5f674b45",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "news",
+  "title": "Nvidia CEO sends clear message to stock investors on comeback",
+  "status": "TheStreet",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVExaDNPc0JwbXlWSFliUVJ4RTVSSXNjQ0dXOU9UWWF6MTZvRWtXcGdDR19PVHBUU3NoVE1DNVlzQ0JMeTI4LVp1TTJBU0xXVUtPRjNJb3JJaTRfbkMyZFVpT1c5SnNvZ3loUEg5UHNiNG5RYnIwclBmaTFwWkJ0X3hQLWJYVm82OGJHU0trOERWQm5IV0hz?oc=5"
+ },
+ {
   "id": "news-c5eb899f9038",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -384,6 +329,17 @@ window.EVENTS = [
   "title": "Elon Musk and Ashley St. Clair Settle Child Custody Battle",
   "status": "Law Commentary",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlpYdnNBeDRZWEpPVnBrb0VXS0JWY2FuN0dyXzFSWXF5OEhvbEdTWDB4eC1TXzZvUzY2d29YOWowTTJiSF9JZFI4LU1rM1hQWlpBcWZWZEVQdk42YTBNZ0pZbHNzSmhZai1ZWGZmakFZa3pSUVdldXBLVHZ0UUU2MjJZWE9vVFUzMm1OQnRlQWFsTkE?oc=5"
+ },
+ {
+  "id": "news-8f45c195e07b",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-24",
+  "time": "",
+  "type": "launch",
+  "title": "Tesla And Airstream Hint At An Electric RV, But Robovan Still Has No Launch Date",
+  "status": "Motor1.com",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxbXVQRkFIVDFNRnNOazRudjZ1X1ZDWW9wU1YxN3NKZnA5NktnSDV5UDVzTS1sb0ptMENZRkU4d016OEdPRmhORkRKZV9vVjZjcUJFZkZxZmJSYlhXUE5PQXlGZWtVQlZ1WlFPbW5UZTNPQzRfRjFB?oc=5"
  },
  {
   "id": "news-10465b132e0d",
@@ -397,15 +353,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnRBM3lqMzlzS1lYODZXQ0ZYLVY2OElDdDlTemxMdjRwYWFxVG9JQVVuel9QZEQxNnI5OU81WVFuS2JpS0xTakpQbGtROVJCM0I3cUxIcGVPQ19xellNNTVfR0Vqc0lVSFZHWjd4a0Zxc1ZoT1VtZzNhLVVwSDV5OWRXb3ZwX3lMeU45UzVkYVg2RVFLMWc?oc=5"
  },
  {
-  "id": "news-3f88ddab504b",
+  "id": "news-b703c81255ed",
   "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-24",
   "time": "",
   "type": "news",
-  "title": "Tesla wins EU L2 exemption as Mercedes, BMW hold back",
-  "status": "digitimes",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVGg0b0tmMmN6eFZfcTY4aDRScTM5d1BOdDVrNmhWR25hZms4V3ZDcmpsVklaN2dkRFpMT0lNSVRIYk1MLTdVeG1DenNQZXZnSWpYc0ZQaEpORGxUdUhCMmQybl9yU3hBZEZHTFdYeTJORnRaWXN1TEhsTjFoVlZNZA?oc=5"
+  "title": "Tesla’s $30,000 Cybercab Sales Spark Polymarket Dispute - Tesla (NASDAQ:TSLA)",
+  "status": "Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUS1WS2d5Y2c3REtpUmlyamlKb1h0dmEyekZRNE5wQVhlMHdkMk4zdzdxVkdhSnBHMy13T09GMlJPbk9UdU42a2lfamxOOTNLek1HenBZMjRESlgxYzJNWk1yQThobEVmaVB3cGVqVnF2WGxZZzBzaUg2VjludHlJMVMwRWI0STZVQVlKY3NyT2lISGdpRjhxZTZEZktGOFVid2c?oc=5"
  },
  {
   "id": "news-d76c5164d124",
@@ -430,6 +386,28 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORUgxZ1lwVldZX0lseUViRElGSGItOEhzbjFZMDd2NVBhYzRQaVFRYzBkV3VDNHI4eUg3QmlhdUFfWVNLbHRwYlZEZWs3SXpYNVJ4MGZIV3ZoQ2l1WlZjUGxjR0FTOGVETF8zNnBsQkVvU2d1MVFady1GN1YzWnU0Y1ZfRFRTckF5cmxKZ2dBcw?oc=5"
  },
  {
+  "id": "news-98f4a38c93a7",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-24",
+  "time": "",
+  "type": "news",
+  "title": "Tesla CEO Elon Musk Asks 'Why Do Bad People Prosper?' and Questions Whether Karma Even Checks Rules",
+  "status": "International Business Times UK",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUm1xTDViaS04NVU5SFh2ZlFNQ1ZoNy1CMDUxXzdlOEUteHlRdEZlR3BDczRYU1c1SWlpUzVUbEowbllwcmdzc1k0OXFEQm8xZWYyNnZMWFI2bUVGcTJDZnlVbXVfeXRxT3cxcFZaSmlWWmZQWDRSeU1TZHgyUTdJN0R4VFZ5MWg0eDhVVkYxR0hwWTMxbjB4Q3ZvZXBhaG5mek44c1UyRndQMFR4dG5nY2syOTlVMV9jR1RLVW5VbVZ5Z2Ex?oc=5"
+ },
+ {
+  "id": "news-91ea6be53592",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-24",
+  "time": "",
+  "type": "talk",
+  "title": "Tesla in Hamburg Robotaxi Talks: 100 Cars Each, Safety Drivers First",
+  "status": "evxl.co",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdjJpbWFVcGhQZjItVFk3YmpqaGR6SkpaYjJjcnNvNGxZbW1Fal9iX2FGeGJuTlFHekM0QlJyaDFXNTRfMzJPREFkaG5XMmhZbXFBa1V3REVtU1k4MDRhR0QtZXVja3pDd3NZbFVndzQ3c0NmRS02aFRMc2NUWTdKSHY2Ymx3WDhaakhMSHN4Z1VGLWRwNkRZU2VBX0lYdw?oc=5"
+ },
+ {
   "id": "news-3ee5f463b22d",
   "who": "Tesla",
   "company": "Tesla",
@@ -439,5 +417,27 @@ window.EVENTS = [
   "title": "Tesla's driverless Cybercab reaches its first private buyer",
   "status": "NewsBytes",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2FqUGQ3Uy1IRzIxZ19HVW5ZWHlRRTFaMnBaMWhrUDFTTmI4c3J2NVNQeUVaZTA5aFNFVG1pQ0xCWFlkQ05TaUd3ZXluZlRJUGx5UEJCXzF2eWVFckI1UGV4Y1dfczJFbWc5QjdOdUoxbkloWTRSU0ZyQXdPbmk2bVJBMkZTQmtiaUF0ZU9mNlRINDlfVmVTTmRpSTlYUG5OMGR0QWdGd2oxSHdSRF9yeGZB?oc=5"
+ },
+ {
+  "id": "news-424b1dbf0c57",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-24",
+  "time": "",
+  "type": "news",
+  "title": "Jensen Huang Says Nvidia Will Rent Its Chips, Not Sell Them, to Guard AI's Most Sensitive Assets",
+  "status": "BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mc2RYampDczhFQjc3OG1VVkdKZXRoR0F1Q09WNl82ajRkLTFjM0ozMm5sXzg1NWNzR3NVTzdjYmE2ZzdGcVU2UDdod3d4TUF0c1R0WW9TZC1zLWs?oc=5"
+ },
+ {
+  "id": "news-52c948f7d9e7",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-24",
+  "time": "",
+  "type": "news",
+  "title": "SpaceX Could Become Nvidia's Biggest Customer With a Potential $250 Billion Chip Bill",
+  "status": "Latin Times",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jNWVxeUZxNmJEWDNwSk5VaGhjTWVYNTdRNzdQQjBUZUlubXBQekF4SHJ3YVBpODZZVlV6S1lqcGJLUjg4SXJiQmp5R3g0anlySVFRSmNlclJsTWJyRlpwZ1YtSXZHRjVnRGNhZ2drYkNwemJQY3k1Y3R3?oc=5"
  }
 ];
