@@ -12,39 +12,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZzZLWld4WlkyeTVsVVdQZ3JHOU54TEtfOC0wTHVRWHNic0JwWjg4ZzVmSzlHQWx6WDZpN1RCb2xRbWhON1FZQWlkT09YQUhoSERpU0FmS002a3A5RlpZNExpbnRFenczcHlPVFh1eV9FQ3F0LXJlY0Z5RXk3S1lwcHlpZHVsVjROOTJOam85T3NEZFJ6T0g5cW9VRVNoMjNZTXJlT1VfNDJvZ0xtSFR3MEk2UdIBuAFBVV95cUxONG5zLUZQY2xuRTBieF9wX2szX1VxbWhFb3kxX2VYUGlpU1I5YzUwMUlYbl9aMDR0ZUVRdHROQ3JYc092MkJKQ011MUFZMFMxWmxTbC04OWtJSWJpUlJfOUtVMEE2Mi1zUWVLLVN2M3V5WEtkQXZzUUw1QW1GSnpZcUJ4RzVTWTZId1M4dmNUdDBGcFAxRE1kZl9mQVF3dHpqY05vOWNYalJWb2VFOTdTUUc0c0kwVUta?oc=5"
  },
  {
-  "id": "news-d2864bc2bb30",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "Musk claims Tesla Optimus will surpass human surgeons within three years",
-  "status": "UkrMedia News",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN3hZZXkxN2ZuTGUycHlwNFJXWjZCNHQzWHJQUl9jVnlRZ3czdWVOZDRQamg5Q2UzSXV6TmRMaUF3NDlMYnE4ajdjN1l1ODd2dF8yRDY5YnZQR0l5dThDSXJxZXJHb2xQWVQ1NEthMHVWOUdQLU1FVEFBdU40V25UZ0x2VnhnN2gwc1ZzUDRIbXZhYU0?oc=5"
- },
- {
-  "id": "news-cbb2246d6e01",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "'He Looks Like a Girl': Elon Musk Mocks Timothée Chalamet in Reply To Resurfaced 2021 Dune Video",
-  "status": "International Business Times UK",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ3N5UHR5emxKMzhObEhOSWtZd0JkT29fSWNSdmRGLUtkUm9CNVJZZnRXWWM1Uy1mMUduQlhfbHNqaFpPZkVkTTNwS1NHNk5ZNXd4M2g0MFRlX3hVZTVWMUxiOW9NMzg3VTdzUU1oUUI3Ti0wWGx4ZEUyWWpSc18tdzM5NnhhZHhYcEwxemFjN3BOM3hhTkU2QVY5eGJzaDczSDVzUnFVUjU5ZzRPYklheFJGUnJCcGVXTTNJ?oc=5"
- },
- {
-  "id": "news-dfb691304673",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "SpaceX and Musk deposit two shares into 9.2 million children's Trump Accounts",
-  "status": "www.razonysaber.com",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdU1tY1NRa2pDd3BVaWNUc0JrZVA2WFJ0NnBrRElmbGpGbTBjVUtZS2dQdUxJWkdFYVRxa1p5RmVNc3dxR0k5SW5Bam1JSVdFcGpsOFVoWVFFMlBfLXpRdlNYckJjN3NZTEkwWmZxOGVXZUtjZnBVOGtwT0lDS203clhyLUh6SDJ3YnNzNVQyWFZNSjdhWmtPZGZ5SVVzWHZTeDBqU09OQVMzR1NPX1E?oc=5"
- },
- {
   "id": "news-2470905b024e",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -78,17 +45,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GRmc4b1J3V3NERTI1a1JfVlp6RG8yUFVqWVNPZDRHRFowS1N0SlVJVG9semdPZlg0YnZ5U0dJT01ZTXRWNGJldnRQQzgyeWQ5RXBBazIzTzM4eXo0NEE2T0ItTU93Vms?oc=5"
  },
  {
-  "id": "news-c135fff11246",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "$200 million Nvidia chip heist exposes a growing weak link in the AI supply chain",
-  "status": "SiliconValley.com",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX2EzTUxLZUE1allyQ0NOVV9ubTI4eVNVSE1oek9XdHVHby1lUVI1Y1puUjRQSzcxMG5rRzFuNV9VbFZlZm5OaFc0TDZqS0ZMWjE1Ny1NRjFHRWRBRW15LTlTNnF1dE4tQmVSVzRwRWdZT0hfbENaUl9vQUxJRnpoVmxfTU1MYXE5Z04yWDJzZkRmTUQ3cG9qN1oxMVhNY2ZReG91ekk3TnJXbkducDhfdDhmdmdMU2lX0gG-AUFVX3lxTE5yWFRYaTNPVVdDdlFlazRDY2REcm1EdENpT3M0U19idjZrazBCYjF1cDV4dWpYb0x6alc3eGtvUG1NNjZBaVJ4dG03b3ZLSVJsV1hQVHJmb1dtUlRtdm9IUWZiblY2UDU5Z1ZNelhTLW5wZDExVTJNVlo3UHAyVlZzMXJFNEhHN1ZZOFZ1NEZ5Y1FCQ181aFJyNHVtNXJxdk9lY2k4NDk5M2JYUFdfalgyMFFsV2tyYmEtY1ppS1E?oc=5"
- },
- {
   "id": "news-8ed92f0a6d77",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -111,6 +67,28 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWpfWkVkQzZlUmc2QU1VeUNtRkdDWEtBdGZHc3dhRDR2ckhXa2d6S1B1Z1RNcHBtR3lDRHJvY0kzd1FJMEhTYi1JV19seXBCUnFCNjJ2Z3h3ZkhYQmhZeEpwQzBONzJFR1hoRkx3RTN1VV92bDRiUnRBRl93VHl5YzdHeS0tRm9XYlBpay1XUVNsejI5WTV4TGVn?oc=5"
  },
  {
+  "id": "news-3548c51655c9",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "news",
+  "title": "Elon Musk has a new take on McDonald’s burgers",
+  "status": "TheStreet",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR1RRelZITEFSOF9JQkIya0NwX0EwSmlWLTVGUXNmTTFtNVJuVzhaVk8yeDJoU3BpYV9raWlYQi1JSExKaUNYb3NNdEtMcmE4Tjd0NVlyLV9Kb21uaVdBM2ZpQy1xXzEwcGR6ZC1WRnlvQ0d5cFA2a2xUb2FXMUI2QWlpMlVDVXVfY29MaGR2Yw?oc=5"
+ },
+ {
+  "id": "news-42b146a592dc",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "launch",
+  "title": "Elon Musk announces Neuralink Blindsight is ready for human implant, capable of allegedly \"restoring sight to people who are completely blind\"",
+  "status": "NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRFFnNlJEUERoUl8zYXBuWnZiQTgzd1hsVzB0VEJGY2R3WUh4VEFjY0lndG12RzdQY3d4a3VzMkVqZXlTRlBQdTBCUUNWeFY2Z0xUdnBTVzNfcGxIVW50bUlnZG1KSzBwWlNRZFRKYTgzaWJBR1NvVnhmc3V5N3RwcnZVOHQyaDBmdXEwdU1ZaVZseE9lNkxxTHNTa0gyVlVJN1BxVFB5Y1VlZEk0WVJwWkkzNFdIUjk5TEJMX3EtMS04YnhGZko3TGpxTmtmbUFiY0NsbE93dUhkbENIZWdXbWI0cE9raGd1bklRUWhIc1R2VkR4NUthaHFqdllDUXpMS3c5QjRqTllpeV92X0hja091eElVUGdEN1dyT3NRZWlZTGIwMXpxYQ?oc=5"
+ },
+ {
   "id": "news-a6d7d0546f22",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -120,17 +98,6 @@ window.EVENTS = [
   "title": "‘Shut—Up and Drive Fast’: Joe Rogan Tears Into Lewis Hamilton Over His Feud With Elon Musk",
   "status": "F1 Chronicle",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDhLMGxON1ozQmxvNG1UUXFpQjlyS1MxckRNMjFhdVhZZDFFdllWQlhnZENYWTRtWUZKMVI4S1BXNGpfZXpUckZTOGVJcXNDbW11Y1BJMVd1bDYya1NiRzl0Q3ctLVdlY2Vzd1VVMEdfdUxWNWRZWjFBb0dlLXVXRQ?oc=5"
- },
- {
-  "id": "news-2364c0b5eea3",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "launch",
-  "title": "Elon Musk announces Neuralink Blindsight is ready for human implant, capable of allegedly \"restoring sight to people who are completely blind\"",
-  "status": "primetimer.com",
-  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNa25lZW9tUmZoT1czQUVPRWNRUmIyOHlzdHdiVVY4M3dUU0VrNno3LWZBX2xoN2tpc21MTjVSNkltSHU0TDY4VmtmSUR5S041ekZQODdaY2xRQTVvaHFDTXZLOFI4czRaN0x4ZUg3UW8tT0RXU0tWYVRXNGxPQlNPOUR2MXFta2ZTa3Itc3dvS1RCaVdFV3A0elEtZUEtMW9sb1JLcklNdUtFVnI2SDZrdXhuTmFMekZobFozSlZ1T1J4ZC1Fbmkza2VUT1VMZUo2WTlUQ2Y2OHFjUEZBNjl0ODZzRHhfR20wcnNFRnBJUjNnN3g5bFk2OTlrWVNiS3o2?oc=5"
  },
  {
   "id": "news-ceb84484a3ba",
@@ -276,28 +243,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVlNrLWNLMGdVSFVyeWJ3TnE2ZnF0M2JVYkpQRDFZdTBIQ0ZrLUJwR0dFZ1lBZ19rZVYxbkRid2dEakhRQ3U2aVJpckI4Q0RiZlROMGRydEFHc3NiZ1Q2NXpEM3RTZkNhMWlFMVF0dXc5ekwtRGlmSW10bWRBYXVQT2pMaUd3QW10TjJ2TDhKelA1c0hTVXM5WjlGSWlWWjh3VDFlNVdyN2tPNjc2RzZtb0dIOWFwYzgxQ01ucTJpdDBiRFNMQlU4YThUMG5tMkZoOXJtWHJXV2ZTOXEwdzVUem9yNGphb1VJNV9TUjZ6bGw?oc=5"
  },
  {
-  "id": "news-aef106cf4b90",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-24",
-  "time": "",
-  "type": "news",
-  "title": "The Tesla Roadster Reinvents Pop-Up Headlights. Sort Of",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VYW9Mdjh5VWN3TlRrYk5FRGd5ekxGYVJxR010UXIxUV9PRWJrT0xIcC1iWlpXZkR3TkVKXzcxVDRKbkRpYWdONjFVUU9odzREWW1wVUE5MElEOGQxRkl0Tm80TGdHTklUMjcycThyYVRmcDZpRkp3?oc=5"
- },
- {
-  "id": "news-0cfd0350c98e",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-24",
-  "time": "",
-  "type": "news",
-  "title": "Ferrari's CEO Praises The Tesla Roadster: 'We Have To Keep Dreaming'",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFT3g4S000QzVuMER3alVGTndpOTd5N0RnbjNURVpHa3VYWkVqcWpEdUxLSUthdWctX1hBOTdCRm1PUlhKZGtxQU1LbzJfbzEzeGl6eWtLUUpqVFJTb1UwUzAyYUJ2LTNweTdrRWVUQkFJTjN0TThpbUNscHA?oc=5"
- },
- {
   "id": "news-10465b132e0d",
   "who": "Tesla",
   "company": "Tesla",
@@ -318,6 +263,17 @@ window.EVENTS = [
   "title": "Tesla’s $30,000 Cybercab Sales Spark Polymarket Dispute - Tesla (NASDAQ:TSLA)",
   "status": "Benzinga",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUS1WS2d5Y2c3REtpUmlyamlKb1h0dmEyekZRNE5wQVhlMHdkMk4zdzdxVkdhSnBHMy13T09GMlJPbk9UdU42a2lfamxOOTNLek1HenBZMjRESlgxYzJNWk1yQThobEVmaVB3cGVqVnF2WGxZZzBzaUg2VjludHlJMVMwRWI0STZVQVlKY3NyT2lISGdpRjhxZTZEZktGOFVid2c?oc=5"
+ },
+ {
+  "id": "news-efa9de03b61f",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-24",
+  "time": "",
+  "type": "news",
+  "title": "CA Tesla Autopilot Kills One CHP Officer",
+  "status": "flyingpenguin",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GWHB3RW02ZzJhdEc5S25UNC13VHhZeDFZazliZTA0Y3VsUjJ3a01OaktldGY4QUh3bWY2ZFFWSHd3cGJsZm5TLThCd29fdTZTaHFkNFRuTlRrWkxseVF1LXgwenpoT1ozS21JQWs0UFhmVVFWd19rN0NYRQ?oc=5"
  },
  {
   "id": "news-d76c5164d124",
@@ -395,5 +351,49 @@ window.EVENTS = [
   "title": "SpaceX Could Become Nvidia's Biggest Customer With a Potential $250 Billion Chip Bill",
   "status": "Latin Times",
   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jNWVxeUZxNmJEWDNwSk5VaGhjTWVYNTdRNzdQQjBUZUlubXBQekF4SHJ3YVBpODZZVlV6S1lqcGJLUjg4SXJiQmp5R3g0anlySVFRSmNlclJsTWJyRlpwZ1YtSXZHRjVnRGNhZ2drYkNwemJQY3k1Y3R3?oc=5"
+ },
+ {
+  "id": "news-282a7efc58a4",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "Elon Musk says he and Kimbal have bankrolled their father since the 1990s — on the condition he 'not do bad things'",
+  "status": "MoneyWise.com",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSllRNHVIRVRBZG56Y0ZBRktqeVVtRjNfbUtabUk2Zl9YTWFxdlBNdXJuZ0FoTXlxWUY4YnFDblM1OGVmN2FvZGExM0wxeDBMOXJ2UEdtV1dzWEZ6QmNpemt0SmFZY0hjTDFURkRKdE93ekl3QjZiYjU0NHZvVy1jUllobU04SmhpYjZyV21UZS1sZm5Pd29nRDBVOWVzVEdX?oc=5"
+ },
+ {
+  "id": "news-5f6657e9573f",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "Elon Musk predicts 'Super Intelligence' will 'exceed all humans at everything' in 2027",
+  "status": "Firstpost",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbDI1V2xSTUJwNlJLMTQxN0p3YzJmLUpKR0szSXdNQ2poMVJuRDUzUW1PXy1hTE81d1NxTE9aR0dWU3hsWXZwZTdwUm4ybHBGWjM5eGZHbnNQTTJ4cFJBM2dYd1FtRGdROUthbEQ2eklkYVY1LXBYT1BYenJEOGNWNUcycnB5eUcwNlUzU2lsVUhod0duSG9KYzloMmR2N09vMTFSOEd5MFJLMWpTVVB2aHJFTVpWZlN2TWxKenR1VTNfSFp4RWfSAcsBQVVfeXFMTW9LbUJ1dmtUY3J5eFJhS0xhQkJ1WFJjazlTUjk3a0RVcTZQNXQwZkw4MVQwanBiSWJTMWNKUmVNb3FzT0Zic1loaW9OeklSWm9Fa3VxVGRNN3B4czBMMGcwOFFYUEQ0eDBVSWttRENLVXJ3aWJDTHpTWmU0VlZiQjczRW9MQWhGZXNsakFpcFlIaFRWVnV2Ym9qcnhUYS1kNWJtSXh2NjhJek9wYVpVR3BtTEdTdXcxTE1SSUQ5Z3RNZjA4RGJhV0NYekk?oc=5"
+ },
+ {
+  "id": "news-2c7bfa2d4507",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepr...",
+  "status": "uInterview",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTGJhM2ctMHJrN0dnck9tWHVIaDk2MnF1a292ZFFXdFVNZGdvSWU5WXpDV1Z4MEFNSFRKbzJiY0s4U2lBUzZDTll4WmZiSkYzajJINTBwOFBfNnBHYWF4NlF6a1ZaLUhYNzNodDYyNVBxX28wdFVkNmhMa2lxdUZPb3lldl96NWx3dEw5TU5nZFdNUzR3ZWVQVlNyWFlKY1dwUm4ycEN5a0VYM2g0Q1c5VlNJM0RNMUY4WXg4NmpVTHFHcHBKam9kRW5UY3NHRWs2VkFadUtoN2V2T3U5Z2p4SWZaeHFMU2tjYS1NNkJQY0hlNC0wYjB1QmdBcXYxdnRibEhZ0gGIAkFVX3lxTE5hQ1dtWGloT2VUZW1kbEIyU3hQdDExb2pLZnlSck9UdC1ZMVl0MlFVbDl6LVFpeE1fVUx6WXRlSHRucVhNTGZsdmxsb1pUN2FOR01Ha2xiTGJVaGQ4Xzl6U2d1X2J6OVYxMVlpVkI4MU1ydzViUXRHMEluRHYyVkphVHlQQm9sZWVmN1Fmb1A5aDBGTWsyV3BvY29RQXJMRXFyTnZjVG1BSkdtS3ZzcHpMaGpzZzNKMlFobVA4bDRMX1BPczBqWVF6TEZ1eldtVVR1QWh3ZGtPSnktcHMzUzVvaXNhQnk1VWVzejRHYjNJM3lFVkdOQWVqZm9JcUdiamh4UUl3WEpFWg?oc=5"
+ },
+ {
+  "id": "news-90b5a3cfc60e",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+  "status": "Al Jazeera",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjBYVnRFY2FhVDhxbTZBVzVaSHFncjBIN1EtdWdGaDNyS3lQenJRTHZUX2RRS3hFMVlYRUFKWk9DME1YaklyeDg2dmNnT3ZFWEZRdl90amVsY3ZrLTJQZEdTN3pPYmttamNkLWhDZ2tibG9CM1gzd1NOeGNNVW9DNVN0U3lsamExNTBHcGdwQ2tQUnhkbVRsckhVQVFhYUpfUW52dTNUUVZJdl95TFHSAbMBQVVfeXFMUFduUmNKdEFRZW12bU43d21MR3FMVms2QnJTNmI0QTk1TGNfVVFDaV9TckJ3UFlpLThJNC12Zk1lRWNTTjRHREtzUmpBajhFNml6WUdmOVZiWWpUSlJ4aWJvS0ZJYmpTTS14SFg5UC1VZ3BNWXNpbzlDMnFNbXRsMktuV0hUa1lLYzMyR3RVNXJIcGN3bXYweXFtbEdYTkhoeEJXcXM2SklnWTFSWnI2TEFreEk?oc=5"
  }
 ];
