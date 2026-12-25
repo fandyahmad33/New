@@ -78,15 +78,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GRmc4b1J3V3NERTI1a1JfVlp6RG8yUFVqWVNPZDRHRFowS1N0SlVJVG9semdPZlg0YnZ5U0dJT01ZTXRWNGJldnRQQzgyeWQ5RXBBazIzTzM4eXo0NEE2T0ItTU93Vms?oc=5"
  },
  {
-  "id": "news-5daa204df968",
+  "id": "news-c135fff11246",
   "who": "NVIDIA",
   "company": "NVIDIA",
   "date": "2026-12-22",
   "time": "",
   "type": "news",
-  "title": "Nvidia CEO Jensen Huang: ‘I’m ashamed to have had affairs’",
-  "status": "NBC News",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlVvS05kOEJZaThYS0pqMXRSM0tUNHgwbzVqb210MGxlMzBnSU9jd0Z1NkVQRVFxNmhPUzA0anN3NFEtRTRGNFlBUWxCS2h5N0ZaRmtIWW9mOFk1RC03NkFaUklqazFlb21JR2JQNkV0bEhHcTVGZk1TU2pwbjIyMG1RY2otdGVCX1I1QUxMN24tUmxYc2RMcWp0bnpnb2dLbFQ1cUZR?oc=5"
+  "title": "$200 million Nvidia chip heist exposes a growing weak link in the AI supply chain",
+  "status": "SiliconValley.com",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX2EzTUxLZUE1allyQ0NOVV9ubTI4eVNVSE1oek9XdHVHby1lUVI1Y1puUjRQSzcxMG5rRzFuNV9VbFZlZm5OaFc0TDZqS0ZMWjE1Ny1NRjFHRWRBRW15LTlTNnF1dE4tQmVSVzRwRWdZT0hfbENaUl9vQUxJRnpoVmxfTU1MYXE5Z04yWDJzZkRmTUQ3cG9qN1oxMVhNY2ZReG91ekk3TnJXbkducDhfdDhmdmdMU2lX0gG-AUFVX3lxTE5yWFRYaTNPVVdDdlFlazRDY2REcm1EdENpT3M0U19idjZrazBCYjF1cDV4dWpYb0x6alc3eGtvUG1NNjZBaVJ4dG03b3ZLSVJsV1hQVHJmb1dtUlRtdm9IUWZiblY2UDU5Z1ZNelhTLW5wZDExVTJNVlo3UHAyVlZzMXJFNEhHN1ZZOFZ1NEZ5Y1FCQ181aFJyNHVtNXJxdk9lY2k4NDk5M2JYUFdfalgyMFFsV2tyYmEtY1ppS1E?oc=5"
  },
  {
   "id": "news-8ed92f0a6d77",
@@ -98,28 +98,6 @@ window.EVENTS = [
   "title": "Hugging Face CEO tells Sen. Elizabeth Warren not to scrutinize Nvidia deal",
   "status": "Baltimore Sun",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUmpZdW8wcFJLN3hCSHNJMW55OGdva00ybThja192RjFiTEY4eHI0ekJfckEyZDBOSlg5UmZYZmFkWGxIQ3pSc2pGV1h0OVlhczVXZk5XMGd1X1FXbGVDOG1QdGtXeU1XbEU5T3g3cVVFNVlqLUViWThvQ3d2QjZBU2p1ald3Rm1vUXlIOE1GQUxFcUFQMDZ4dmlBV2preVNHczljWkw1ME95SW9CZGJrdlNPV0k?oc=5"
- },
- {
-  "id": "news-7c6ef0647975",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "talk",
-  "title": "Jensen Huang says he’s “100% back” in his first interview since returning as Nvidia CEO. Nvidia’s board reinstated Huang in November, 11 days after accepting his resignation. On the No Priors podcast, he also said Nvidia will keep ownership of its chips whe",
-  "status": "Yahoo! Finance Canada",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xUkVUb1JLU0RNTFQzNzVmU2YtN2FpVTdiWnljRWpiUEdObEo2eGQ1RW1BODM0T2JEbXowUjlJU0c2Qk1QU0RRNVFjUGQ4Wi1jeFh5WWFJeG52UzRxMDYtekhSV1gtVE9rZWdJMVJuUjJyNDVHdFJ1Q0NSdktHZw?oc=5"
- },
- {
-  "id": "news-39c6d136350e",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "Nvidia’s Jensen Huang says he’s ‘100% back’ after disastrous Capitol Hill testimony",
-  "status": "New York Post",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0UtLU02TGhkbEZzZVFUOVJhbHA2OHRUcHMyQ3M5X3pWWkJ3RmxlM2VnRnlHTnFWUlcyenhIV29nckZlOUtKdlQ2WE9jRkktYzIxSkNfWi1sTjI2T3NKREpmLXNVUXJHc1RUWlB5eU9YQ09NY0xvNFR5T2hacEd4LVVCZ1V1NE0tVzYtWjVtd1BaTEhfWVo5V3JmcWlSV3dzWWxXS0hMX0ZNM1EwUEdhaTI3bnV5U0lvd3c?oc=5"
  },
  {
   "id": "news-6893afdcd0da",
@@ -177,6 +155,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUXI2QTR4WHZ4THZYX2t1S3FlMUpOV3JhVm1XUG1xMVRSLTlMNEdXdllpZkg0dmRKcjlJTWhhZW43SVJ0VVZEQnVVQXdpQkx1ZjVyQ2twQW1vbDBsSVVVWTdjS0RYVkh5anNBanhiUmtMRXFLXzJaWWU0RkhtX0l1clhkemVyWGt6Q2FBX3ZDdzBGMXJDSHdZVFl5Zmo0WmpaY3pYX3YxNHFtSFA5QUE4X1pabGd6YUxKTjE2NFFJRmtlYUNzSEpXRQ?oc=5"
  },
  {
+  "id": "news-283a8fcb8d8b",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "news",
+  "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+  "status": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTlfSkRIVWdwNWtPQWtqOHhKN21wbVRkWFNiZGo2cUsxRUwwaHI5c0hNZkJjRzRBUFV4V1JkNk82eXJhYzVMUGU2TDE2a2E1c3lwN1I5c0VGS0s3bExxWDAwcDNRbXZFLTMyZ3NfXzZLM0JtUENfZ3o3RkRacmVLWG11ZFI?oc=5"
+ },
+ {
   "id": "news-b9f4f98028e2",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -199,28 +188,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1Ul92M1JsenYtZnJwMEswZ3hUczNBNWRta2ppNDQ0YkFPYk9CQzhYQzZzVnlSUWk5NkNENDFWVV9LTkZncVdPTE9uY2I2d1Z1ODl4Y05FQjdMU1M0SldYVDNXbHpHcnJXQjdFRFdIWm1pTm1sUk93?oc=5"
  },
  {
-  "id": "news-370450f38afd",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "news",
-  "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
-  "status": "AFR",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONVRJa0RGZ3BqQXFwb1hlUUJUZGVVZjZBS3h3azFGT3lYZDFRbE1jaENPLW12Nl9IakNZSFhMc3BWTlZIWWl3V1FXZlV3ZG80cHc3aEtlUkpjRm5KRnctdzVWVHBMZ0xheWhQTDN5NDFjcEJRNXdCZkZ4R3hiakVSaUEtcW1IOEhCLXB4b3RhR0F3bklXaTF4Q3pHWV90ZGxJaXZjdUNpY1d4QzVVRHIyYjdwS2J2M3VHS1dOVFZhUlNKVnBmUy1VX1hKZ0N3UVpvOEdvMA?oc=5"
- },
- {
-  "id": "news-2fd343965d65",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "talk",
-  "title": "Is Chip Leasing More Profitable? Jensen Huang’s First Interview Since Return: Aiming to Build One of the World’s Largest Recurring Revenue Businesses",
-  "status": "富途牛牛",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0h4VEJndGNZdWZiaDlmSlFYY3ZpU1hZYXI0U0E2bTZkMmNNR3A5SXdldVlJbkxPemt6U24zblQ5X2xXUm1SUjB5YTc0RldvQVRFdnBHUkZwYzNjNkplbDRLeV96UTJnYldSb3RtZUVZZmNEQWdnd3dHU1VMUGx3WllsWGhJZWh4b0hDWm9QZS1ZNkZZVXFZdG1PMnlvOGZCT2p0T0wtZ2I?oc=5"
- },
- {
   "id": "news-b5bb6978e98d",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -230,6 +197,17 @@ window.EVENTS = [
   "title": "San Francisco Startup Founder Accidentally Uncovers Banned Nvidia Chips in China",
   "status": "GV Wire",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR01HWG00dFNHWkJGdy14T0NYaXRqa2hIR2dRbGY1OEJFejNMVWhGdnlYNC1rN0Y0aDJLRldhTFNxeGhNTzRsTGhZYTZJNS1lR1otdDMtWk83N0pXMU11WjBvYlh6eDVhUW5HWHh0OUloSWJ5cWZHWkFsNV9zZXF5MlF2dldUMHpSYXFqSmpYMnhPQk9iX2Nzd0xzUW8wMGpHS05YYkRkY0k3aUZ1UWdRVw?oc=5"
+ },
+ {
+  "id": "news-f1acdb9290d8",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "launch",
+  "title": "Jensen Huang Jokes He Feels 'Like He's Been Hit by a Bus' as Nvidia Reveals Emergency Succession Team for the First Time",
+  "status": "BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pODZIczFiVlh3Q2JJLXc2X0YtaDdiYkw4aVFxNXFIX2ctd2RqT1pzSzJYQXdka2Rsb3BaOHZ0am5KVmcwZGx1ZllqNGFhM3FkbGJfVlB3cURrLVB4SXEyTTROdTNMV28tUHpJYWZpNkN2N3J2alE?oc=5"
  },
  {
   "id": "news-d0e2477388d4",
@@ -265,17 +243,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUm1xTDViaS04NVU5SFh2ZlFNQ1ZoNy1CMDUxXzdlOEUteHlRdEZlR3BDczRYU1c1SWlpUzVUbEowbllwcmdzc1k0OXFEQm8xZWYyNnZMWFI2bUVGcTJDZnlVbXVfeXRxT3cxcFZaSmlWWmZQWDRSeU1TZHgyUTdJN0R4VFZ5MWg0eDhVVkYxR0hwWTMxbjB4Q3ZvZXBhaG5mek44c1UyRndQMFR4dG5nY2syOTlVMV9jR1RLVW5VbVZ5Z2Ex?oc=5"
  },
  {
-  "id": "news-bb4fae9db708",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-24",
-  "time": "",
-  "type": "news",
-  "title": "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?",
-  "status": "Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOem4zLTh0eWlWdHlWdFd6Z2NBUXVqWXJBckpWUVdkdHFDNnk3V2hoQzJBMWZFLUd6Rkg3eWNWSGtyU2JsTWhrdTdFMy01T2VxWnBMQzhXVEJ5SVBRZ29OVTIwbFVILUhWUWdxem5RUmNhQW9vM1hJU0NBU0ZsZFZyNTJlYWhGUlgzcmNYdFlyaXpFNzJZSm13TURPVFR5UQ?oc=5"
- },
- {
   "id": "news-53362ad1622e",
   "who": "Tesla",
   "company": "Tesla",
@@ -285,6 +252,17 @@ window.EVENTS = [
   "title": "Tesla provides lesson to students in Port A",
   "status": "Port Aransas South Jetty",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb1NWQ3BaSnk0Z1g3bXpMT3B1T05GYUM0dUZVXzVqVDhpalVpeEZIdWs2TGJISTIxWmFydDlUT0YwLVlBMXVLSFNyOTByNU9rWkhZVGhsNDI0LWIycDRrdGJyVXMxanVqcllmWklZbFhjVllIeWJuOHhCbEFlQmUtTWswLWN4QkQ4TGdKVlVB?oc=5"
+ },
+ {
+  "id": "news-970a318a3e19",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-24",
+  "time": "",
+  "type": "news",
+  "title": "Tesla’s assisted-driving system to undergo road tests in Taiwan next week",
+  "status": "Taipei Times",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxWTZ1ZWRBOXNpUFF1UWllc1RkcU9WYk1ITWk2NjF2Qm16d0drcmVYUFFucUNpSEw0UmhDdDFna3prMUdwYkpDaWtsZkxrMU5IRmFlNzVZQUVia3VWZktuUzlhUUNKaHNEUkxiM3NPWm5YOXhnVTZvTlJ3?oc=5"
  },
  {
   "id": "news-3a2b1727937d",
@@ -331,15 +309,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnRBM3lqMzlzS1lYODZXQ0ZYLVY2OElDdDlTemxMdjRwYWFxVG9JQVVuel9QZEQxNnI5OU81WVFuS2JpS0xTakpQbGtROVJCM0I3cUxIcGVPQ19xellNNTVfR0Vqc0lVSFZHWjd4a0Zxc1ZoT1VtZzNhLVVwSDV5OWRXb3ZwX3lMeU45UzVkYVg2RVFLMWc?oc=5"
  },
  {
-  "id": "news-efa9de03b61f",
+  "id": "news-b703c81255ed",
   "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-24",
   "time": "",
   "type": "news",
-  "title": "CA Tesla Autopilot Kills One CHP Officer",
-  "status": "flyingpenguin",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GWHB3RW02ZzJhdEc5S25UNC13VHhZeDFZazliZTA0Y3VsUjJ3a01OaktldGY4QUh3bWY2ZFFWSHd3cGJsZm5TLThCd29fdTZTaHFkNFRuTlRrWkxseVF1LXgwenpoT1ozS21JQWs0UFhmVVFWd19rN0NYRQ?oc=5"
+  "title": "Tesla’s $30,000 Cybercab Sales Spark Polymarket Dispute - Tesla (NASDAQ:TSLA)",
+  "status": "Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUS1WS2d5Y2c3REtpUmlyamlKb1h0dmEyekZRNE5wQVhlMHdkMk4zdzdxVkdhSnBHMy13T09GMlJPbk9UdU42a2lfamxOOTNLek1HenBZMjRESlgxYzJNWk1yQThobEVmaVB3cGVqVnF2WGxZZzBzaUg2VjludHlJMVMwRWI0STZVQVlKY3NyT2lISGdpRjhxZTZEZktGOFVid2c?oc=5"
  },
  {
   "id": "news-d76c5164d124",
@@ -375,17 +353,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QS2JtUWN5MmhmbnBUN0I2SmxBcC1MNUp2RGJNQW1SOFZuVWdrTkNyZ19DWGtDVWlTM3dFR211UjBIT09JTlJMbGpUSk1QVlVGc1RCQm1ydFU0LW95MlVidUludFMtQUJVdkZVRUw1VnF0WFZzMXhGWVF1UTVVZw?oc=5"
  },
  {
-  "id": "news-424b1dbf0c57",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-24",
-  "time": "",
-  "type": "news",
-  "title": "Jensen Huang Says Nvidia Will Rent Its Chips, Not Sell Them, to Guard AI's Most Sensitive Assets",
-  "status": "BigGo Finance",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mc2RYampDczhFQjc3OG1VVkdKZXRoR0F1Q09WNl82ajRkLTFjM0ozMm5sXzg1NWNzR3NVTzdjYmE2ZzdGcVU2UDdod3d4TUF0c1R0WW9TZC1zLWs?oc=5"
- },
- {
   "id": "news-e3b173a61a6e",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -395,6 +362,17 @@ window.EVENTS = [
   "title": "Why Jensen Huang's Whiskey Session With PwC Boss Has Raised Eyebrows",
   "status": "NDTV",
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd0VkaHktWTlrbW8tX0x2TjIzdnRWTkY3X1AxUjJBcTdFV1pBc3BKckNxQjdtT2w4YkxtQlF3ZXFGQ3h5d1FXWWFPRFg2X0FRclFVQTE5TS11dUFzb2tDd3hqWTNmRTFoV05ZY01OSEl2WjlqOGRpOWRJN2Z6dkJLMC1IOVh1UWFraDE3b3dMd0o4TzE0bDd4a1A2U1FQM0ZTSWhqM2VrMVRKQm9l0gG0AUFVX3lxTE9WUkhoTHlvN1ZUVW5NWWV1aTAtcG82a1MzeEhLSDlSMmxocVJPbnhORk5sX3F4dHcwVkpDV1hYV195NHM0RndaY3NqNzJOVUIzUjJKdm04b0tnRDM4a1l4bmJDNHdEQlVmbmhXcnFMVHcwdnhrNXZMQXlwaGQwd0pfMDlsQjEzUFJrUUVsRS1Vay1RdDc3TWEySG5kbE9LdVMybHlDOFFlX3MyY1Rfa1RTcHFwYQ?oc=5"
+ },
+ {
+  "id": "news-424b1dbf0c57",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-24",
+  "time": "",
+  "type": "news",
+  "title": "Jensen Huang Says Nvidia Will Rent Its Chips, Not Sell Them, to Guard AI's Most Sensitive Assets",
+  "status": "BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mc2RYampDczhFQjc3OG1VVkdKZXRoR0F1Q09WNl82ajRkLTFjM0ozMm5sXzg1NWNzR3NVTzdjYmE2ZzdGcVU2UDdod3d4TUF0c1R0WW9TZC1zLWs?oc=5"
  },
  {
   "id": "news-203054fb967f",
