@@ -45,17 +45,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUmpZdW8wcFJLN3hCSHNJMW55OGdva00ybThja192RjFiTEY4eHI0ekJfckEyZDBOSlg5UmZYZmFkWGxIQ3pSc2pGV1h0OVlhczVXZk5XMGd1X1FXbGVDOG1QdGtXeU1XbEU5T3g3cVVFNVlqLUViWThvQ3d2QjZBU2p1ald3Rm1vUXlIOE1GQUxFcUFQMDZ4dmlBV2preVNHczljWkw1ME95SW9CZGJrdlNPV0k?oc=5"
  },
  {
-  "id": "news-5daa204df968",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "Nvidia CEO Jensen Huang: ‘I’m ashamed to have had affairs’",
-  "status": "NBC News",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlVvS05kOEJZaThYS0pqMXRSM0tUNHgwbzVqb210MGxlMzBnSU9jd0Z1NkVQRVFxNmhPUzA0anN3NFEtRTRGNFlBUWxCS2h5N0ZaRmtIWW9mOFk1RC03NkFaUklqazFlb21JR2JQNkV0bEhHcTVGZk1TU2pwbjIyMG1RY2otdGVCX1I1QUxMN24tUmxYc2RMcWp0bnpnb2dLbFQ1cUZR?oc=5"
- },
- {
   "id": "news-6893afdcd0da",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -89,17 +78,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZGlGaWIzN1BzeUV2eTdRZVQ4dG1ZY1BLNU10RExORFNidW5sTklBZ212ODloVVlibWZlRlluMUtidHM4OWlUTkhWTVgtaFRzLWpGQ0xPMUZBZmxRZUJHdDd0eEhaQWJtZ0M0bGt6Ry01ZHBjdW9lX000ZmxjdjNFRUVDejFleUI2T2hVVjRpM1UzMXM?oc=5"
  },
  {
-  "id": "news-a6d7d0546f22",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "news",
-  "title": "‘Shut—Up and Drive Fast’: Joe Rogan Tears Into Lewis Hamilton Over His Feud With Elon Musk",
-  "status": "F1 Chronicle",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDhLMGxON1ozQmxvNG1UUXFpQjlyS1MxckRNMjFhdVhZZDFFdllWQlhnZENYWTRtWUZKMVI4S1BXNGpfZXpUckZTOGVJcXNDbW11Y1BJMVd1bDYya1NiRzl0Q3ctLVdlY2Vzd1VVMEdfdUxWNWRZWjFBb0dlLXVXRQ?oc=5"
- },
- {
   "id": "news-42b146a592dc",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -111,26 +89,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRFFnNlJEUERoUl8zYXBuWnZiQTgzd1hsVzB0VEJGY2R3WUh4VEFjY0lndG12RzdQY3d4a3VzMkVqZXlTRlBQdTBCUUNWeFY2Z0xUdnBTVzNfcGxIVW50bUlnZG1KSzBwWlNRZFRKYTgzaWJBR1NvVnhmc3V5N3RwcnZVOHQyaDBmdXEwdU1ZaVZseE9lNkxxTHNTa0gyVlVJN1BxVFB5Y1VlZEk0WVJwWkkzNFdIUjk5TEJMX3EtMS04YnhGZko3TGpxTmtmbUFiY0NsbE93dUhkbENIZWdXbWI0cE9raGd1bklRUWhIc1R2VkR4NUthaHFqdllDUXpMS3c5QjRqTllpeV92X0hja091eElVUGdEN1dyT3NRZWlZTGIwMXpxYQ?oc=5"
  },
  {
-  "id": "news-0f13a12b2bb9",
-  "who": "Tesla",
+  "id": "news-a6d7d0546f22",
+  "who": "Elon Musk",
   "company": "Tesla",
   "date": "2026-12-23",
   "time": "",
   "type": "news",
-  "title": "Tesla Prepares To Deliver the First Cybercab to a Supposed Customer, but It's All a PR Stunt",
-  "status": "autoevolution",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb25STEk5ZXZYTUtBRDI0UklRSzJjdEFnV3hxRkE0TVhtc18yRTNwdVZTM2pYTDc5bmYtRTMxUklhaWh2U3c0YjI5SW5Bbko5MEk0NXJsbE5VUHVIa2JMLTUyLWtQd2xmNGl2dHc4VnFJRXZaZTRNcV9tYURWNmVmZlVlVURnWXl0MXRnZnhIVV9Sd2FZMlBsRWhvMU1UdFFsYTZvZmJDcTNMMVo4T1hOaGNMUlByWmVHdTdTNUxELTZOdFFQN2lILW9rY2pzMGkwdFJlYg?oc=5"
- },
- {
-  "id": "news-5da8ec151a0c",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "news",
-  "title": "2026.44.3.2 Official Tesla Release Notes - Software Updates",
-  "status": "Not a Tesla App",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcUdCSEVZX2hWekJIVHdKTUZqbEtTbHl5aGQ0cktoNWJ3QmJaN05udEZqOXhBQldVZ0c0WndoODNjYTNuQi1tRnVFSWF0U25kX2cyZ0xOcmM1eVFfMzdSZWNqQy1yWE9HNnYyU1BTZmxtLTZwdC1WbWU0OHBYaVhRSUdoRTZ2YklqSm5DbW9XWVV1Q0E?oc=5"
+  "title": "‘Shut—Up and Drive Fast’: Joe Rogan Tears Into Lewis Hamilton Over His Feud With Elon Musk",
+  "status": "F1 Chronicle",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDhLMGxON1ozQmxvNG1UUXFpQjlyS1MxckRNMjFhdVhZZDFFdllWQlhnZENYWTRtWUZKMVI4S1BXNGpfZXpUckZTOGVJcXNDbW11Y1BJMVd1bDYya1NiRzl0Q3ctLVdlY2Vzd1VVMEdfdUxWNWRZWjFBb0dlLXVXRQ?oc=5"
  },
  {
   "id": "news-ceb84484a3ba",
@@ -155,6 +122,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUXI2QTR4WHZ4THZYX2t1S3FlMUpOV3JhVm1XUG1xMVRSLTlMNEdXdllpZkg0dmRKcjlJTWhhZW43SVJ0VVZEQnVVQXdpQkx1ZjVyQ2twQW1vbDBsSVVVWTdjS0RYVkh5anNBanhiUmtMRXFLXzJaWWU0RkhtX0l1clhkemVyWGt6Q2FBX3ZDdzBGMXJDSHdZVFl5Zmo0WmpaY3pYX3YxNHFtSFA5QUE4X1pabGd6YUxKTjE2NFFJRmtlYUNzSEpXRQ?oc=5"
  },
  {
+  "id": "news-6b8f119eb8d6",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "talk",
+  "title": "Jensen Huang's First Interview Since Returning Gets a Cold Shower: Mohamed El-Erian Says NVIDIA's \"AI Central Bank\" Status May Be in Jeopardy",
+  "status": "BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbXpRV3FoeHBWVDRYc2pmYXh5bVdYOWdVaTIwa2RzTFhldU9Mend3X3R5R0RqNm9QM2hCNW9qWU5nNGJuNGJ4UVdPOEpRandlVnI2WXJnenQ0Y3ZFa045Wk4zWjRsb1VJUEJhRTA3OWpUaG41LWc?oc=5"
+ },
+ {
   "id": "news-283a8fcb8d8b",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -175,17 +153,6 @@ window.EVENTS = [
   "title": "Jensen Huang Has Not Yet Appointed a Designated Successor",
   "status": "36Kr",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UMHllS19kem5DSHRpWDFMeUs4cS12UkhGNVROVUVLd1Jja3h3S0E0bWkxNU5LY1NSWVU4YlNXZEpxZjMtYmJfRU01YUpISUhVblln?oc=5"
- },
- {
-  "id": "news-3677e3cfc614",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "talk",
-  "title": "Jensen Huang's Latest Interview: After Public Apology, \"100% Return\", Chips Shift to \"Rent-Only, Not for Sale\" and Trus…",
-  "status": "深潮TechFlow",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1Ul92M1JsenYtZnJwMEswZ3hUczNBNWRta2ppNDQ0YkFPYk9CQzhYQzZzVnlSUWk5NkNENDFWVV9LTkZncVdPTE9uY2I2d1Z1ODl4Y05FQjdMU1M0SldYVDNXbHpHcnJXQjdFRFdIWm1pTm1sUk93?oc=5"
  },
  {
   "id": "news-b5bb6978e98d",
@@ -254,48 +221,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb1NWQ3BaSnk0Z1g3bXpMT3B1T05GYUM0dUZVXzVqVDhpalVpeEZIdWs2TGJISTIxWmFydDlUT0YwLVlBMXVLSFNyOTByNU9rWkhZVGhsNDI0LWIycDRrdGJyVXMxanVqcllmWklZbFhjVllIeWJuOHhCbEFlQmUtTWswLWN4QkQ4TGdKVlVB?oc=5"
  },
  {
-  "id": "news-df8364fa580a",
+  "id": "news-970a318a3e19",
   "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-24",
   "time": "",
   "type": "news",
-  "title": "Tesla Cybercab: $29,990 Plus $299 a Month, but No Taxi Income",
-  "status": "Digital Boom",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ITnhCOEl2WV9vcEQ0cWNwYU1lUC02WTdYU2dkckxGXzFjMU5VOG5aWXQtWnZlTVFTUXhjSmhSRnloeG1TZ0h0bzYwdjdOREZlZU0yYl94X1g?oc=5"
- },
- {
-  "id": "news-b703c81255ed",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-24",
-  "time": "",
-  "type": "news",
-  "title": "Tesla’s $30,000 Cybercab Sales Spark Polymarket Dispute - Tesla (NASDAQ:TSLA)",
-  "status": "Benzinga",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUS1WS2d5Y2c3REtpUmlyamlKb1h0dmEyekZRNE5wQVhlMHdkMk4zdzdxVkdhSnBHMy13T09GMlJPbk9UdU42a2lfamxOOTNLek1HenBZMjRESlgxYzJNWk1yQThobEVmaVB3cGVqVnF2WGxZZzBzaUg2VjludHlJMVMwRWI0STZVQVlKY3NyT2lISGdpRjhxZTZEZktGOFVid2c?oc=5"
- },
- {
-  "id": "news-d76c5164d124",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-24",
-  "time": "",
-  "type": "news",
-  "title": "Tesla Cybercab: why MKBHD may have to shave his head",
-  "status": "Techish Kenya",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42UUZVVW1aY1VLdnRjczZnRUlsWWxyWGI1TTg2S1A1RUc4ZWxEVXRaUzFhRm5SMXRxUjVrWUV0V0FXZ2hjSHdBblZ2UENqcl9kM2M1MGJJMDNYdkNTRDNnMzg4VzVRY1hhSmp3OFFMTHpra1pweEplczNn?oc=5"
- },
- {
-  "id": "news-8477af7fb746",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-24",
-  "time": "",
-  "type": "news",
-  "title": "Tesla Delivers $29,990 Cybercabs, but Invite-Only Orders Leave Polymarket Bet Disputed",
-  "status": "JournalArta",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVVjWlEyV3JiR2RFYkFaTWVfMV9FeU5kbVQ1Tmh0Nm9vMjVPWWVEWTduNmd1NllVQW9Qc2Vxam1YSURzLW80WGxHTDkwYVVrVTNfc3VheHA3Tk15RWtYSWR0WDZRZEU1WmF5N1BUV01EUnk4MDJ1aGNrYWJCM3FLTV9nRlNDQjlNWlAwZlRkMHpFd2ZmbHdZb1NlYmg2UU5IRjdtQXRmM0FnOWoyTkx1SzRTTFZrd3NJUnRCMEQwaw?oc=5"
+  "title": "Tesla’s assisted-driving system to undergo road tests in Taiwan next week",
+  "status": "Taipei Times",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxWTZ1ZWRBOXNpUFF1UWllc1RkcU9WYk1ITWk2NjF2Qm16d0drcmVYUFFucUNpSEw0UmhDdDFna3prMUdwYkpDaWtsZkxrMU5IRmFlNzVZQUVia3VWZktuUzlhUUNKaHNEUkxiM3NPWm5YOXhnVTZvTlJ3?oc=5"
  },
  {
   "id": "news-9a0957b1e560",
@@ -375,26 +309,81 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VYW9Mdjh5VWN3TlRrYk5FRGd5ekxGYVJxR010UXIxUV9PRWJrT0xIcC1iWlpXZkR3TkVKXzcxVDRKbkRpYWdONjFVUU9odzREWW1wVUE5MElEOGQxRkl0Tm80TGdHTklUMjcycThyYVRmcDZpRkp3?oc=5"
  },
  {
-  "id": "news-8e1edeea3c8f",
+  "id": "news-aa49a6cfe8d5",
   "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-25",
   "time": "",
   "type": "news",
-  "title": "Tesla Says Goodbye To Model S And X With Limited Signature Series",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTVDlpbnlVUzMxeHB1T1VzSUFuY2VULVpHSDlHa293YzZvU1FhRkZGcHBNOGxjRy0zRV9FTmtaRXNCX290NlNaWE1UZVZNTWQ4Zi1zUGVrTjlRQk9rQjBrN1QwN3lPNWFDaGEweV9VbXFkVHhM?oc=5"
+  "title": "When can you buy the new Tesla Roadster? Not before 2028, and Tesla still hasn't set a price",
+  "status": "Nacionale",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUGVJbk1nWXllaS0xdGt1X01sX3BaZF9uZzJhZEQ2cE5tQlFDbmxseGdEMERhaTMyLVBlNGUtYmFSa0xKc2k1WEVRbV84UWZBNExNQ2lWVURobUZ6WkhQX2szQ29EVk82MFFfZ0JsUzFrVVF3UkN1Ri13SnlIbW9MczhnSW5hcV9UbWo5czhCSVAyeFlNRGlpSGVfVWdiNW5zNU9Rc3ZsaE45RVo3T0E?oc=5"
  },
  {
-  "id": "news-24ab70b6b8d5",
+  "id": "news-e3b65461de5c",
   "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-25",
   "time": "",
   "type": "news",
-  "title": "Update 2026.44.26 (FSD 14.3 Lite & 14.3.13) - Release Notes",
-  "status": "Not a Tesla App",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaXJHUks5d0ZPSmhRU2cyaVdCZHlHdV95allMYk5EdVIxampyZEl4V0dNMVpmNzhvY25xb05vbDRjbE9MZkpxZVpsdTFGNTBiSTJRa21wTWtpeWJkZmo2SXRlbnJhVlhYMkprOFJOTmw3Qm96R2lFbXRCbHE3cmtCeGFMUlQ?oc=5"
+  "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
+  "status": "AOL.com",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRXZKTUJhbUFpQmJOZE1JNHhKX190QmdPcjF1MHBid3lzTVZTem5wdEZOeVFTZEtNaTl3VmpsU241M0E4TzlhdEkxZWtOWVpBVXg1UHRVNlF4ZFkzLVB4T1ZFYWJhYXZyWnQ0UkdqYzVEMlgtemRoNUs4YnFyenBaSUJHVQ?oc=5"
+ },
+ {
+  "id": "news-a6f4b91757a9",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "Billionaire Elon Musk's Tesla sells first $29,990 Cybercab robotaxi to a private buyer",
+  "status": "Billionaires.Africa",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVVpDUjEzWTZQQTJwczZHSlgtWjZ0R21kdHNpMWJzcWRkelJpYndiVW5MNno1ZGJmU3p6T1RmUXlCbHh1c0ZvekUwVE44ZHRFVG53WUF0NE5TYzBaaFJ1ZEZHc2o4Y0lMTUVzMDVQUll2RjRTdl9DakpROUNHUFFWMkNCT2JKbVgta2FCQlNRYk1YZS1qUUtyU1E5Rk1qLUk5aWpha1BqcUhLU0paSEpQcHR6SEVyUzFNY3hhMHItQk1ZWmNOSEhF?oc=5"
+ },
+ {
+  "id": "news-45faaabdb054",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "Tesla sees no clear path to wide Cybercab use in Japan by 2028",
+  "status": "Techi",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXTFBFQ0NVTXVHMlRDbmx5NTVac2dEb1A1aHUwQWJUUm9JZ09Uajk5dlJocy1McWc5Q3JPUjBzN1lmQnA4el9KVHNvY0V2TVV3MUtfWVl1bDRLOWtXeE13a0VhWjgxaHdudUJOTmllZTU?oc=5"
+ },
+ {
+  "id": "news-087c23f678b8",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "Tesla Says Austin First Responders Helped Develop Cybercab's Joystick",
+  "status": "EVXL.co",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZVo1Ny1GNzBjRWFWQkhxcVdrZFBrWnd1MGhHUlF6RkFwUkFKX2VwYjhOQ19JNU52U1lpcU9ZYjFoang1SzdKSDlDeFpyOXEtUFplU1RQZklIQ2xSc2VHVHpITnhELXh3UUdDSEEtbjRiVHNuT1pjTW1NX3dJc29DdlcwODJza21TOVFKWWlwTzFTeS1lc1E?oc=5"
+ },
+ {
+  "id": "news-2c7bfa2d4507",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepr...",
+  "status": "uInterview",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTGJhM2ctMHJrN0dnck9tWHVIaDk2MnF1a292ZFFXdFVNZGdvSWU5WXpDV1Z4MEFNSFRKbzJiY0s4U2lBUzZDTll4WmZiSkYzajJINTBwOFBfNnBHYWF4NlF6a1ZaLUhYNzNodDYyNVBxX28wdFVkNmhMa2lxdUZPb3lldl96NWx3dEw5TU5nZFdNUzR3ZWVQVlNyWFlKY1dwUm4ycEN5a0VYM2g0Q1c5VlNJM0RNMUY4WXg4NmpVTHFHcHBKam9kRW5UY3NHRWs2VkFadUtoN2V2T3U5Z2p4SWZaeHFMU2tjYS1NNkJQY0hlNC0wYjB1QmdBcXYxdnRibEhZ0gGIAkFVX3lxTE5hQ1dtWGloT2VUZW1kbEIyU3hQdDExb2pLZnlSck9UdC1ZMVl0MlFVbDl6LVFpeE1fVUx6WXRlSHRucVhNTGZsdmxsb1pUN2FOR01Ha2xiTGJVaGQ4Xzl6U2d1X2J6OVYxMVlpVkI4MU1ydzViUXRHMEluRHYyVkphVHlQQm9sZWVmN1Fmb1A5aDBGTWsyV3BvY29RQXJMRXFyTnZjVG1BSkdtS3ZzcHpMaGpzZzNKMlFobVA4bDRMX1BPczBqWVF6TEZ1eldtVVR1QWh3ZGtPSnktcHMzUzVvaXNhQnk1VWVzejRHYjNJM3lFVkdOQWVqZm9JcUdiamh4UUl3WEpFWg?oc=5"
+ },
+ {
+  "id": "news-11a84ea64340",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "Tesla Cybercab Owner Has Built-In Starlink but No Starlink Internet",
+  "status": "EVXL.co",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWnJkQ2Z1bGhnUFFCUmEtUjVfRmthU2t5cUh5MGJnTndJZ3VLaUxVMThDYm4wVXJzRkh2ZnVxUkthemRfVmRDR2FUdnZJUHlhTjZlNHVhWWJwQ3VIMnZwNFFwbVItcHl1QXc3TG1NRDNzMXMyYmhKVkZCdWFzMFptTV9QWXJBMWM?oc=5"
  },
  {
   "id": "news-90b5a3cfc60e",
@@ -406,5 +395,16 @@ window.EVENTS = [
   "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
   "status": "Al Jazeera",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjBYVnRFY2FhVDhxbTZBVzVaSHFncjBIN1EtdWdGaDNyS3lQenJRTHZUX2RRS3hFMVlYRUFKWk9DME1YaklyeDg2dmNnT3ZFWEZRdl90amVsY3ZrLTJQZEdTN3pPYmttamNkLWhDZ2tibG9CM1gzd1NOeGNNVW9DNVN0U3lsamExNTBHcGdwQ2tQUnhkbVRsckhVQVFhYUpfUW52dTNUUVZJdl95TFHSAbMBQVVfeXFMUFduUmNKdEFRZW12bU43d21MR3FMVms2QnJTNmI0QTk1TGNfVVFDaV9TckJ3UFlpLThJNC12Zk1lRWNTTjRHREtzUmpBajhFNml6WUdmOVZiWWpUSlJ4aWJvS0ZJYmpTTS14SFg5UC1VZ3BNWXNpbzlDMnFNbXRsMktuV0hUa1lLYzMyR3RVNXJIcGN3bXYweXFtbEdYTkhoeEJXcXM2SklnWTFSWnI2TEFreEk?oc=5"
+ },
+ {
+  "id": "news-03fb1ee4f86b",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "NVIDIA DLSS Multi Frame Generation: Best FPS and Settings",
+  "status": "NoobFeed",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkxya3I3UTRHSDRLUkdXNldBWWl2ZUlIbUo4TjZIc29JYXQ4c2NWTmVzU2QwTW8zaDlFMUozMF95SDJEUk85aXcwa0FzdndQdkp1cURVZjVVLVRmdTI4WHRUaXUybWRmWE9UdTNQbTc5QTRNdVZkTlJwbjdsRkwxM2VXUU5HX1lBelBGSW1VWQ?oc=5"
  }
 ];
