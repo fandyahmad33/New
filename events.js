@@ -23,17 +23,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkJWWG9vcVFJeWJ3UXFFS2lfemplTGVSZkJ1WFN2SDFRRnl2MnRMQWNqemFWaHFSME1lWXRMRnhGSUFTN1lCQWVUZ21ybmZDQ0F1dmVDWUt6ZmxwQU1NNDNMaDNDQW5fOGtZLTYzS3B4Z052ZUZjczFrdjVTakdOSmRVTjJ0LUZITHd0cFNQU2ZlU0h4cDRjcEtFYjlxbkdCX0VEMzVKZU1ZbzdueVE?oc=5"
  },
  {
-  "id": "news-9ee3066d4565",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "launch",
-  "title": "\"We didn’t want to have an heir apparent\": Jensen Huang reveals Nvidia's emergency succession plan after recent crisis",
-  "status": "CTech",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GRmc4b1J3V3NERTI1a1JfVlp6RG8yUFVqWVNPZDRHRFowS1N0SlVJVG9semdPZlg0YnZ5U0dJT01ZTXRWNGJldnRQQzgyeWQ5RXBBazIzTzM4eXo0NEE2T0ItTU93Vms?oc=5"
- },
- {
   "id": "news-6893afdcd0da",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -67,17 +56,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZGlGaWIzN1BzeUV2eTdRZVQ4dG1ZY1BLNU10RExORFNidW5sTklBZ212ODloVVlibWZlRlluMUtidHM4OWlUTkhWTVgtaFRzLWpGQ0xPMUZBZmxRZUJHdDd0eEhaQWJtZ0M0bGt6Ry01ZHBjdW9lX000ZmxjdjNFRUVDejFleUI2T2hVVjRpM1UzMXM?oc=5"
  },
  {
-  "id": "news-42b146a592dc",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "launch",
-  "title": "Elon Musk announces Neuralink Blindsight is ready for human implant, capable of allegedly \"restoring sight to people who are completely blind\"",
-  "status": "NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRFFnNlJEUERoUl8zYXBuWnZiQTgzd1hsVzB0VEJGY2R3WUh4VEFjY0lndG12RzdQY3d4a3VzMkVqZXlTRlBQdTBCUUNWeFY2Z0xUdnBTVzNfcGxIVW50bUlnZG1KSzBwWlNRZFRKYTgzaWJBR1NvVnhmc3V5N3RwcnZVOHQyaDBmdXEwdU1ZaVZseE9lNkxxTHNTa0gyVlVJN1BxVFB5Y1VlZEk0WVJwWkkzNFdIUjk5TEJMX3EtMS04YnhGZko3TGpxTmtmbUFiY0NsbE93dUhkbENIZWdXbWI0cE9raGd1bklRUWhIc1R2VkR4NUthaHFqdllDUXpMS3c5QjRqTllpeV92X0hja091eElVUGdEN1dyT3NRZWlZTGIwMXpxYQ?oc=5"
- },
- {
   "id": "news-ceb84484a3ba",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -100,17 +78,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUXI2QTR4WHZ4THZYX2t1S3FlMUpOV3JhVm1XUG1xMVRSLTlMNEdXdllpZkg0dmRKcjlJTWhhZW43SVJ0VVZEQnVVQXdpQkx1ZjVyQ2twQW1vbDBsSVVVWTdjS0RYVkh5anNBanhiUmtMRXFLXzJaWWU0RkhtX0l1clhkemVyWGt6Q2FBX3ZDdzBGMXJDSHdZVFl5Zmo0WmpaY3pYX3YxNHFtSFA5QUE4X1pabGd6YUxKTjE2NFFJRmtlYUNzSEpXRQ?oc=5"
  },
  {
-  "id": "news-6b8f119eb8d6",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "talk",
-  "title": "Jensen Huang's First Interview Since Returning Gets a Cold Shower: Mohamed El-Erian Says NVIDIA's \"AI Central Bank\" Status May Be in Jeopardy",
-  "status": "BigGo Finance",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbXpRV3FoeHBWVDRYc2pmYXh5bVdYOWdVaTIwa2RzTFhldU9Mend3X3R5R0RqNm9QM2hCNW9qWU5nNGJuNGJ4UVdPOEpRandlVnI2WXJnenQ0Y3ZFa045Wk4zWjRsb1VJUEJhRTA3OWpUaG41LWc?oc=5"
- },
- {
   "id": "news-283a8fcb8d8b",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -122,15 +89,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTlfSkRIVWdwNWtPQWtqOHhKN21wbVRkWFNiZGo2cUsxRUwwaHI5c0hNZkJjRzRBUFV4V1JkNk82eXJhYzVMUGU2TDE2a2E1c3lwN1I5c0VGS0s3bExxWDAwcDNRbXZFLTMyZ3NfXzZLM0JtUENfZ3o3RkRacmVLWG11ZFI?oc=5"
  },
  {
-  "id": "news-ea4f288c30d0",
+  "id": "news-6b8f119eb8d6",
   "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-23",
   "time": "",
   "type": "talk",
-  "title": "PwC boss downed whiskey with Jensen Huang, appeared to slur speech at 'fireside chat': report",
-  "status": "New York Post",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPaXM1VXRCZFViRGFwZ0dLMU8tWkdpN0RuYUhFNEZua0E2X01jR3hyeHFWOHE5Z29FcC1SNUc2WjM0VTA5d1BDUTdMUnF2aDYwNlpfWC1CbEVUQmZmRmRJTUVVMi1kRmJsaHV0b0I3cnlUNHFwbXQ5Z2pyRERseG9RWF9udkF2ZTkxY05Uclg0bmE1OGl2a0pBZVVPUnNkTG5NaUp6bHlBS3YwOVFWYldxY1N4dFVRMldMd2hCeUNUa0dUSlg3Nndmd3RLb1BDUnhFV2FPa0xrQjh1TGUxcmYzWXkwd3BZYnR0dnU3UTlJLTllLXZaeWtKd1Znb3piZw?oc=5"
+  "title": "Jensen Huang's First Interview Since Returning Gets a Cold Shower: Mohamed El-Erian Says NVIDIA's \"AI Central Bank\" Status May Be in Jeopardy",
+  "status": "BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbXpRV3FoeHBWVDRYc2pmYXh5bVdYOWdVaTIwa2RzTFhldU9Mend3X3R5R0RqNm9QM2hCNW9qWU5nNGJuNGJ4UVdPOEpRandlVnI2WXJnenQ0Y3ZFa045Wk4zWjRsb1VJUEJhRTA3OWpUaG41LWc?oc=5"
  },
  {
   "id": "news-b5bb6978e98d",
@@ -177,6 +144,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlpYdnNBeDRZWEpPVnBrb0VXS0JWY2FuN0dyXzFSWXF5OEhvbEdTWDB4eC1TXzZvUzY2d29YOWowTTJiSF9JZFI4LU1rM1hQWlpBcWZWZEVQdk42YTBNZ0pZbHNzSmhZai1ZWGZmakFZa3pSUVdldXBLVHZ0UUU2MjJZWE9vVFUzMm1OQnRlQWFsTkE?oc=5"
  },
  {
+  "id": "news-22a8727b6354",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-24",
+  "time": "",
+  "type": "talk",
+  "title": "America PAC Refunded Elon Musk $20.3 Million After the US Midterms, Filing Shows",
+  "status": "fish4news.co.uk",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaS1ocjNPcUFiMWhfOTdjTTFETkR5LXc4ZnJObkVTb0EzOTJOWDB5X1F0ZW5SWmZfc19Lb0VwaWUzSUZLTlZlOWppZDVkclVEWUVaeWlfbkNTRXAzWFNjNnNtU09mVXNNTF8wOUtaU04yUU04M3pHdmo0X0tLdnp5MS04RQ?oc=5"
+ },
+ {
   "id": "news-e4cf8ce69d6c",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -221,6 +199,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVlNrLWNLMGdVSFVyeWJ3TnE2ZnF0M2JVYkpQRDFZdTBIQ0ZrLUJwR0dFZ1lBZ19rZVYxbkRid2dEakhRQ3U2aVJpckI4Q0RiZlROMGRydEFHc3NiZ1Q2NXpEM3RTZkNhMWlFMVF0dXc5ekwtRGlmSW10bWRBYXVQT2pMaUd3QW10TjJ2TDhKelA1c0hTVXM5WjlGSWlWWjh3VDFlNVdyN2tPNjc2RzZtb0dIOWFwYzgxQ01ucTJpdDBiRFNMQlU4YThUMG5tMkZoOXJtWHJXV2ZTOXEwdzVUem9yNGphb1VJNV9TUjZ6bGw?oc=5"
  },
  {
+  "id": "news-970a318a3e19",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-24",
+  "time": "",
+  "type": "news",
+  "title": "Tesla’s assisted-driving system to undergo road tests in Taiwan next week",
+  "status": "Taipei Times",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxWTZ1ZWRBOXNpUFF1UWllc1RkcU9WYk1ITWk2NjF2Qm16d0drcmVYUFFucUNpSEw0UmhDdDFna3prMUdwYkpDaWtsZkxrMU5IRmFlNzVZQUVia3VWZktuUzlhUUNKaHNEUkxiM3NPWm5YOXhnVTZvTlJ3?oc=5"
+ },
+ {
   "id": "news-9a0957b1e560",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -241,17 +230,6 @@ window.EVENTS = [
   "title": "Why Jensen Huang's Whiskey Session With PwC Boss Has Raised Eyebrows",
   "status": "NDTV",
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd0VkaHktWTlrbW8tX0x2TjIzdnRWTkY3X1AxUjJBcTdFV1pBc3BKckNxQjdtT2w4YkxtQlF3ZXFGQ3h5d1FXWWFPRFg2X0FRclFVQTE5TS11dUFzb2tDd3hqWTNmRTFoV05ZY01OSEl2WjlqOGRpOWRJN2Z6dkJLMC1IOVh1UWFraDE3b3dMd0o4TzE0bDd4a1A2U1FQM0ZTSWhqM2VrMVRKQm9l0gG0AUFVX3lxTE9WUkhoTHlvN1ZUVW5NWWV1aTAtcG82a1MzeEhLSDlSMmxocVJPbnhORk5sX3F4dHcwVkpDV1hYV195NHM0RndaY3NqNzJOVUIzUjJKdm04b0tnRDM4a1l4bmJDNHdEQlVmbmhXcnFMVHcwdnhrNXZMQXlwaGQwd0pfMDlsQjEzUFJrUUVsRS1Vay1RdDc3TWEySG5kbE9LdVMybHlDOFFlX3MyY1Rfa1RTcHFwYQ?oc=5"
- },
- {
-  "id": "news-424b1dbf0c57",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-24",
-  "time": "",
-  "type": "news",
-  "title": "Jensen Huang Says Nvidia Will Rent Its Chips, Not Sell Them, to Guard AI's Most Sensitive Assets",
-  "status": "BigGo Finance",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mc2RYampDczhFQjc3OG1VVkdKZXRoR0F1Q09WNl82ajRkLTFjM0ozMm5sXzg1NWNzR3NVTzdjYmE2ZzdGcVU2UDdod3d4TUF0c1R0WW9TZC1zLWs?oc=5"
  },
  {
   "id": "news-203054fb967f",
@@ -298,17 +276,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS0tscEVMVmtFN2V6cmk5ekVWVGYyRERYVERnOS1qczVjZGNVaTdJRF85anhDeW52MnNsMDVwZ1I1aTkxaWtPTkd5eU11STlIZHBHZUVISjhRM3ZQMmIyaEFLU19YZktKSXBVYldfMlRfMzlqR1lXMjJMTk9DNjJHS3dGaW1WVmpscWRCMGVhUWtUMGFObG1xVzBMTGpYbjFPQXF5c1JjTmhsdjg?oc=5"
  },
  {
-  "id": "news-aef106cf4b90",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-25",
-  "time": "",
-  "type": "news",
-  "title": "The Tesla Roadster Reinvents Pop-Up Headlights. Sort Of",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VYW9Mdjh5VWN3TlRrYk5FRGd5ekxGYVJxR010UXIxUV9PRWJrT0xIcC1iWlpXZkR3TkVKXzcxVDRKbkRpYWdONjFVUU9odzREWW1wVUE5MElEOGQxRkl0Tm80TGdHTklUMjcycThyYVRmcDZpRkp3?oc=5"
- },
- {
   "id": "news-aa49a6cfe8d5",
   "who": "Tesla",
   "company": "Tesla",
@@ -353,17 +320,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXTFBFQ0NVTXVHMlRDbmx5NTVac2dEb1A1aHUwQWJUUm9JZ09Uajk5dlJocy1McWc5Q3JPUjBzN1lmQnA4el9KVHNvY0V2TVV3MUtfWVl1bDRLOWtXeE13a0VhWjgxaHdudUJOTmllZTU?oc=5"
  },
  {
-  "id": "news-087c23f678b8",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-25",
-  "time": "",
-  "type": "news",
-  "title": "Tesla Says Austin First Responders Helped Develop Cybercab's Joystick",
-  "status": "EVXL.co",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZVo1Ny1GNzBjRWFWQkhxcVdrZFBrWnd1MGhHUlF6RkFwUkFKX2VwYjhOQ19JNU52U1lpcU9ZYjFoang1SzdKSDlDeFpyOXEtUFplU1RQZklIQ2xSc2VHVHpITnhELXh3UUdDSEEtbjRiVHNuT1pjTW1NX3dJc29DdlcwODJza21TOVFKWWlwTzFTeS1lc1E?oc=5"
- },
- {
   "id": "news-2c7bfa2d4507",
   "who": "Tesla",
   "company": "Tesla",
@@ -375,6 +331,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTGJhM2ctMHJrN0dnck9tWHVIaDk2MnF1a292ZFFXdFVNZGdvSWU5WXpDV1Z4MEFNSFRKbzJiY0s4U2lBUzZDTll4WmZiSkYzajJINTBwOFBfNnBHYWF4NlF6a1ZaLUhYNzNodDYyNVBxX28wdFVkNmhMa2lxdUZPb3lldl96NWx3dEw5TU5nZFdNUzR3ZWVQVlNyWFlKY1dwUm4ycEN5a0VYM2g0Q1c5VlNJM0RNMUY4WXg4NmpVTHFHcHBKam9kRW5UY3NHRWs2VkFadUtoN2V2T3U5Z2p4SWZaeHFMU2tjYS1NNkJQY0hlNC0wYjB1QmdBcXYxdnRibEhZ0gGIAkFVX3lxTE5hQ1dtWGloT2VUZW1kbEIyU3hQdDExb2pLZnlSck9UdC1ZMVl0MlFVbDl6LVFpeE1fVUx6WXRlSHRucVhNTGZsdmxsb1pUN2FOR01Ha2xiTGJVaGQ4Xzl6U2d1X2J6OVYxMVlpVkI4MU1ydzViUXRHMEluRHYyVkphVHlQQm9sZWVmN1Fmb1A5aDBGTWsyV3BvY29RQXJMRXFyTnZjVG1BSkdtS3ZzcHpMaGpzZzNKMlFobVA4bDRMX1BPczBqWVF6TEZ1eldtVVR1QWh3ZGtPSnktcHMzUzVvaXNhQnk1VWVzejRHYjNJM3lFVkdOQWVqZm9JcUdiamh4UUl3WEpFWg?oc=5"
  },
  {
+  "id": "news-087c23f678b8",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "Tesla Says Austin First Responders Helped Develop Cybercab's Joystick",
+  "status": "EVXL.co",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZVo1Ny1GNzBjRWFWQkhxcVdrZFBrWnd1MGhHUlF6RkFwUkFKX2VwYjhOQ19JNU52U1lpcU9ZYjFoang1SzdKSDlDeFpyOXEtUFplU1RQZklIQ2xSc2VHVHpITnhELXh3UUdDSEEtbjRiVHNuT1pjTW1NX3dJc29DdlcwODJza21TOVFKWWlwTzFTeS1lc1E?oc=5"
+ },
+ {
   "id": "news-11a84ea64340",
   "who": "Tesla",
   "company": "Tesla",
@@ -384,6 +351,28 @@ window.EVENTS = [
   "title": "Tesla Cybercab Owner Has Built-In Starlink but No Starlink Internet",
   "status": "EVXL.co",
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWnJkQ2Z1bGhnUFFCUmEtUjVfRmthU2t5cUh5MGJnTndJZ3VLaUxVMThDYm4wVXJzRkh2ZnVxUkthemRfVmRDR2FUdnZJUHlhTjZlNHVhWWJwQ3VIMnZwNFFwbVItcHl1QXc3TG1NRDNzMXMyYmhKVkZCdWFzMFptTV9QWXJBMWM?oc=5"
+ },
+ {
+  "id": "news-629024c12e73",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "NVIDIA to Become a Frontier AI Model Company, Jensen Huang Says",
+  "status": "TradingView",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTXhaTmZZeGozNW5ua3JzMF82elp4N1BxaTBfRTVaZGR2Q09DaFZXUXdsN0N5bDEwbm5MZ29kMDVRQ3VqclltYUpaV3BzNG8weWJIbzlHOFJ0QlNsYzloRTBxeUEwV1d2SHlZTnZUWUxWQXNTem1CVkxEeHhycjllOTZ4a2FfYXRXbFN4SnhIQWJzYVp5ZW9XOGd5czlkazB4ZGtSTHBRdVBScEUxcW1ORWxDU2p5bmtUQlNBREhzX3JNSXc?oc=5"
+ },
+ {
+  "id": "news-837a19c31de1",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "\"I hope to die at work\" — Jensen Huang. The man who knows how to shake up markets",
+  "status": "Oninvest",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODVJNFNJVUt2cWN5V0pCd2dUNG1ZaUNqa2o1cl80MjQ5bTBKd2Z3THpZUUNxMEFZZ19kSEFCQ2syNlBrSjUyNUQ5VC1kaFRtWmpSZWZaSmZDMmozdWw0VEZraklWQ3ZWVFQwSkd0Y01USXh1VGxJeUs5VUplVTBlckFQNkJ2c2phRkxZYnBuR0RSbV9PSGxjZHk0c2pBRWFLY1NuZGl6RUxKd0VX?oc=5"
  },
  {
   "id": "news-90b5a3cfc60e",
