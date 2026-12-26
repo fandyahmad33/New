@@ -34,17 +34,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GRmc4b1J3V3NERTI1a1JfVlp6RG8yUFVqWVNPZDRHRFowS1N0SlVJVG9semdPZlg0YnZ5U0dJT01ZTXRWNGJldnRQQzgyeWQ5RXBBazIzTzM4eXo0NEE2T0ItTU93Vms?oc=5"
  },
  {
-  "id": "news-8ed92f0a6d77",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "Hugging Face CEO tells Sen. Elizabeth Warren not to scrutinize Nvidia deal",
-  "status": "Baltimore Sun",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUmpZdW8wcFJLN3hCSHNJMW55OGdva00ybThja192RjFiTEY4eHI0ekJfckEyZDBOSlg5UmZYZmFkWGxIQ3pSc2pGV1h0OVlhczVXZk5XMGd1X1FXbGVDOG1QdGtXeU1XbEU5T3g3cVVFNVlqLUViWThvQ3d2QjZBU2p1ald3Rm1vUXlIOE1GQUxFcUFQMDZ4dmlBV2preVNHczljWkw1ME95SW9CZGJrdlNPV0k?oc=5"
- },
- {
   "id": "news-6893afdcd0da",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -87,17 +76,6 @@ window.EVENTS = [
   "title": "Elon Musk announces Neuralink Blindsight is ready for human implant, capable of allegedly \"restoring sight to people who are completely blind\"",
   "status": "NewsBreak: Local News & Alerts",
   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRFFnNlJEUERoUl8zYXBuWnZiQTgzd1hsVzB0VEJGY2R3WUh4VEFjY0lndG12RzdQY3d4a3VzMkVqZXlTRlBQdTBCUUNWeFY2Z0xUdnBTVzNfcGxIVW50bUlnZG1KSzBwWlNRZFRKYTgzaWJBR1NvVnhmc3V5N3RwcnZVOHQyaDBmdXEwdU1ZaVZseE9lNkxxTHNTa0gyVlVJN1BxVFB5Y1VlZEk0WVJwWkkzNFdIUjk5TEJMX3EtMS04YnhGZko3TGpxTmtmbUFiY0NsbE93dUhkbENIZWdXbWI0cE9raGd1bklRUWhIc1R2VkR4NUthaHFqdllDUXpMS3c5QjRqTllpeV92X0hja091eElVUGdEN1dyT3NRZWlZTGIwMXpxYQ?oc=5"
- },
- {
-  "id": "news-a6d7d0546f22",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "news",
-  "title": "‘Shut—Up and Drive Fast’: Joe Rogan Tears Into Lewis Hamilton Over His Feud With Elon Musk",
-  "status": "F1 Chronicle",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDhLMGxON1ozQmxvNG1UUXFpQjlyS1MxckRNMjFhdVhZZDFFdllWQlhnZENYWTRtWUZKMVI4S1BXNGpfZXpUckZTOGVJcXNDbW11Y1BJMVd1bDYya1NiRzl0Q3ctLVdlY2Vzd1VVMEdfdUxWNWRZWjFBb0dlLXVXRQ?oc=5"
  },
  {
   "id": "news-ceb84484a3ba",
@@ -144,15 +122,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTlfSkRIVWdwNWtPQWtqOHhKN21wbVRkWFNiZGo2cUsxRUwwaHI5c0hNZkJjRzRBUFV4V1JkNk82eXJhYzVMUGU2TDE2a2E1c3lwN1I5c0VGS0s3bExxWDAwcDNRbXZFLTMyZ3NfXzZLM0JtUENfZ3o3RkRacmVLWG11ZFI?oc=5"
  },
  {
-  "id": "news-b9f4f98028e2",
+  "id": "news-ea4f288c30d0",
   "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-23",
   "time": "",
-  "type": "news",
-  "title": "Jensen Huang Has Not Yet Appointed a Designated Successor",
-  "status": "36Kr",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UMHllS19kem5DSHRpWDFMeUs4cS12UkhGNVROVUVLd1Jja3h3S0E0bWkxNU5LY1NSWVU4YlNXZEpxZjMtYmJfRU01YUpISUhVblln?oc=5"
+  "type": "talk",
+  "title": "PwC boss downed whiskey with Jensen Huang, appeared to slur speech at 'fireside chat': report",
+  "status": "New York Post",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPaXM1VXRCZFViRGFwZ0dLMU8tWkdpN0RuYUhFNEZua0E2X01jR3hyeHFWOHE5Z29FcC1SNUc2WjM0VTA5d1BDUTdMUnF2aDYwNlpfWC1CbEVUQmZmRmRJTUVVMi1kRmJsaHV0b0I3cnlUNHFwbXQ5Z2pyRERseG9RWF9udkF2ZTkxY05Uclg0bmE1OGl2a0pBZVVPUnNkTG5NaUp6bHlBS3YwOVFWYldxY1N4dFVRMldMd2hCeUNUa0dUSlg3Nndmd3RLb1BDUnhFV2FPa0xrQjh1TGUxcmYzWXkwd3BZYnR0dnU3UTlJLTllLXZaeWtKd1Znb3piZw?oc=5"
  },
  {
   "id": "news-b5bb6978e98d",
@@ -175,6 +153,17 @@ window.EVENTS = [
   "title": "Jensen Huang Jokes He Feels 'Like He's Been Hit by a Bus' as Nvidia Reveals Emergency Succession Team for the First Time",
   "status": "BigGo Finance",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pODZIczFiVlh3Q2JJLXc2X0YtaDdiYkw4aVFxNXFIX2ctd2RqT1pzSzJYQXdka2Rsb3BaOHZ0am5KVmcwZGx1ZllqNGFhM3FkbGJfVlB3cURrLVB4SXEyTTROdTNMV28tUHpJYWZpNkN2N3J2alE?oc=5"
+ },
+ {
+  "id": "news-ab1fc1313602",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "talk",
+  "title": "Nvidia will keep some AI chips and rent them out, Huang says in first interview since scandal",
+  "status": "astig.ph",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsandYMllZcVRFcW41NmpxU0FTdkxILXAtOGJucGtwXzFPMF85U2tidmpJZUlmb09MaWo5a1otalFibEEtRXdDbUtjSnJINGFxb1VfNXhodlo2LUtKcWVQSkNDQnhVdDd4LWxjeThmYUx1YnBlR2c2cA?oc=5"
  },
  {
   "id": "news-c5eb899f9038",
@@ -221,15 +210,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb1NWQ3BaSnk0Z1g3bXpMT3B1T05GYUM0dUZVXzVqVDhpalVpeEZIdWs2TGJISTIxWmFydDlUT0YwLVlBMXVLSFNyOTByNU9rWkhZVGhsNDI0LWIycDRrdGJyVXMxanVqcllmWklZbFhjVllIeWJuOHhCbEFlQmUtTWswLWN4QkQ4TGdKVlVB?oc=5"
  },
  {
-  "id": "news-970a318a3e19",
+  "id": "news-3a2b1727937d",
   "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-24",
   "time": "",
   "type": "news",
-  "title": "Tesla’s assisted-driving system to undergo road tests in Taiwan next week",
-  "status": "Taipei Times",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxWTZ1ZWRBOXNpUFF1UWllc1RkcU9WYk1ITWk2NjF2Qm16d0drcmVYUFFucUNpSEw0UmhDdDFna3prMUdwYkpDaWtsZkxrMU5IRmFlNzVZQUVia3VWZktuUzlhUUNKaHNEUkxiM3NPWm5YOXhnVTZvTlJ3?oc=5"
+  "title": "First Cybercab owner shares his experience in short vlogs (manual driving, software version, Tesla Reality View, frunk, more)",
+  "status": "Tesla Oracle",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVlNrLWNLMGdVSFVyeWJ3TnE2ZnF0M2JVYkpQRDFZdTBIQ0ZrLUJwR0dFZ1lBZ19rZVYxbkRid2dEakhRQ3U2aVJpckI4Q0RiZlROMGRydEFHc3NiZ1Q2NXpEM3RTZkNhMWlFMVF0dXc5ekwtRGlmSW10bWRBYXVQT2pMaUd3QW10TjJ2TDhKelA1c0hTVXM5WjlGSWlWWjh3VDFlNVdyN2tPNjc2RzZtb0dIOWFwYzgxQ01ucTJpdDBiRFNMQlU4YThUMG5tMkZoOXJtWHJXV2ZTOXEwdzVUem9yNGphb1VJNV9TUjZ6bGw?oc=5"
  },
  {
   "id": "news-9a0957b1e560",
@@ -296,6 +285,17 @@ window.EVENTS = [
   "title": "Elon Musk predicts 'Super Intelligence' will 'exceed all humans at everything' in 2027",
   "status": "Firstpost",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbDI1V2xSTUJwNlJLMTQxN0p3YzJmLUpKR0szSXdNQ2poMVJuRDUzUW1PXy1hTE81d1NxTE9aR0dWU3hsWXZwZTdwUm4ybHBGWjM5eGZHbnNQTTJ4cFJBM2dYd1FtRGdROUthbEQ2eklkYVY1LXBYT1BYenJEOGNWNUcycnB5eUcwNlUzU2lsVUhod0duSG9KYzloMmR2N09vMTFSOEd5MFJLMWpTVVB2aHJFTVpWZlN2TWxKenR1VTNfSFp4RWfSAcsBQVVfeXFMTW9LbUJ1dmtUY3J5eFJhS0xhQkJ1WFJjazlTUjk3a0RVcTZQNXQwZkw4MVQwanBiSWJTMWNKUmVNb3FzT0Zic1loaW9OeklSWm9Fa3VxVGRNN3B4czBMMGcwOFFYUEQ0eDBVSWttRENLVXJ3aWJDTHpTWmU0VlZiQjczRW9MQWhGZXNsakFpcFlIaFRWVnV2Ym9qcnhUYS1kNWJtSXh2NjhJek9wYVpVR3BtTEdTdXcxTE1SSUQ5Z3RNZjA4RGJhV0NYekk?oc=5"
+ },
+ {
+  "id": "news-d01b1f4ca8b5",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-25",
+  "time": "",
+  "type": "news",
+  "title": "Gwynne Dyer: Musk’s SpaceX could put climate geoengineering in reach",
+  "status": "The Post NZ",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS0tscEVMVmtFN2V6cmk5ekVWVGYyRERYVERnOS1qczVjZGNVaTdJRF85anhDeW52MnNsMDVwZ1I1aTkxaWtPTkd5eU11STlIZHBHZUVISjhRM3ZQMmIyaEFLU19YZktKSXBVYldfMlRfMzlqR1lXMjJMTk9DNjJHS3dGaW1WVmpscWRCMGVhUWtUMGFObG1xVzBMTGpYbjFPQXF5c1JjTmhsdjg?oc=5"
  },
  {
   "id": "news-aef106cf4b90",
