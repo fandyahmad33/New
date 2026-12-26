@@ -23,28 +23,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkJWWG9vcVFJeWJ3UXFFS2lfemplTGVSZkJ1WFN2SDFRRnl2MnRMQWNqemFWaHFSME1lWXRMRnhGSUFTN1lCQWVUZ21ybmZDQ0F1dmVDWUt6ZmxwQU1NNDNMaDNDQW5fOGtZLTYzS3B4Z052ZUZjczFrdjVTakdOSmRVTjJ0LUZITHd0cFNQU2ZlU0h4cDRjcEtFYjlxbkdCX0VEMzVKZU1ZbzdueVE?oc=5"
  },
  {
-  "id": "news-8ed92f0a6d77",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "Hugging Face CEO tells Sen. Elizabeth Warren not to scrutinize Nvidia deal",
-  "status": "Baltimore Sun",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUmpZdW8wcFJLN3hCSHNJMW55OGdva00ybThja192RjFiTEY4eHI0ekJfckEyZDBOSlg5UmZYZmFkWGxIQ3pSc2pGV1h0OVlhczVXZk5XMGd1X1FXbGVDOG1QdGtXeU1XbEU5T3g3cVVFNVlqLUViWThvQ3d2QjZBU2p1ald3Rm1vUXlIOE1GQUxFcUFQMDZ4dmlBV2preVNHczljWkw1ME95SW9CZGJrdlNPV0k?oc=5"
- },
- {
-  "id": "news-6893afdcd0da",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "news",
-  "title": "Inside Elon Musk’s relationship with Jensen Huang",
-  "status": "Inquirer.com",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWpfWkVkQzZlUmc2QU1VeUNtRkdDWEtBdGZHc3dhRDR2ckhXa2d6S1B1Z1RNcHBtR3lDRHJvY0kzd1FJMEhTYi1JV19seXBCUnFCNjJ2Z3h3ZkhYQmhZeEpwQzBONzJFR1hoRkx3RTN1VV92bDRiUnRBRl93VHl5YzdHeS0tRm9XYlBpay1XUVNsejI5WTV4TGVn?oc=5"
- },
- {
   "id": "news-ceb84484a3ba",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -56,15 +34,26 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWXB0ZFJ0eU1JbGxjYzlRanZRMGdYMjUtQS1yM1pMaFEwOU5mcm9ZWGNtaGloeHhQRXpxX3k4aFpRYnZZRjh5V2RGc2RKM0RLeElZcWcydHBsUFBoT0NDRGp5OUFYamlpZ282SXdZMThvRUFyMTZOeWNEQnh1WnYzTlVCUGdSOWpRNUdlVl8xUVEwZ2VRMGFzT0h4amp5cHhUT0x0RFhveUtwR2k4eDM0NnBXSWl2V2NjMHNOVVlnNllMRG1VVy1vT19hQTg2bUNBblMyUFpSVVpJZw?oc=5"
  },
  {
-  "id": "news-fff15c0ac852",
+  "id": "news-109e13a61481",
   "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-23",
   "time": "",
   "type": "talk",
-  "title": "PwC boss downed whiskey with Jensen Huang, appeared to slur speech at 'fireside chat': report",
-  "status": "New York Post",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUXI2QTR4WHZ4THZYX2t1S3FlMUpOV3JhVm1XUG1xMVRSLTlMNEdXdllpZkg0dmRKcjlJTWhhZW43SVJ0VVZEQnVVQXdpQkx1ZjVyQ2twQW1vbDBsSVVVWTdjS0RYVkh5anNBanhiUmtMRXFLXzJaWWU0RkhtX0l1clhkemVyWGt6Q2FBX3ZDdzBGMXJDSHdZVFl5Zmo0WmpaY3pYX3YxNHFtSFA5QUE4X1pabGd6YUxKTjE2NFFJRmtlYUNzSEpXRQ?oc=5"
+  "title": "PwC boss downed whiskey with Jensen Huang, appeared to slur during speech — sparking concern over Nvidia auditing process",
+  "status": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0x5RnItenZ6dFVHTFBnblUzNFpjd3RBNEotN2NNYjNWbUdFZ1J4NFZ3NFg1dUV3V3RBMHZLQjFjc2VzaDJTMHZMQjA5WDI2U0lXTFVVME9IdVlQLUlYcFY3VEpiZ19ya2FOWlgzeUVtc3dXcUJaZ1A5b1MtMjUxOXQ1eDVQV002OGpGRFJXazFkenBvV0hQbGVqUQ?oc=5"
+ },
+ {
+  "id": "news-6893afdcd0da",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "news",
+  "title": "Inside Elon Musk’s relationship with Jensen Huang",
+  "status": "Inquirer.com",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWpfWkVkQzZlUmc2QU1VeUNtRkdDWEtBdGZHc3dhRDR2ckhXa2d6S1B1Z1RNcHBtR3lDRHJvY0kzd1FJMEhTYi1JV19seXBCUnFCNjJ2Z3h3ZkhYQmhZeEpwQzBONzJFR1hoRkx3RTN1VV92bDRiUnRBRl93VHl5YzdHeS0tRm9XYlBpay1XUVNsejI5WTV4TGVn?oc=5"
  },
  {
   "id": "news-6b8f119eb8d6",
@@ -144,6 +133,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlpYdnNBeDRZWEpPVnBrb0VXS0JWY2FuN0dyXzFSWXF5OEhvbEdTWDB4eC1TXzZvUzY2d29YOWowTTJiSF9JZFI4LU1rM1hQWlpBcWZWZEVQdk42YTBNZ0pZbHNzSmhZai1ZWGZmakFZa3pSUVdldXBLVHZ0UUU2MjJZWE9vVFUzMm1OQnRlQWFsTkE?oc=5"
  },
  {
+  "id": "news-36f49e2075ab",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-24",
+  "time": "",
+  "type": "news",
+  "title": "Trump Says He Protected Musk: ‘You Wouldn’t Have Elon’ Without Me",
+  "status": "Electric Vehicles",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOXzRsY3F3TnFlUkd6TUFxT1g1djRCN0RSNTktSVY3QUppemw5TlpHZXBVM2h3WVFoaFlpU0JaU3RxZnpoMGRsNDkyQXdqd1M3aXYweFBpU1FFbGxMV3NfTkZSQmpXTVBDLTAxbkZXdVlISVJwSkhlcHVBX1NHZkdaYlFvblFlamh6a2haNUNvZjZCWXZpSlJ0VlVlc1JOUQ?oc=5"
+ },
+ {
   "id": "news-22a8727b6354",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -175,17 +175,6 @@ window.EVENTS = [
   "title": "Tesla CEO Elon Musk Asks 'Why Do Bad People Prosper?' and Questions Whether Karma Even Checks Rules",
   "status": "International Business Times UK",
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUm1xTDViaS04NVU5SFh2ZlFNQ1ZoNy1CMDUxXzdlOEUteHlRdEZlR3BDczRYU1c1SWlpUzVUbEowbllwcmdzc1k0OXFEQm8xZWYyNnZMWFI2bUVGcTJDZnlVbXVfeXRxT3cxcFZaSmlWWmZQWDRSeU1TZHgyUTdJN0R4VFZ5MWg0eDhVVkYxR0hwWTMxbjB4Q3ZvZXBhaG5mek44c1UyRndQMFR4dG5nY2syOTlVMV9jR1RLVW5VbVZ5Z2Ex?oc=5"
- },
- {
-  "id": "news-dabf1b03b393",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-24",
-  "time": "",
-  "type": "news",
-  "title": "Elon Musk spotlights US bishops’ reliance on migrant program for over 80% of revenue",
-  "status": "Todayville",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFpWS2VRMFNOcDl0QlE0RXV6WDdyRHNEMEZfc2pQZkpuMHUxbTM1SlAyLUIyRmt5eE95MXFlcUl0YmZzR1lleGEyaEtEeXRVQzZNZjV1dkpWRVhEYWVQNGRTX1A3QTd5eWVFNVZ4RXVtS05rTkZEWEtnVXQ2UTFBdmV1MUExdm5qYktpeE12aWNBWnk3ZXJBcnM3bllLaHBQRnRhOXJ6WmNaMENlc1Q4?oc=5"
  },
  {
   "id": "news-9a0957b1e560",
@@ -298,17 +287,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTGJhM2ctMHJrN0dnck9tWHVIaDk2MnF1a292ZFFXdFVNZGdvSWU5WXpDV1Z4MEFNSFRKbzJiY0s4U2lBUzZDTll4WmZiSkYzajJINTBwOFBfNnBHYWF4NlF6a1ZaLUhYNzNodDYyNVBxX28wdFVkNmhMa2lxdUZPb3lldl96NWx3dEw5TU5nZFdNUzR3ZWVQVlNyWFlKY1dwUm4ycEN5a0VYM2g0Q1c5VlNJM0RNMUY4WXg4NmpVTHFHcHBKam9kRW5UY3NHRWs2VkFadUtoN2V2T3U5Z2p4SWZaeHFMU2tjYS1NNkJQY0hlNC0wYjB1QmdBcXYxdnRibEhZ0gGIAkFVX3lxTE5hQ1dtWGloT2VUZW1kbEIyU3hQdDExb2pLZnlSck9UdC1ZMVl0MlFVbDl6LVFpeE1fVUx6WXRlSHRucVhNTGZsdmxsb1pUN2FOR01Ha2xiTGJVaGQ4Xzl6U2d1X2J6OVYxMVlpVkI4MU1ydzViUXRHMEluRHYyVkphVHlQQm9sZWVmN1Fmb1A5aDBGTWsyV3BvY29RQXJMRXFyTnZjVG1BSkdtS3ZzcHpMaGpzZzNKMlFobVA4bDRMX1BPczBqWVF6TEZ1eldtVVR1QWh3ZGtPSnktcHMzUzVvaXNhQnk1VWVzejRHYjNJM3lFVkdOQWVqZm9JcUdiamh4UUl3WEpFWg?oc=5"
  },
  {
-  "id": "news-087c23f678b8",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-25",
-  "time": "",
-  "type": "news",
-  "title": "Tesla Says Austin First Responders Helped Develop Cybercab's Joystick",
-  "status": "EVXL.co",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZVo1Ny1GNzBjRWFWQkhxcVdrZFBrWnd1MGhHUlF6RkFwUkFKX2VwYjhOQ19JNU52U1lpcU9ZYjFoang1SzdKSDlDeFpyOXEtUFplU1RQZklIQ2xSc2VHVHpITnhELXh3UUdDSEEtbjRiVHNuT1pjTW1NX3dJc29DdlcwODJza21TOVFKWWlwTzFTeS1lc1E?oc=5"
- },
- {
   "id": "news-629024c12e73",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -351,6 +329,17 @@ window.EVENTS = [
   "title": "NVIDIA DLSS Multi Frame Generation: Best FPS and Settings",
   "status": "NoobFeed",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkxya3I3UTRHSDRLUkdXNldBWWl2ZUlIbUo4TjZIc29JYXQ4c2NWTmVzU2QwTW8zaDlFMUozMF95SDJEUk85aXcwa0FzdndQdkp1cURVZjVVLVRmdTI4WHRUaXUybWRmWE9UdTNQbTc5QTRNdVZkTlJwbjdsRkwxM2VXUU5HX1lBelBGSW1VWQ?oc=5"
+ },
+ {
+  "id": "news-7710d1385832",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-26",
+  "time": "",
+  "type": "launch",
+  "title": "‘I Need to Fact Check This’: Scott Jennings Gets Stomachs Turning on CNN Panel By Revealing Podcaster’s Poopy Protest of Elon Musk",
+  "status": "Mediaite",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeFNkRFlWMVR3OXJzRVc5eXBuRWx1X0JlSjZMaWkwcXJ3RDFfeUdVbkVSSzN1NmhCZ3M5NlVPcUhMMkZpRW94cWVOOFlBdk1PeWd5OWIwbkVncUxIMDVtU3R3Zk1CdF9LVWJoY1Z3aF9VWWRSY1VTV05CMWJMMzREdmM4QktlMm5DbVVNbU9KSzRPMjFEc1ZsVkQ1cEhfTGNJNmlyOUx6bWVrelc1UEl4MWFCV0NqQTFzTV81LTBzaEowb2NGRjFnYkVYaHN1dXhDS1VrQkdpWmZMQkVPLUVEbmZQUXlJeHdkSjZhVkVicUdfNWM?oc=5"
  },
  {
   "id": "news-ffd27b06a95b",
@@ -397,13 +386,24 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFT3g4S000QzVuMER3alVGTndpOTd5N0RnbjNURVpHa3VYWkVqcWpEdUxLSUthdWctX1hBOTdCRm1PUlhKZGtxQU1LbzJfbzEzeGl6eWtLUUpqVFJTb1UwUzAyYUJ2LTNweTdrRWVUQkFJTjN0TThpbUNscHA?oc=5"
  },
  {
+  "id": "news-839ff89ec660",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-26",
+  "time": "",
+  "type": "news",
+  "title": "Tesla+roadster+vs+rimac+nevera",
+  "status": "ET Auto",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXJIemJUV21VZk96U1Q5QkdWbGN0NDAydGw4TVFILXN1c3VBQnJsQUdGLXZncFZaUjk4QjFvN1djekZRLVR2Y25FendxWHFxaHJUSEdMdWZuTUxESGp3b2xNNTkySkZ0Umt4UmFLTm1mVHd2ZVk1cHVQMlNGUDh2bVhn?oc=5"
+ },
+ {
   "id": "news-713c3b4fd718",
   "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-26",
   "time": "",
   "type": "news",
-  "title": "Japan widens hands-off driver assist rules, but Tesla FSD is still unapproved",
+  "title": "Japan widens hands-off driver assist rules; Tesla FSD still unapproved",
   "status": "MLQ.ai",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWHd2ZkV3T1JoQXhoVTdQU2pDNDBvUVJGYjdMSVBqYm1xS3RxUndiNlFISFRDVjVTQldyUTN6ZEVqWURzajh1ZDVDLWE1VkYyOUt1ZG42X3drbEZXNFpRYlVYaXBOY2FrbEI2Y01HcFNvaFZpbUlRQ2lrU0s4SlRWLThjOWRvVnRCdHdnbnhfLXVWMlA2SU40MGhYUTlzQQ?oc=5"
  },
@@ -417,5 +417,16 @@ window.EVENTS = [
   "title": "Japan Drops Steering Wheel Rule, but Tesla Has No Cybercab Date There",
   "status": "EVXL.co",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTNsbnN6UzdFU09IYlpGVzdMMkJ5dm9taklYd3cxVFZYLVpiNm4xRXF4aUJUN0lyckRPSld4UjNqN0lMOU9PTllpQ0k2d2w2SXZsdFA4ai1zaXJINjdMU1RkSEpscEp1ZHA1WFhZYVJ6OXhQaHNnNWI0OUk1eDFFeUZ2Z3pFcklFTnJkMFk2aFY4UWx0?oc=5"
+ },
+ {
+  "id": "news-a5f045bf32d1",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-26",
+  "time": "",
+  "type": "news",
+  "title": "Nvidia Frontier AI Models: Huang's Nemotron Coalition Plan",
+  "status": "explainx.ai",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0FKY0xYU3hvakRScTJVczRiQTVzTWlEZXFlN21Scl95RUtKeVZ4X3hHU3ctdG5NZ3Q2dV9TYURVVHBNTEVjclNlSlBmOUpxbVpJMzJzRnEyOXhkRmFMamV0aGJrcHJWTVZMdGVpX1RoZTZ0Nk94WjRLUjVmREtuUW9VdTA2UzB4ejVTdmFEMURkNy1BMmdrTA?oc=5"
  }
 ];
