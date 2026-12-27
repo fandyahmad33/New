@@ -12,17 +12,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZG8tbkxlM2Vtb2w5Nmk1SXFpc0d6dFhJMExRbFBoaUNKc0FvT0lTODVKYVAyYl9vS1lVcmhJUERKR09ZcHhJZkcyakdxRHR3OXR0ME4zZ3hfOGJrMlllUmVHUVJJT0JKdHBqY2Z1cXFERzkxdno4ZGpiQmRNWG1nbGNR?oc=5"
  },
  {
-  "id": "news-3cd9c8c64731",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-22",
-  "time": "",
-  "type": "news",
-  "title": "How the Nvidia scandal rattled the US in the AI race with China",
-  "status": "France 24",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkJWWG9vcVFJeWJ3UXFFS2lfemplTGVSZkJ1WFN2SDFRRnl2MnRMQWNqemFWaHFSME1lWXRMRnhGSUFTN1lCQWVUZ21ybmZDQ0F1dmVDWUt6ZmxwQU1NNDNMaDNDQW5fOGtZLTYzS3B4Z052ZUZjczFrdjVTakdOSmRVTjJ0LUZITHd0cFNQU2ZlU0h4cDRjcEtFYjlxbkdCX0VEMzVKZU1ZbzdueVE?oc=5"
- },
- {
   "id": "news-ceb84484a3ba",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -78,17 +67,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTlfSkRIVWdwNWtPQWtqOHhKN21wbVRkWFNiZGo2cUsxRUwwaHI5c0hNZkJjRzRBUFV4V1JkNk82eXJhYzVMUGU2TDE2a2E1c3lwN1I5c0VGS0s3bExxWDAwcDNRbXZFLTMyZ3NfXzZLM0JtUENfZ3o3RkRacmVLWG11ZFI?oc=5"
  },
  {
-  "id": "news-ea4f288c30d0",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-23",
-  "time": "",
-  "type": "talk",
-  "title": "PwC boss downed whiskey with Jensen Huang, appeared to slur speech at 'fireside chat': report",
-  "status": "New York Post",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPaXM1VXRCZFViRGFwZ0dLMU8tWkdpN0RuYUhFNEZua0E2X01jR3hyeHFWOHE5Z29FcC1SNUc2WjM0VTA5d1BDUTdMUnF2aDYwNlpfWC1CbEVUQmZmRmRJTUVVMi1kRmJsaHV0b0I3cnlUNHFwbXQ5Z2pyRERseG9RWF9udkF2ZTkxY05Uclg0bmE1OGl2a0pBZVVPUnNkTG5NaUp6bHlBS3YwOVFWYldxY1N4dFVRMldMd2hCeUNUa0dUSlg3Nndmd3RLb1BDUnhFV2FPa0xrQjh1TGUxcmYzWXkwd3BZYnR0dnU3UTlJLTllLXZaeWtKd1Znb3piZw?oc=5"
- },
- {
   "id": "news-b5bb6978e98d",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -98,6 +76,17 @@ window.EVENTS = [
   "title": "San Francisco Startup Founder Accidentally Uncovers Banned Nvidia Chips in China",
   "status": "GV Wire",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR01HWG00dFNHWkJGdy14T0NYaXRqa2hIR2dRbGY1OEJFejNMVWhGdnlYNC1rN0Y0aDJLRldhTFNxeGhNTzRsTGhZYTZJNS1lR1otdDMtWk83N0pXMU11WjBvYlh6eDVhUW5HWHh0OUloSWJ5cWZHWkFsNV9zZXF5MlF2dldUMHpSYXFqSmpYMnhPQk9iX2Nzd0xzUW8wMGpHS05YYkRkY0k3aUZ1UWdRVw?oc=5"
+ },
+ {
+  "id": "news-82a7e7a27002",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-23",
+  "time": "",
+  "type": "launch",
+  "title": "Nvidia H-1B filings reveal software engineer salaries of up to Rs 3.9 crore: Report",
+  "status": "The Indian Express",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlVLaGhoT2RmSVRUaGpYZXFEZzdHWlUxX3MzNjkzVzZiWHVxc1dsdTRJNUFrcDN3Q3FUYlBURVo3a2hQZTVSZUY2Wi1YazVJZVZrX2dDZ0wwWXNNV3JxdmdkRmVrbHp3a2RFS3dkMXlOWU80T1hlNHQ3RmFzanprX2pyRjJITjk4SWE5TFhsYmpRV2R3dHFvdFE1eEpUWUlFWHU1eXpR0gGsAUFVX3lxTFBQY1dYS2lqNGNhYVcxMlRMSXgybFYxWjhXbUZLblBRMkVHaXFjUWw3c1FWbVRzN3Y2eVNodllTZFRHcFNsaTlYLTk0ZTNvZ2QxTUJtVmQ2X01BS2NqTzhVS0pwVEdHeXJwNzR1S0sxeHlUSUVyd016c1lLZXhhVGQxRWVBTTl3VnhvLUtWcUtUaThXbXhreEtpallnVk5EdzJwX19lM29XampxWlA?oc=5"
  },
  {
   "id": "news-f1acdb9290d8",
@@ -133,17 +122,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlpYdnNBeDRZWEpPVnBrb0VXS0JWY2FuN0dyXzFSWXF5OEhvbEdTWDB4eC1TXzZvUzY2d29YOWowTTJiSF9JZFI4LU1rM1hQWlpBcWZWZEVQdk42YTBNZ0pZbHNzSmhZai1ZWGZmakFZa3pSUVdldXBLVHZ0UUU2MjJZWE9vVFUzMm1OQnRlQWFsTkE?oc=5"
  },
  {
-  "id": "news-36f49e2075ab",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-24",
-  "time": "",
-  "type": "news",
-  "title": "Trump Says He Protected Musk: ‘You Wouldn’t Have Elon’ Without Me",
-  "status": "Electric Vehicles",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOXzRsY3F3TnFlUkd6TUFxT1g1djRCN0RSNTktSVY3QUppemw5TlpHZXBVM2h3WVFoaFlpU0JaU3RxZnpoMGRsNDkyQXdqd1M3aXYweFBpU1FFbGxMV3NfTkZSQmpXTVBDLTAxbkZXdVlISVJwSkhlcHVBX1NHZkdaYlFvblFlamh6a2haNUNvZjZCWXZpSlJ0VlVlc1JOUQ?oc=5"
- },
- {
   "id": "news-22a8727b6354",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -177,6 +155,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUm1xTDViaS04NVU5SFh2ZlFNQ1ZoNy1CMDUxXzdlOEUteHlRdEZlR3BDczRYU1c1SWlpUzVUbEowbllwcmdzc1k0OXFEQm8xZWYyNnZMWFI2bUVGcTJDZnlVbXVfeXRxT3cxcFZaSmlWWmZQWDRSeU1TZHgyUTdJN0R4VFZ5MWg0eDhVVkYxR0hwWTMxbjB4Q3ZvZXBhaG5mek44c1UyRndQMFR4dG5nY2syOTlVMV9jR1RLVW5VbVZ5Z2Ex?oc=5"
  },
  {
+  "id": "news-dabf1b03b393",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-24",
+  "time": "",
+  "type": "news",
+  "title": "Elon Musk spotlights US bishops’ reliance on migrant program for over 80% of revenue",
+  "status": "Todayville",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFpWS2VRMFNOcDl0QlE0RXV6WDdyRHNEMEZfc2pQZkpuMHUxbTM1SlAyLUIyRmt5eE95MXFlcUl0YmZzR1lleGEyaEtEeXRVQzZNZjV1dkpWRVhEYWVQNGRTX1A3QTd5eWVFNVZ4RXVtS05rTkZEWEtnVXQ2UTFBdmV1MUExdm5qYktpeE12aWNBWnk3ZXJBcnM3bllLaHBQRnRhOXJ6WmNaMENlc1Q4?oc=5"
+ },
+ {
   "id": "news-9a0957b1e560",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -200,7 +189,7 @@ window.EVENTS = [
  },
  {
   "id": "news-203054fb967f",
-  "who": "NVIDIA",
+  "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-24",
   "time": "",
@@ -276,17 +265,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXTFBFQ0NVTXVHMlRDbmx5NTVac2dEb1A1aHUwQWJUUm9JZ09Uajk5dlJocy1McWc5Q3JPUjBzN1lmQnA4el9KVHNvY0V2TVV3MUtfWVl1bDRLOWtXeE13a0VhWjgxaHdudUJOTmllZTU?oc=5"
  },
  {
-  "id": "news-2c7bfa2d4507",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-25",
-  "time": "",
-  "type": "news",
-  "title": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepr...",
-  "status": "uInterview",
-  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTGJhM2ctMHJrN0dnck9tWHVIaDk2MnF1a292ZFFXdFVNZGdvSWU5WXpDV1Z4MEFNSFRKbzJiY0s4U2lBUzZDTll4WmZiSkYzajJINTBwOFBfNnBHYWF4NlF6a1ZaLUhYNzNodDYyNVBxX28wdFVkNmhMa2lxdUZPb3lldl96NWx3dEw5TU5nZFdNUzR3ZWVQVlNyWFlKY1dwUm4ycEN5a0VYM2g0Q1c5VlNJM0RNMUY4WXg4NmpVTHFHcHBKam9kRW5UY3NHRWs2VkFadUtoN2V2T3U5Z2p4SWZaeHFMU2tjYS1NNkJQY0hlNC0wYjB1QmdBcXYxdnRibEhZ0gGIAkFVX3lxTE5hQ1dtWGloT2VUZW1kbEIyU3hQdDExb2pLZnlSck9UdC1ZMVl0MlFVbDl6LVFpeE1fVUx6WXRlSHRucVhNTGZsdmxsb1pUN2FOR01Ha2xiTGJVaGQ4Xzl6U2d1X2J6OVYxMVlpVkI4MU1ydzViUXRHMEluRHYyVkphVHlQQm9sZWVmN1Fmb1A5aDBGTWsyV3BvY29RQXJMRXFyTnZjVG1BSkdtS3ZzcHpMaGpzZzNKMlFobVA4bDRMX1BPczBqWVF6TEZ1eldtVVR1QWh3ZGtPSnktcHMzUzVvaXNhQnk1VWVzejRHYjNJM3lFVkdOQWVqZm9JcUdiamh4UUl3WEpFWg?oc=5"
- },
- {
   "id": "news-629024c12e73",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -353,6 +331,28 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE04UUZwR2owSktiTzlHT2VWelR5UVFWWG9oWF9zaDAxQ0pzQ2Q0VHZWN3ZqcUNIQzllcXZsMG4wRzbSAUhBVV95cUxOXzIyYnM5V0N5RGd3WGQ4eFFveGhZZHlEcWpqTGFTUFNLZkZGQUdqT2hLMDFsMkZNcVRfTmZiVEdzaTREQVVuMjU?oc=5"
  },
  {
+  "id": "news-6456787d069b",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-26",
+  "time": "",
+  "type": "news",
+  "title": "Woman Gets Her Brand-New Tesla Delivered. Then She Realizes It’s Damaged",
+  "status": "Motor1.com",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GV2VBbjJtVF9oRGdtN25tcWgweEVhcS1PNmxrUURpbkdBWF9fT00wNzc2amJmRk45cGZob1E0Y3RsbnJtRk94OFF0LW5VRmRkZUp1QnFHWi1lV0VBWnRna1AwcGlMSGlMV0tR?oc=5"
+ },
+ {
+  "id": "news-42a80704644f",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-26",
+  "time": "",
+  "type": "launch",
+  "title": "Tesla Cybercab Launch ‘Undecided’ as Japan Eases Steering Wheel Rule",
+  "status": "Electric Vehicles",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXdIYU1JMDItaXdla1hfeU9MU2haUldud2NzbUNHQWdDVlhzdGQ2dzhnSld1YjE3Ym92U0piaGF5WVJSQUhtc2Rzbm9Rdk5BcUZUaUFldjNqNEg0NzdmS1ZlbU9pajQ3WGNlelBCV1lmekFPZ3JRQWJXS212OFdhM1pCUXk3Q2pqLV93VDdTZmJtZkNtbjVfdW1jYXE0eHppN0k4cQ?oc=5"
+ },
+ {
   "id": "news-d8b1399d7066",
   "who": "Tesla",
   "company": "Tesla",
@@ -384,17 +384,6 @@ window.EVENTS = [
   "title": "Ferrari's CEO Praises The Tesla Roadster: 'We Have To Keep Dreaming'",
   "status": "Motor1.com",
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFT3g4S000QzVuMER3alVGTndpOTd5N0RnbjNURVpHa3VYWkVqcWpEdUxLSUthdWctX1hBOTdCRm1PUlhKZGtxQU1LbzJfbzEzeGl6eWtLUUpqVFJTb1UwUzAyYUJ2LTNweTdrRWVUQkFJTjN0TThpbUNscHA?oc=5"
- },
- {
-  "id": "news-839ff89ec660",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-26",
-  "time": "",
-  "type": "news",
-  "title": "Tesla+roadster+vs+rimac+nevera",
-  "status": "ET Auto",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXJIemJUV21VZk96U1Q5QkdWbGN0NDAydGw4TVFILXN1c3VBQnJsQUdGLXZncFZaUjk4QjFvN1djekZRLVR2Y25FendxWHFxaHJUSEdMdWZuTUxESGp3b2xNNTkySkZ0Umt4UmFLTm1mVHd2ZVk1cHVQMlNGUDh2bVhn?oc=5"
  },
  {
   "id": "news-713c3b4fd718",
