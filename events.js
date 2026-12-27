@@ -34,15 +34,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0x5RnItenZ6dFVHTFBnblUzNFpjd3RBNEotN2NNYjNWbUdFZ1J4NFZ3NFg1dUV3V3RBMHZLQjFjc2VzaDJTMHZMQjA5WDI2U0lXTFVVME9IdVlQLUlYcFY3VEpiZ19ya2FOWlgzeUVtc3dXcUJaZ1A5b1MtMjUxOXQ1eDVQV002OGpGRFJXazFkenBvV0hQbGVqUQ?oc=5"
  },
  {
-  "id": "news-6893afdcd0da",
+  "id": "news-6b8f119eb8d6",
   "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-23",
   "time": "",
-  "type": "news",
-  "title": "Inside Elon Musk’s relationship with Jensen Huang",
-  "status": "Inquirer.com",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWpfWkVkQzZlUmc2QU1VeUNtRkdDWEtBdGZHc3dhRDR2ckhXa2d6S1B1Z1RNcHBtR3lDRHJvY0kzd1FJMEhTYi1JV19seXBCUnFCNjJ2Z3h3ZkhYQmhZeEpwQzBONzJFR1hoRkx3RTN1VV92bDRiUnRBRl93VHl5YzdHeS0tRm9XYlBpay1XUVNsejI5WTV4TGVn?oc=5"
+  "type": "talk",
+  "title": "Jensen Huang's First Interview Since Returning Gets a Cold Shower: Mohamed El-Erian Says NVIDIA's \"AI Central Bank\" Status May Be in Jeopardy",
+  "status": "BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbXpRV3FoeHBWVDRYc2pmYXh5bVdYOWdVaTIwa2RzTFhldU9Mend3X3R5R0RqNm9QM2hCNW9qWU5nNGJuNGJ4UVdPOEpRandlVnI2WXJnenQ0Y3ZFa045Wk4zWjRsb1VJUEJhRTA3OWpUaG41LWc?oc=5"
  },
  {
   "id": "news-b5bb6978e98d",
@@ -111,17 +111,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORTA1NzNXdFRENnZrZk5OM2tRektRcUQxclhDbUZ1dzFJdHU3T0F6cGR4cEdRUWptMTRoN2xhZjhCZ193dGU1aWlXSk1IVm1zaF9yTkVCX1pTOUFVTUtTWTR3NVJnTEVRUkRWalpnVWY3el9meFBYdTFpMENKUEJmWC1oYW9BY1RINGljb2NwMHJRTE12cXgw?oc=5"
  },
  {
-  "id": "news-98f4a38c93a7",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-24",
-  "time": "",
-  "type": "news",
-  "title": "Tesla CEO Elon Musk Asks 'Why Do Bad People Prosper?' and Questions Whether Karma Even Checks Rules",
-  "status": "International Business Times UK",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUm1xTDViaS04NVU5SFh2ZlFNQ1ZoNy1CMDUxXzdlOEUteHlRdEZlR3BDczRYU1c1SWlpUzVUbEowbllwcmdzc1k0OXFEQm8xZWYyNnZMWFI2bUVGcTJDZnlVbXVfeXRxT3cxcFZaSmlWWmZQWDRSeU1TZHgyUTdJN0R4VFZ5MWg0eDhVVkYxR0hwWTMxbjB4Q3ZvZXBhaG5mek44c1UyRndQMFR4dG5nY2syOTlVMV9jR1RLVW5VbVZ5Z2Ex?oc=5"
- },
- {
   "id": "news-9a0957b1e560",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -145,7 +134,7 @@ window.EVENTS = [
  },
  {
   "id": "news-203054fb967f",
-  "who": "Jensen Huang",
+  "who": "NVIDIA",
   "company": "NVIDIA",
   "date": "2026-12-24",
   "time": "",
@@ -254,15 +243,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeFNkRFlWMVR3OXJzRVc5eXBuRWx1X0JlSjZMaWkwcXJ3RDFfeUdVbkVSSzN1NmhCZ3M5NlVPcUhMMkZpRW94cWVOOFlBdk1PeWd5OWIwbkVncUxIMDVtU3R3Zk1CdF9LVWJoY1Z3aF9VWWRSY1VTV05CMWJMMzREdmM4QktlMm5DbVVNbU9KSzRPMjFEc1ZsVkQ1cEhfTGNJNmlyOUx6bWVrelc1UEl4MWFCV0NqQTFzTV81LTBzaEowb2NGRjFnYkVYaHN1dXhDS1VrQkdpWmZMQkVPLUVEbmZQUXlJeHdkSjZhVkVicUdfNWM?oc=5"
  },
  {
-  "id": "news-ffd27b06a95b",
+  "id": "news-49bff1e7c255",
   "who": "Elon Musk",
   "company": "Tesla",
   "date": "2026-12-26",
   "time": "",
   "type": "news",
-  "title": "Elon Musk predicts robots will outperform surgeons",
-  "status": "H-NEWS",
-  "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE04UUZwR2owSktiTzlHT2VWelR5UVFWWG9oWF9zaDAxQ0pzQ2Q0VHZWN3ZqcUNIQzllcXZsMG4wRzbSAUhBVV95cUxOXzIyYnM5V0N5RGd3WGQ4eFFveGhZZHlEcWpqTGFTUFNLZkZGQUdqT2hLMDFsMkZNcVRfTmZiVEdzaTREQVVuMjU?oc=5"
+  "title": "Quote of the day by Elon Musk: 'We might have AI that is smarter than any human by the end of this year' — a faulty prediction about so-called superintelligence",
+  "status": "TechRadar",
+  "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPTDRsSjhPLTR0TEhZeHFPeGV4dEpzc0R6dWM2TWFrdVlkcjgtSE1Vc3ZzbzJsZUdlLUtnMFVtVXAyc3hUck9WTmVtdm10LVlrRFhhVDdpUDN0aTY3dHBUR3NNOVZwZi02WXFXS2ctenJRZ3pKRGJrcDBQalpvdEp0NkV1MWhUb1NRTE0yajB6MXRuSERDWktkY3NiY2NXck9pZUJjR2k3N29wei0wMGY1eEQ5SE9pUm9mRmFhUUZKaTFIS1U4ZEg3SzRGU1pwWUwwRjhHd0ptNjlzN0l3RWExVWdUWTc0V0FoZHZuUFQ5NjkxbUxiZlRRWHB1Z0VIQlNoanNMTWZjX1hSaWxrS0hLbHZSMA?oc=5"
  },
  {
   "id": "news-6456787d069b",
@@ -287,17 +276,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXdIYU1JMDItaXdla1hfeU9MU2haUldud2NzbUNHQWdDVlhzdGQ2dzhnSld1YjE3Ym92U0piaGF5WVJSQUhtc2Rzbm9Rdk5BcUZUaUFldjNqNEg0NzdmS1ZlbU9pajQ3WGNlelBCV1lmekFPZ3JRQWJXS212OFdhM1pCUXk3Q2pqLV93VDdTZmJtZkNtbjVfdW1jYXE0eHppN0k4cQ?oc=5"
  },
  {
-  "id": "news-d8b1399d7066",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-26",
-  "time": "",
-  "type": "news",
-  "title": "The Tesla of motorcycles probably doesn't have to worry about Tesla",
-  "status": "Mashable",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42Y3RmQmVmSDlmQS1oRUJRT2ZwTmZHbnljeFhVaWs0a3RYc0d6Tk1tZW9ueWxBcUtuc1hjbnRTUUlFcmVfWTVObGdJM01ZWHZ3SEpMMW9oNC1GMkNYUU5RX3d6djJuY3N4Znc?oc=5"
- },
- {
   "id": "news-8f45c195e07b",
   "who": "Tesla",
   "company": "Tesla",
@@ -307,28 +285,6 @@ window.EVENTS = [
   "title": "Tesla And Airstream Hint At An Electric RV, But Robovan Still Has No Launch Date",
   "status": "Motor1.com",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxbXVQRkFIVDFNRnNOazRudjZ1X1ZDWW9wU1YxN3NKZnA5NktnSDV5UDVzTS1sb0ptMENZRkU4d016OEdPRmhORkRKZV9vVjZjcUJFZkZxZmJSYlhXUE5PQXlGZWtVQlZ1WlFPbW5UZTNPQzRfRjFB?oc=5"
- },
- {
-  "id": "news-aef106cf4b90",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-26",
-  "time": "",
-  "type": "news",
-  "title": "The Tesla Roadster Reinvents Pop-Up Headlights. Sort Of",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VYW9Mdjh5VWN3TlRrYk5FRGd5ekxGYVJxR010UXIxUV9PRWJrT0xIcC1iWlpXZkR3TkVKXzcxVDRKbkRpYWdONjFVUU9odzREWW1wVUE5MElEOGQxRkl0Tm80TGdHTklUMjcycThyYVRmcDZpRkp3?oc=5"
- },
- {
-  "id": "news-0cfd0350c98e",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-26",
-  "time": "",
-  "type": "news",
-  "title": "Ferrari's CEO Praises The Tesla Roadster: 'We Have To Keep Dreaming'",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFT3g4S000QzVuMER3alVGTndpOTd5N0RnbjNURVpHa3VYWkVqcWpEdUxLSUthdWctX1hBOTdCRm1PUlhKZGtxQU1LbzJfbzEzeGl6eWtLUUpqVFJTb1UwUzAyYUJ2LTNweTdrRWVUQkFJTjN0TThpbUNscHA?oc=5"
  },
  {
   "id": "news-839ff89ec660",
@@ -353,8 +309,19 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWHd2ZkV3T1JoQXhoVTdQU2pDNDBvUVJGYjdMSVBqYm1xS3RxUndiNlFISFRDVjVTQldyUTN6ZEVqWURzajh1ZDVDLWE1VkYyOUt1ZG42X3drbEZXNFpRYlVYaXBOY2FrbEI2Y01HcFNvaFZpbUlRQ2lrU0s4SlRWLThjOWRvVnRCdHdnbnhfLXVWMlA2SU40MGhYUTlzQQ?oc=5"
  },
  {
+  "id": "news-e89af6efe10c",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-26",
+  "time": "",
+  "type": "news",
+  "title": "Japan Drops Steering Wheel Rule, but Tesla Has No Cybercab Date There",
+  "status": "EVXL.co",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTNsbnN6UzdFU09IYlpGVzdMMkJ5dm9taklYd3cxVFZYLVpiNm4xRXF4aUJUN0lyckRPSld4UjNqN0lMOU9PTllpQ0k2d2w2SXZsdFA4ai1zaXJINjdMU1RkSEpscEp1ZHA1WFhZYVJ6OXhQaHNnNWI0OUk1eDFFeUZ2Z3pFcklFTnJkMFk2aFY4UWx0?oc=5"
+ },
+ {
   "id": "news-a5f045bf32d1",
-  "who": "Jensen Huang",
+  "who": "NVIDIA",
   "company": "NVIDIA",
   "date": "2026-12-26",
   "time": "",
@@ -362,6 +329,17 @@ window.EVENTS = [
   "title": "Nvidia Frontier AI Models: Huang's Nemotron Coalition Plan",
   "status": "explainx.ai",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0FKY0xYU3hvakRScTJVczRiQTVzTWlEZXFlN21Scl95RUtKeVZ4X3hHU3ctdG5NZ3Q2dV9TYURVVHBNTEVjclNlSlBmOUpxbVpJMzJzRnEyOXhkRmFMamV0aGJrcHJWTVZMdGVpX1RoZTZ0Nk94WjRLUjVmREtuUW9VdTA2UzB4ejVTdmFEMURkNy1BMmdrTA?oc=5"
+ },
+ {
+  "id": "news-ffd27b06a95b",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-27",
+  "time": "",
+  "type": "news",
+  "title": "Elon Musk predicts robots will outperform surgeons",
+  "status": "H-NEWS",
+  "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE04UUZwR2owSktiTzlHT2VWelR5UVFWWG9oWF9zaDAxQ0pzQ2Q0VHZWN3ZqcUNIQzllcXZsMG4wRzbSAUhBVV95cUxOXzIyYnM5V0N5RGd3WGQ4eFFveGhZZHlEcWpqTGFTUFNLZkZGQUdqT2hLMDFsMkZNcVRfTmZiVEdzaTREQVVuMjU?oc=5"
  },
  {
   "id": "news-7bfe160daf59",
@@ -373,6 +351,28 @@ window.EVENTS = [
   "title": "Elon Musk announces another round of SpaceX share transfers for children in the US",
   "status": "primetimer.com",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzJQVHNaTVh6am0wRy1DdHhmVXRidk1zZjFtSFhPV0FPa3o5M1VzU1F2LUlDMmJwa2lWSGVVUmwtbzlYSGg1bURwVmxyNWdzU3BxN25iRGdqUUpnNkNMWU91VnNENVhaUGF4STlBc3Q3T1M5Vl9XdUktajR1ZkdENXNPWmJwdDcwZG12UTdYTzdlcUtoVjVyYWExWTlua0hVM0pNWEZOZFY3Zl94X1pHN2xXWlM?oc=5"
+ },
+ {
+  "id": "news-aef106cf4b90",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-27",
+  "time": "",
+  "type": "news",
+  "title": "The Tesla Roadster Reinvents Pop-Up Headlights. Sort Of",
+  "status": "Motor1.com",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VYW9Mdjh5VWN3TlRrYk5FRGd5ekxGYVJxR010UXIxUV9PRWJrT0xIcC1iWlpXZkR3TkVKXzcxVDRKbkRpYWdONjFVUU9odzREWW1wVUE5MElEOGQxRkl0Tm80TGdHTklUMjcycThyYVRmcDZpRkp3?oc=5"
+ },
+ {
+  "id": "news-0cfd0350c98e",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-27",
+  "time": "",
+  "type": "news",
+  "title": "Ferrari's CEO Praises The Tesla Roadster: 'We Have To Keep Dreaming'",
+  "status": "Motor1.com",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFT3g4S000QzVuMER3alVGTndpOTd5N0RnbjNURVpHa3VYWkVqcWpEdUxLSUthdWctX1hBOTdCRm1PUlhKZGtxQU1LbzJfbzEzeGl6eWtLUUpqVFJTb1UwUzAyYUJ2LTNweTdrRWVUQkFJTjN0TThpbUNscHA?oc=5"
  },
  {
   "id": "news-01ab5026f2f5",
@@ -397,6 +397,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLOHlzVEdoWlcyc21ubDFFUGR5QXREX1U2WnNxR08zU3RYellVa0I3cVNOaEdKdlJzRXBQZnBad1ZacndPcU9heUkxal8taHdrV2Fka1RvdmNsUGZIdVVuT0dn?oc=5"
  },
  {
+  "id": "news-ca08048755dc",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-27",
+  "time": "",
+  "type": "news",
+  "title": "Jensen Huang had a classic midlife crisis, yet women get blame | Opinion",
+  "status": "Canton Repository",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMVhPOGV4QW9EZHp4UE1mcUlSWDhTeU8xT3VTOGttZFlQMjJqcHVXZVM1ejZKcFQ3OU45R2h3ZTRSUjB2aHJPNjBpSzZ3OWtqR080b2JkWWdzZFpnZXFZRVREOEtXcjh3bU5kdW5hX2NNTWhRaE9KU0ZPYUtvcjBvOTJuajY2ZWdUeEl5U2tFR1g2bFpNTTlKbnhFY3Mtc1U5OGhRQXJFTWhPblBKWnVNTGVaLXZiNGNIYXVwQko5UkRDUVdwQzRDOU5n?oc=5"
+ },
+ {
   "id": "news-88074bfa63f0",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -406,5 +417,16 @@ window.EVENTS = [
   "title": "Nvidia to build advanced AI models as Jensen Huang outlines strategy",
   "status": "UkrMedia News",
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSkI4UnlJdnNadmtfY0tOSS13a3NHM2RHcnJiQjN6UUtGNnc4MGd6Umd5RG1iM0VnOGJNZTgyaUJWeVEzM2ZKSE1JQm1FWHZxWlNvREk4cThZakxpMzJCX3lqRnVlWG9tRTc3NlVPTlBkaEtaRExLQzJ5QzF2TlltU3VQdWJWQQ?oc=5"
+ },
+ {
+  "id": "news-9745bcf6945c",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-27",
+  "time": "",
+  "type": "news",
+  "title": "Nvidia CEO Jensen Huang Says AI Models Must Be 'Practically Free' to Keep Us Safe From Rising Cyberattacks",
+  "status": "International Business Times Australia",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPekdYbDM3aGx3UnM4X204RHNXRE9LOWFEX2JTM01RTllLb0FHRGRoQkFrcTkyRUtjcFRZcFh6WHJveGlobGJLd2k0cTZXMWZSbTFWZkNWMWdLRmlxN2JIXy13ajVmS3p2b1RXVVBGM05zZGMySlZwOXV5dTNsZm0wd0lUWQ?oc=5"
  }
 ];
