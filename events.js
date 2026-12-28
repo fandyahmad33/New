@@ -12,15 +12,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWXB0ZFJ0eU1JbGxjYzlRanZRMGdYMjUtQS1yM1pMaFEwOU5mcm9ZWGNtaGloeHhQRXpxX3k4aFpRYnZZRjh5V2RGc2RKM0RLeElZcWcydHBsUFBoT0NDRGp5OUFYamlpZ282SXdZMThvRUFyMTZOeWNEQnh1WnYzTlVCUGdSOWpRNUdlVl8xUVEwZ2VRMGFzT0h4amp5cHhUT0x0RFhveUtwR2k4eDM0NnBXSWl2V2NjMHNOVVlnNllMRG1VVy1vT19hQTg2bUNBblMyUFpSVVpJZw?oc=5"
  },
  {
-  "id": "news-fff15c0ac852",
+  "id": "news-109e13a61481",
   "who": "Jensen Huang",
   "company": "NVIDIA",
   "date": "2026-12-23",
   "time": "",
   "type": "talk",
-  "title": "PwC boss downed whiskey with Jensen Huang, appeared to slur speech at 'fireside chat': report",
-  "status": "New York Post",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUXI2QTR4WHZ4THZYX2t1S3FlMUpOV3JhVm1XUG1xMVRSLTlMNEdXdllpZkg0dmRKcjlJTWhhZW43SVJ0VVZEQnVVQXdpQkx1ZjVyQ2twQW1vbDBsSVVVWTdjS0RYVkh5anNBanhiUmtMRXFLXzJaWWU0RkhtX0l1clhkemVyWGt6Q2FBX3ZDdzBGMXJDSHdZVFl5Zmo0WmpaY3pYX3YxNHFtSFA5QUE4X1pabGd6YUxKTjE2NFFJRmtlYUNzSEpXRQ?oc=5"
+  "title": "PwC boss downed whiskey with Jensen Huang, appeared to slur during speech — sparking concern over Nvidia auditing process",
+  "status": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0x5RnItenZ6dFVHTFBnblUzNFpjd3RBNEotN2NNYjNWbUdFZ1J4NFZ3NFg1dUV3V3RBMHZLQjFjc2VzaDJTMHZMQjA5WDI2U0lXTFVVME9IdVlQLUlYcFY3VEpiZ19ya2FOWlgzeUVtc3dXcUJaZ1A5b1MtMjUxOXQ1eDVQV002OGpGRFJXazFkenBvV0hQbGVqUQ?oc=5"
  },
  {
   "id": "news-9a0957b1e560",
@@ -45,50 +45,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd0VkaHktWTlrbW8tX0x2TjIzdnRWTkY3X1AxUjJBcTdFV1pBc3BKckNxQjdtT2w4YkxtQlF3ZXFGQ3h5d1FXWWFPRFg2X0FRclFVQTE5TS11dUFzb2tDd3hqWTNmRTFoV05ZY01OSEl2WjlqOGRpOWRJN2Z6dkJLMC1IOVh1UWFraDE3b3dMd0o4TzE0bDd4a1A2U1FQM0ZTSWhqM2VrMVRKQm9l0gG0AUFVX3lxTE9WUkhoTHlvN1ZUVW5NWWV1aTAtcG82a1MzeEhLSDlSMmxocVJPbnhORk5sX3F4dHcwVkpDV1hYV195NHM0RndaY3NqNzJOVUIzUjJKdm04b0tnRDM4a1l4bmJDNHdEQlVmbmhXcnFMVHcwdnhrNXZMQXlwaGQwd0pfMDlsQjEzUFJrUUVsRS1Vay1RdDc3TWEySG5kbE9LdVMybHlDOFFlX3MyY1Rfa1RTcHFwYQ?oc=5"
  },
  {
-  "id": "news-203054fb967f",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-24",
-  "time": "",
-  "type": "news",
-  "title": "Jensen Huang Vows Nvidia Overhaul to Stop AI Chip Smuggling to China, Will Lease Chips and Add Compliance Head",
-  "status": "International Business Times Australia",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzg2bm96bmw1VHMxR0pKel92MjZJZDR2ZWFyTG8wNWxScTkwZnF2S1ZsR2xJSVNUdDBWdXNIaE1MODJod1dPbXd1dDJsRXFsenlNNkRSc1lDTHF2ekNRSnkxeFhfbkEzNzVPdnc2R1MwUE1MR2NEOURzRGFKQVFjbEJQV3Q?oc=5"
- },
- {
-  "id": "news-282a7efc58a4",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-25",
-  "time": "",
-  "type": "news",
-  "title": "Elon Musk says he and Kimbal have bankrolled their father since the 1990s — on the condition he 'not do bad things'",
-  "status": "MoneyWise.com",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSllRNHVIRVRBZG56Y0ZBRktqeVVtRjNfbUtabUk2Zl9YTWFxdlBNdXJuZ0FoTXlxWUY4YnFDblM1OGVmN2FvZGExM0wxeDBMOXJ2UEdtV1dzWEZ6QmNpemt0SmFZY0hjTDFURkRKdE93ekl3QjZiYjU0NHZvVy1jUllobU04SmhpYjZyV21UZS1sZm5Pd29nRDBVOWVzVEdX?oc=5"
- },
- {
-  "id": "news-5f6657e9573f",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-25",
-  "time": "",
-  "type": "news",
-  "title": "Elon Musk predicts 'Super Intelligence' will 'exceed all humans at everything' in 2027",
-  "status": "Firstpost",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbDI1V2xSTUJwNlJLMTQxN0p3YzJmLUpKR0szSXdNQ2poMVJuRDUzUW1PXy1hTE81d1NxTE9aR0dWU3hsWXZwZTdwUm4ybHBGWjM5eGZHbnNQTTJ4cFJBM2dYd1FtRGdROUthbEQ2eklkYVY1LXBYT1BYenJEOGNWNUcycnB5eUcwNlUzU2lsVUhod0duSG9KYzloMmR2N09vMTFSOEd5MFJLMWpTVVB2aHJFTVpWZlN2TWxKenR1VTNfSFp4RWfSAcsBQVVfeXFMTW9LbUJ1dmtUY3J5eFJhS0xhQkJ1WFJjazlTUjk3a0RVcTZQNXQwZkw4MVQwanBiSWJTMWNKUmVNb3FzT0Zic1loaW9OeklSWm9Fa3VxVGRNN3B4czBMMGcwOFFYUEQ0eDBVSWttRENLVXJ3aWJDTHpTWmU0VlZiQjczRW9MQWhGZXNsakFpcFlIaFRWVnV2Ym9qcnhUYS1kNWJtSXh2NjhJek9wYVpVR3BtTEdTdXcxTE1SSUQ5Z3RNZjA4RGJhV0NYekk?oc=5"
- },
- {
-  "id": "news-92ed9cb20c23",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-25",
-  "time": "",
-  "type": "news",
-  "title": "Elon Musk shares MIT physicist's warning, says AI \"will exceed\" humans in 2027",
-  "status": "AOL.com",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZFA2TmhpQWlWT3pKdzljbDNna056a0RNSVNxM1VkNEJLWWVYWWlvRlUyLWRScFFxdjlqZGdBVW54YnkwbkJxQlVJX3pHWE1iQVBydmpkUzRWZmppcC1uanM3aW01N21vWU5fMk5CLTZLZnUwdnpTSmkyXy1JNnRoeA?oc=5"
- },
- {
   "id": "news-629024c12e73",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -98,17 +54,6 @@ window.EVENTS = [
   "title": "NVIDIA to Become a Frontier AI Model Company, Jensen Huang Says",
   "status": "TradingView",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTXhaTmZZeGozNW5ua3JzMF82elp4N1BxaTBfRTVaZGR2Q09DaFZXUXdsN0N5bDEwbm5MZ29kMDVRQ3VqclltYUpaV3BzNG8weWJIbzlHOFJ0QlNsYzloRTBxeUEwV1d2SHlZTnZUWUxWQXNTem1CVkxEeHhycjllOTZ4a2FfYXRXbFN4SnhIQWJzYVp5ZW9XOGd5czlkazB4ZGtSTHBRdVBScEUxcW1ORWxDU2p5bmtUQlNBREhzX3JNSXc?oc=5"
- },
- {
-  "id": "news-f1acdb9290d8",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-25",
-  "time": "",
-  "type": "launch",
-  "title": "Jensen Huang Jokes He Feels 'Like He's Been Hit by a Bus' as Nvidia Reveals Emergency Succession Team for the First Time",
-  "status": "BigGo Finance",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pODZIczFiVlh3Q2JJLXc2X0YtaDdiYkw4aVFxNXFIX2ctd2RqT1pzSzJYQXdka2Rsb3BaOHZ0am5KVmcwZGx1ZllqNGFhM3FkbGJfVlB3cURrLVB4SXEyTTROdTNMV28tUHpJYWZpNkN2N3J2alE?oc=5"
  },
  {
   "id": "news-49bff1e7c255",
@@ -144,17 +89,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5BSDNCVVQ1RjZ3Qjl6ZHZEbXVXYkhQRWNXNlpNZUdScUY2ai1PclJZekFXV0FRZmNiMmZfUHBUampudw?oc=5"
  },
  {
-  "id": "news-ccd3e9156eb6",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-26",
-  "time": "",
-  "type": "launch",
-  "title": "‘I Need to Fact Check This’: Scott Jennings Gets Stomachs Turning on CNN Panel By Revealing Podcaster’s Poopy Protest of Elon Musk",
-  "status": "AOL.ca",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tamxKQi1PbDlCWFhqN3ZOWmVwcHFPdEFvekhWaEozekdUNXU2RWgxUUhSbFp6b25GNFNuRW9qRDAtYy1YbjVKWGRpTXRxYmtCQ2haU0lhMk93X2RGbGdTRFc5SmxFZnJVRS1mdlRYVVRDMkx6WUt6SnVyWmRPUQ?oc=5"
- },
- {
   "id": "news-42a80704644f",
   "who": "Tesla",
   "company": "Tesla",
@@ -164,39 +98,6 @@ window.EVENTS = [
   "title": "Tesla Cybercab Launch ‘Undecided’ as Japan Eases Steering Wheel Rule",
   "status": "Electric Vehicles",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXdIYU1JMDItaXdla1hfeU9MU2haUldud2NzbUNHQWdDVlhzdGQ2dzhnSld1YjE3Ym92U0piaGF5WVJSQUhtc2Rzbm9Rdk5BcUZUaUFldjNqNEg0NzdmS1ZlbU9pajQ3WGNlelBCV1lmekFPZ3JRQWJXS212OFdhM1pCUXk3Q2pqLV93VDdTZmJtZkNtbjVfdW1jYXE0eHppN0k4cQ?oc=5"
- },
- {
-  "id": "news-839ff89ec660",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-26",
-  "time": "",
-  "type": "news",
-  "title": "Tesla+roadster+vs+rimac+nevera",
-  "status": "ET Auto",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXJIemJUV21VZk96U1Q5QkdWbGN0NDAydGw4TVFILXN1c3VBQnJsQUdGLXZncFZaUjk4QjFvN1djekZRLVR2Y25FendxWHFxaHJUSEdMdWZuTUxESGp3b2xNNTkySkZ0Umt4UmFLTm1mVHd2ZVk1cHVQMlNGUDh2bVhn?oc=5"
- },
- {
-  "id": "news-713c3b4fd718",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-26",
-  "time": "",
-  "type": "news",
-  "title": "Japan widens hands-off driver assist rules; Tesla FSD still unapproved",
-  "status": "MLQ.ai",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWHd2ZkV3T1JoQXhoVTdQU2pDNDBvUVJGYjdMSVBqYm1xS3RxUndiNlFISFRDVjVTQldyUTN6ZEVqWURzajh1ZDVDLWE1VkYyOUt1ZG42X3drbEZXNFpRYlVYaXBOY2FrbEI2Y01HcFNvaFZpbUlRQ2lrU0s4SlRWLThjOWRvVnRCdHdnbnhfLXVWMlA2SU40MGhYUTlzQQ?oc=5"
- },
- {
-  "id": "news-a5f045bf32d1",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-26",
-  "time": "",
-  "type": "news",
-  "title": "Nvidia Frontier AI Models: Huang's Nemotron Coalition Plan",
-  "status": "explainx.ai",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0FKY0xYU3hvakRScTJVczRiQTVzTWlEZXFlN21Scl95RUtKeVZ4X3hHU3ctdG5NZ3Q2dV9TYURVVHBNTEVjclNlSlBmOUpxbVpJMzJzRnEyOXhkRmFMamV0aGJrcHJWTVZMdGVpX1RoZTZ0Nk94WjRLUjVmREtuUW9VdTA2UzB4ejVTdmFEMURkNy1BMmdrTA?oc=5"
  },
  {
   "id": "news-ffd27b06a95b",
@@ -221,6 +122,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWlIyaDNLS3RDLW9pSEZMNTV3LUxYamN0Njh2cjNON25UYlpBdmpSM3hjd1N0Z2xrelRaLVh5RExScjJTSkZWekFhTkVDWFBjd3FnbnJHa2t4NXZlTGNFWFFaaUMtcTE3ZWxOTFVfS0pfd0lDRldueHV1dzRtMWU0N0pqdw?oc=5"
  },
  {
+  "id": "news-dad2f0b428fc",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-27",
+  "time": "",
+  "type": "talk",
+  "title": "I need to speak with you my friend Elon Musk. please get a hold o",
+  "status": "NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQeFVpNERhajl2VWw2UnNSUmZLZkRBNGI5dHVqMUQtQ2J4RzJVNU1hOVcyb1BaQ0h2ZzgwSWR0T0FFV0hKbWkwekdnRGtkRDJKemU4aXMyWFBzS3FKMHI0TmJUVHQ5OGtvWlV4RUE4YmRIQVNXLXNGSWI1V2x4SXo5TU11anpGY29nS2UwLVotRVFwZDNYN3FLbUoxbE5VNTVsbGVxaUlwMTZqc3BiTUVlQTZlNzRQYVVlenJHd210WUtmbWVKcTZNRktxcG8td1dwV21lR08tRHJuQkZybWVaYmU1UlA0VER4dUItOXNVUVlzWWxrMEVQck5uMFBlZnVua1cyMjZuUUExN01Zb01adzZXS2dYNjlV?oc=5"
+ },
+ {
   "id": "news-7bfe160daf59",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -243,28 +155,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GV2VBbjJtVF9oRGdtN25tcWgweEVhcS1PNmxrUURpbkdBWF9fT00wNzc2amJmRk45cGZob1E0Y3RsbnJtRk94OFF0LW5VRmRkZUp1QnFHWi1lV0VBWnRna1AwcGlMSGlMV0tR?oc=5"
  },
  {
-  "id": "news-8f45c195e07b",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-27",
-  "time": "",
-  "type": "launch",
-  "title": "Tesla And Airstream Hint At An Electric RV, But Robovan Still Has No Launch Date",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxbXVQRkFIVDFNRnNOazRudjZ1X1ZDWW9wU1YxN3NKZnA5NktnSDV5UDVzTS1sb0ptMENZRkU4d016OEdPRmhORkRKZV9vVjZjcUJFZkZxZmJSYlhXUE5PQXlGZWtVQlZ1WlFPbW5UZTNPQzRfRjFB?oc=5"
- },
- {
-  "id": "news-aef106cf4b90",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-27",
-  "time": "",
-  "type": "news",
-  "title": "The Tesla Roadster Reinvents Pop-Up Headlights. Sort Of",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VYW9Mdjh5VWN3TlRrYk5FRGd5ekxGYVJxR010UXIxUV9PRWJrT0xIcC1iWlpXZkR3TkVKXzcxVDRKbkRpYWdONjFVUU9odzREWW1wVUE5MElEOGQxRkl0Tm80TGdHTklUMjcycThyYVRmcDZpRkp3?oc=5"
- },
- {
   "id": "news-01ab5026f2f5",
   "who": "Tesla",
   "company": "Tesla",
@@ -274,17 +164,6 @@ window.EVENTS = [
   "title": "Japan makes room for wheel-free cars while Tesla's FSD still waits",
   "status": "Startup Fortune",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ1NzeEF4MXdESnFaUmF5ZXgwX3d4OWVfbW9yUHhfZzVCSWszWXlzMWFBdDJobi1rMFRfVGJuSWtnUzhOM1gzLUc3TlJCbVFLS290SXpPSWplY0VaSkNxeDJxYnRENV8zTG1GMG5PYzNnc1ZKVW92S05XZWEwVk16emZTOU5BRkJoQU1xS3hnNThXZ0F2cVpZVA?oc=5"
- },
- {
-  "id": "news-841a57e4cbd5",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-27",
-  "time": "",
-  "type": "news",
-  "title": "Tesla Cybercab makes first unmanned delivery to private customer as limited sales begin",
-  "status": "재경일보",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLOHlzVEdoWlcyc21ubDFFUGR5QXREX1U2WnNxR08zU3RYellVa0I3cVNOaEdKdlJzRXBQZnBad1ZacndPcU9heUkxal8taHdrV2Fka1RvdmNsUGZIdVVuT0dn?oc=5"
  },
  {
   "id": "news-ca08048755dc",
@@ -309,6 +188,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSkI4UnlJdnNadmtfY0tOSS13a3NHM2RHcnJiQjN6UUtGNnc4MGd6Umd5RG1iM0VnOGJNZTgyaUJWeVEzM2ZKSE1JQm1FWHZxWlNvREk4cThZakxpMzJCX3lqRnVlWG9tRTc3NlVPTlBkaEtaRExLQzJ5QzF2TlltU3VQdWJWQQ?oc=5"
  },
  {
+  "id": "news-6e1ea09d6bba",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-27",
+  "time": "",
+  "type": "news",
+  "title": "Nvidia's Jensen Huang says the company will be a \"frontier AI model company\"",
+  "status": "TechSpot",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZlNRdkxLR01pWXZzS3hETXViSWliWWh6SDhWczZEclpobkREQ0tSZjd1bVR6eFFJcEZhcWxuM1BGZkptZ0JrZmJTS3B0SHlhRXdhdkpJOXpjbm11aV9tTVlEcXEwV2tPMTN5Q0RqTy1xNkpzWDQtbnpBS0xSZEtoRDBaeXhLY3loMXk1Y0RYV05leFVkdDBhXzJnQQ?oc=5"
+ },
+ {
   "id": "news-e3f72672a5cd",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -320,26 +210,147 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjluY0FHYWFwVEExbjlfNEN5eHdiNzhvbkdCVmk4RXdEZ1VWMkV2NlFzczgtMWtPUTRDbUZ1NTBsaWFvU1cyZ2prSjEwOEFSUkR1VVFsS3o3a1VvLXZwcDFWaWFjcm5Ib1ZDOEpfRG5lVjlESk9POVM4c2VqR3o1azl6anl2cjEtWkFxeTNzSXk2cF82QlR1VA?oc=5"
  },
  {
-  "id": "news-0cfd0350c98e",
-  "who": "Tesla",
+  "id": "news-264176b67eec",
+  "who": "Elon Musk",
   "company": "Tesla",
   "date": "2026-12-28",
   "time": "",
-  "type": "news",
-  "title": "Ferrari's CEO Praises The Tesla Roadster: 'We Have To Keep Dreaming'",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFT3g4S000QzVuMER3alVGTndpOTd5N0RnbjNURVpHa3VYWkVqcWpEdUxLSUthdWctX1hBOTdCRm1PUlhKZGtxQU1LbzJfbzEzeGl6eWtLUUpqVFJTb1UwUzAyYUJ2LTNweTdrRWVUQkFJTjN0TThpbUNscHA?oc=5"
+  "type": "talk",
+  "title": "Watch CNBC's full interview with Walter Isaacson, 'Elon Musk' author",
+  "status": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOUFHVnNBTHZ5OHI5MVlLSkdGeXh1bVZ5OTdnNGtSc1NDSk9CdXlaaWdXVHppS2Y0Z0wxZkh5azFLTTF0d1g3cWNiNUFKTXgtdHRMNDB1dHJvaGpYX0ptbGQ0ZzdYeENzRTV1YWQxQWtKeFp0WVJOVmV4TFpsVFRKWnNhdlBGWUhlcU42ZFVwakdrSnluVlVMU1lXMTJ0emRlYUhpSWEzMmJPOXM?oc=5"
  },
  {
-  "id": "news-ef11a7a6d712",
+  "id": "news-673be51fe8cd",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-28",
+  "time": "",
+  "type": "news",
+  "title": "Elon Musk once mocked Chinese EV maker BYD. Its exec has a 3-word response.",
+  "status": "Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1Z0UDFxdk81NmdHMUZ1V3I5Y2U3NzdQM2RrZ3V3WTRtQUpnOEk5a0hRMTRqRG9FLWZRMWdoOFRxUGgzMW1LaDZray1QVDV5S2xWaWY4dU1EZzhCNDIzRXFoa0pxaGIwYUlqa0hfdHR3M0ZCMGVXUU9fU2JQd2FNenBGSWVQZ2tGZEtrQ2RYY29kNWlFS0p1b0xsV1BUU1ctSmFSeHZn?oc=5"
+ },
+ {
+  "id": "news-73883dfec729",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-28",
+  "time": "",
+  "type": "news",
+  "title": "BYD exec responds with three words after Elon Musk mocked the EV maker",
+  "status": "FlipItMoney",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOENiM0FPNm5zcGxENmVPSkhLV3JtXzFsQV9sWTRnTFJmaFQxbUh5VW1tTnJ0dkEzZjdTSEdWOGFYUkh5ejNBSkhPMEdxY2gwaUxsUmxYNVk5RUtpY1RROHBoak5jMGZzTm1NSTFZS3c2MWlMYWd0MUtKLVU5Uk84Z1ZvcHk2NThIbWdfN3VqYXU0S2lHWmtJX2p2V0NNQQ?oc=5"
+ },
+ {
+  "id": "news-cf3ee8b1d0eb",
   "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-28",
   "time": "",
   "type": "news",
-  "title": "Tesla Bear Whitney Tilson Turns Bullish After Cybercab Ride, Calls It ‘This Decade’s iPhone’ – Musk Says ‘Believe The Exponential’",
-  "status": "TradingView",
-  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNWoxSGJFRUtjdFVLQWNSMXoyMVVBMWlKRlRMelNmZVBnNUFtQk9OcG1YajhYYUhFSmF1NlBidFdtWXE3YXBqYWZDZ1BWU245MlVpenBZYldqRU9LRHRtZlBxWTBKb19hOEdpb2d1UE16ekQ4RkM1WlViUWpDRGZxQy1QcGQ2bjRBOWFuNmVRbEp0U2FhMkJHUzJKYUFZblB3MTN5U3loUGJKZUtUTmJNU0J2NFVpSzJnRU1BUkNSWXZYeW1xSDBQUDZnYWcyOGs0MFhvQ19vWlpyQjVEVnc3OUM5bHhnVGliUDRUS21KQWF1R0lGWGVySHpzcWVlSllLVVdKS2oybkpiQlJyQnNuRTd3?oc=5"
+  "title": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents",
+  "status": "Fortune",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnpLMXFQcnBWZGJXc1VROG5faU5KMHh2bUF6S3k4STdjM3h4dEVqRFlLeEl2aVh0cGRiUEthVzM5NXhpcDRBSDVYWW1TQjhhUG4ydG1rYVhHczVPeDZyR2xKczg2NUVpRzVlcEZTd1pFdWxqZUdCR0RzcjhsSERwbQ?oc=5"
+ },
+ {
+  "id": "news-d1e67092c529",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-28",
+  "time": "",
+  "type": "news",
+  "title": "More Proof Emerges That Tesla Cybercab Was Not Meant To Be Sold to Private Customers",
+  "status": "autoevolution",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUjRWSTNFcGNOZ0pvYW1LMHlTSjZkcE5ReGw1WHlaY2xuU1l4d2NYeU4wWlVoWFFRSDY4RG9LWGdqX2pkS28wWHBUaWEwc2Voak43OEJkaDhhc1pZOGVnZnI0ZzlZbVJvOEp0T1BSX1NqM0dEZ1Rfc2QzOHBjM3VaSEFHWWN0QmZNUjd0b2lhZS1TdWNyX1djNkVIUkVETEU1aTd0Zzh3azJBNnBRb0FTZ0g3N05IalJVYzNaQWl3UUZVaHNXNURKcS1TNA?oc=5"
+ },
+ {
+  "id": "news-8f45c195e07b",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-28",
+  "time": "",
+  "type": "launch",
+  "title": "Tesla And Airstream Hint At An Electric RV, But Robovan Still Has No Launch Date",
+  "status": "Motor1.com",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxbXVQRkFIVDFNRnNOazRudjZ1X1ZDWW9wU1YxN3NKZnA5NktnSDV5UDVzTS1sb0ptMENZRkU4d016OEdPRmhORkRKZV9vVjZjcUJFZkZxZmJSYlhXUE5PQXlGZWtVQlZ1WlFPbW5UZTNPQzRfRjFB?oc=5"
+ },
+ {
+  "id": "news-41fd0a7cc204",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-28",
+  "time": "",
+  "type": "news",
+  "title": "BYD Overtakes Tesla in Global Electric Vehicle Sales",
+  "status": "cwibc.co.id",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CQ3ZMMWdRU1ZRN1hNRzBvYllwQ082OU1mU3NDem1uX0xFVDVVR0daVTltQmlrTG9QeWU2YTB1ekJHMWtucHFjaG16aEV3di1MN1VTZmdaNkxxVVFSS1lrNA?oc=5"
+ },
+ {
+  "id": "news-ecdc4555300d",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-28",
+  "time": "",
+  "type": "news",
+  "title": "BYD Overtakes Tesla as Global Electric Vehicle Sales Leader",
+  "status": "Limapagi",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CZmMzQXF2eXJvaDF0cFlIZ1VrM3pLN1FKQUxZam9QcXVDU19kbzRDTThSVW1MUUZPZ0RfYl8wX1lsSmxVQ1FwblU2dFVObEpTTWdwS0JSTWZ6NnZjLVFGUnNBa0pIWTQ1RE41VXExNTdOaGhEcXVwWA?oc=5"
+ },
+ {
+  "id": "news-51981a4bca25",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-28",
+  "time": "",
+  "type": "news",
+  "title": "BYD Overtakes Tesla as Musk Faces Chinese EV Rival",
+  "status": "BeritaJejaring.co.id",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yQ2hoRHBrOFVSdkhvZHgxbXNEaV9ySTJqRVdCX09uc1lYWUV6TTNXTTR1MUFqSFo3WUdFMFFsb1VhYi1RUlZDNkVtVGZyM1BqNlMtaGdDNWtMeTlOa2ZJTTVCZ0l5WTB0YTN5Zg?oc=5"
+ },
+ {
+  "id": "news-fb1099302c16",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-28",
+  "time": "",
+  "type": "talk",
+  "title": "Scott Jennings Was Shocked No One on CNN Knew About This Podcaster Who Pooped in His Tesla Over Elon",
+  "status": "Townhall",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdG1SVFgyRnlXZnlOUTFMMU9FeW4yb2JtOXlfejhYZlJqdERsYUY5THZKdG1mWWo2ck9tWXdxYlZVSURWQXVvdExuQ1dGa2pxTlNmbHI3T0pHbEViQkxQc2lpU3hVMk80dTJ2d1VuT18tb3UyTnJnSFd4eGhIVjF1emNTdndzMFdxRW5jcTY4WWFlZXJJQWctR3JMRjk0NXhPMWx1aENKd3cweTlhVDVIM1dVVlMxLVVod2ttZEcxQVhETEhoTTEyWU1sTjc1cEJOOVY0VHFrRF81eDQtZVEwN2xvNVR3ZnNBeEQ0MQ?oc=5"
+ },
+ {
+  "id": "news-e43557fa8ced",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-28",
+  "time": "",
+  "type": "news",
+  "title": "Jensen Huang Is Back, BofA Slashed 36%, and I’m Still Buying Nvidia",
+  "status": "24/7 Wall St.",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmV6aW9Yb1NEa3NFMFRZWjBMeEVWdGdFQ1NONE9CS01WS21IWThJUVlXUTdnbXpnSHU4OEFkN2NMR0gtOFlmZU9yNnRYMG41aFFMMWd0ZEFpOEI3bTJJTTV2Nkk1Y2JsMDNJSnRicm1qUDdRYXY4akRFMTRGV3VoTnJaV09IZHhrczZOTUt6d1A5d254OFJ5VFR2c0hmaFZsbEQ3Z2xsazNZOE0?oc=5"
+ },
+ {
+  "id": "news-677300a4b1cf",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-28",
+  "time": "",
+  "type": "news",
+  "title": "Nvidia reshuffles a key organization for testing its AI chips",
+  "status": "Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0MwbUJORzM1cUNiNVFFMjhad3VUZzA2OG14WTNTWmN4elo2d2QwRWVyRkxOZ3RmTnRZYlJ2d0h5MkdwakZCSW90YjE1OEVrcU9tQXp3bUk2ODhRVWZGakFCZ0tTLVZ4UjNiY2ZsZTl1eS04UDI2YjRHZnF2OC0tLWFqSm96VlplRWtKYTh4Q2tlcXEtYW1ackEydXVYOXdFN1E?oc=5"
+ },
+ {
+  "id": "news-9abfa2fc6b66",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-28",
+  "time": "",
+  "type": "news",
+  "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+  "status": "The Jerusalem Post",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZNjY3Mk95THFGX1Noa2ZYY3plcUdId2VYYWRNbWI4bEVRenhlYkhZcVZGLTBadzVlc2lDME1NVE05X3JjVlNwSVpUQzVHSXd3WFpIdlYxb0J6QnpjNTlzT01DVzdqUThEV25pMw?oc=5"
  },
  {
   "id": "news-2a2e60f4987d",
@@ -375,17 +386,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTnlQLWRqaURYcWVOV08wZkNaVUdJU3JQUk41YnNaUlBySTVBY0g5WFdjTk1Vb09tR1hkS1NrU1pmd0tBNVFzU3FHVW4yLVNPOXo3LWlTSTZpRUtyTnM5cklKZkxzYnhXUTFUOUJ0N0tGOTA3SGFTYzFkUGFPNC1wSjhkVEhHeE5Bd3lEU1Y5NkdNTVlYeW1LQUotWkNINEpYcUhkOXlqQ09SVlBvVzVicC1lcjVkT05TYXpGSndpVE3SAcABQVVfeXFMTU55UC1kamlEWHFlTldPMGZDWlVHSVNyUFJONWJzWlJQckk1QWNIOVhXY05NVW9PbUdYZEtTa1NaZndLQTVRc1NxR1VuMi1TTzl6Ny1pU0k2aUVLck5zOXJJSmZMc2J4V1ExVDlCdDdLRjkwN0hhU2MxZFBhTzQtcEo4ZFRIR3hOQXd5RFNWOTZHTU1ZWHltS0FKLVpDSDRKWHFIZDl5akNPUlZQb1c1YnAtZXI1ZE9OU2F6Rkp3aVRN?oc=5"
  },
  {
-  "id": "news-5ab8b3caa793",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-28",
-  "time": "",
-  "type": "launch",
-  "title": "Doosan Robotics to unveil 'Agentic Sanding' powered by NVIDIA Physical AI at CES",
-  "status": "머니투데이",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95QVRxTzFBTF9sbjJENC1NYUdHelVoX0czMlg5X1ByNUVEZjRvSFdhbm1SOXBhajRKLUNjRkxnZ0MzQVdSdEhtS0VROXdOdkowdU56OU5tMWZTMV9nRlJydkczT2RRSllZQUFMSl85TmE?oc=5"
- },
- {
   "id": "news-22728c02e450",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -417,6 +417,17 @@ window.EVENTS = [
   "title": "Singapore charges 5 people, 7 firms over illegal Nvidia chip transfer",
   "status": "The Standard (HK)",
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRVRubzB0QUxBUE9SYjNLdThZVmFRcXNsSEdYME82bnBuTG9oc0RWeWljS2RmUjg2ZWkzbUZuYjk0ZHN2NmVMOHNKTWgxa2luMmpuRjh3cTVQalJrZ2p5NzJCWFROQlBwcWlvSzRLb0FuS2hRMGRKbU9CalNNY2laUDIweEJzSGZEOFJaVkpWTHRkMF9fTkV3UlNOUHNZYjR6Ukl0dm85V3Q3VUh3Z3dhY2Rfb3k5akJmcEluRGhaZw?oc=5"
+ },
+ {
+  "id": "news-5ab8b3caa793",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-28",
+  "time": "",
+  "type": "launch",
+  "title": "Doosan Robotics to unveil 'Agentic Sanding' powered by Nvidia physical AI at CES 2027",
+  "status": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95QVRxTzFBTF9sbjJENC1NYUdHelVoX0czMlg5X1ByNUVEZjRvSFdhbm1SOXBhajRKLUNjRkxnZ0MzQVdSdEhtS0VROXdOdkowdU56OU5tMWZTMV9nRlJydkczT2RRSllZQUFMSl85TmE?oc=5"
  },
  {
   "id": "news-ba33b50f03d2",
