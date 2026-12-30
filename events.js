@@ -67,6 +67,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tNnFEZ1Fsd3F4R1c1WGhOQno5NGNaX0tOV1lnbUI1d0hnYzJYbWdiNGl2cEFBbmtTeGhMbGQzQnR1ODAwcDdFcHM4clFJcThlTzIzLXU1aEs?oc=5"
  },
  {
+  "id": "news-9d1d583812fa",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-27",
+  "time": "",
+  "type": "news",
+  "title": "CEO Jensen Huang: 99% of anti-hacking efforts can be solved using free AI.",
+  "status": "Vietnam.vn",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUWVaMkFxSGROY1ZTVzJnZzlHdFN3NFdWdktTY3VWUldUd3NtSmNKbUJYNzlIdkNGbkpPbXBxT0tjWXhKRFpMNmJ5QU5zOWpRQVRuOVV0WGM3amxtZzJYLW1qWk1lRG1LZkU2NGFNaTVna0o1akFJTVo3VjNhSGg0QkhKem45X3JHY1kySlZFSVY5UQ?oc=5"
+ },
+ {
   "id": "news-a63a4ba6ae51",
   "who": "Tesla",
   "company": "Tesla",
@@ -109,28 +120,6 @@ window.EVENTS = [
   "title": "Starlink Dish Hacked by Students: What Owners Should Know",
   "status": "Tesla North",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbWtBbVk1SzQ2NzdyZXdKdTQxR3J0MjBPSUZRZmdJUGpCX0JUZ2UzeVY1aFhiU1Z1Vk45c1Q4M2FSaFhTZmpISjIwYWV0d3k4eE1SaFBBV0FvVzMxb3VxUG50Vl9TclRTRDJ2TjhmY0NjbmRxMmNfdXZlWDZabjcxaTFJMA?oc=5"
- },
- {
-  "id": "news-ef11a7a6d712",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-28",
-  "time": "",
-  "type": "news",
-  "title": "Tesla Bear Whitney Tilson Turns Bullish After Cybercab Ride, Calls It ‘This Decade’s iPhone’ – Musk Says ‘Believe The Exponential’",
-  "status": "TradingView",
-  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNWoxSGJFRUtjdFVLQWNSMXoyMVVBMWlKRlRMelNmZVBnNUFtQk9OcG1YajhYYUhFSmF1NlBidFdtWXE3YXBqYWZDZ1BWU245MlVpenBZYldqRU9LRHRtZlBxWTBKb19hOEdpb2d1UE16ekQ4RkM1WlViUWpDRGZxQy1QcGQ2bjRBOWFuNmVRbEp0U2FhMkJHUzJKYUFZblB3MTN5U3loUGJKZUtUTmJNU0J2NFVpSzJnRU1BUkNSWXZYeW1xSDBQUDZnYWcyOGs0MFhvQ19vWlpyQjVEVnc3OUM5bHhnVGliUDRUS21KQWF1R0lGWGVySHpzcWVlSllLVVdKS2oybkpiQlJyQnNuRTd3?oc=5"
- },
- {
-  "id": "news-b79b309dece9",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-28",
-  "time": "",
-  "type": "news",
-  "title": "BYD Overtakes Tesla as Musk Faces His 2011 Mockery",
-  "status": "Peradaban.id",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00Yl8tMmJlLW91c1dPZnZqVmdKLXUzUldXTHRVV0djV2QtbWpwMVFqdVNJaVZQaDhwSHl6Q1N3WUZvM2RfbmtFc2JDc3c1WXJ4VmQ1YWs3WWlLcGdFeExkYm50dndyWVlDS1NvOU1B?oc=5"
  },
  {
   "id": "news-e43557fa8ced",
@@ -221,6 +210,28 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5"
  },
  {
+  "id": "news-984a0e6cb5ce",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-29",
+  "time": "",
+  "type": "talk",
+  "title": "Elon Musk, Sam Altman and Other AI Leaders to Testify in Congress on Guardrails",
+  "status": "TheWrap",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVExY2dyNFlObGNSeU8tdDNUTmZqQi1zR2NYb2JlUjN6RW15V2Qwb3EyOTgyaGZVTE5NaVhZY3doSWNQdkNjWXgtSWVvQk1tSmJ1UlJ3MFhhYU5zdHpQYTJpLXVja2hDaENuQjRnRlRBeTRlOGhISUdHWFZYVUVkTURwemlrakY1R3ZIbDJKTXFrSmc3eVFYUFlvNkJUNFhqTFNGSmsyZnVrT20tRkMzRWpR?oc=5"
+ },
+ {
+  "id": "news-e1497ba1b553",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-29",
+  "time": "",
+  "type": "talk",
+  "title": "Elon Musk, Mark Zuckerberg And Sam Altman Will Testify In Congress About AI Safety",
+  "status": "Engadget",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd2gybHRsOUdmYUZLVWxKOEJ5ZFRXd3JEWlVXWW5WeXVsWVJBWWlVNGo0aVNKS0dwRUsyRHdNRWo1QnMwcDNNcldHcTFvR055MTRDWFpNSWZOOTd5Rm43OUdzZnBjMF9GZ1JrM2FxYW9OZk9sRW91Sm8wVkxGLUpUNWVob2R2N2c2NXJhZGNab3ZZWDRkZTFQTkR0ZXFHR1FUaEpYTzZ1TGg1UGZURWR5Z1VLakdjZw?oc=5"
+ },
+ {
   "id": "news-bbd93c30b7df",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -254,6 +265,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX0xWVGFEcjQ1bl9jcjFleHo4N01Gd2ViTjFfclZlMVNiMHlKRG4weFMxOVB6bWJjaFgtRWJIWkZzUEh5YVdHcEREQlBtZ3MtdWtWbWpJQ1BBQy1UOGphRG5hMUQ1bHd2WWtRR25RblNTV3BUS2I1M2hXVjNSTHhSN2RGNVN2M0F0NEd6Undwcw?oc=5"
  },
  {
+  "id": "news-1f6337d4fc32",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-29",
+  "time": "",
+  "type": "news",
+  "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+  "status": "The Guardian",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVQyeERYUWs4d1pqWExia01fb0V0VGsxV2Z5a2VHeHBwYzRGcGpPNDlFd0t4T3pZUmU4bGpKN3RrMXlVczlITnRKVXJ4OXg3VExBN3hOa3l6Nl9LUVQ1VmNIZ0ZubFJsU3RjSkpOTGVfQ2hhQkx0S2RfdTZoclZYVkYzaTZCd1BpZzF6elE4ZENnV3pZQUlHRU9lZHg4Q2R4LWFDXw?oc=5"
+ },
+ {
   "id": "news-a1a5dbbe4f82",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -265,59 +287,26 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOFFWcThpaHNOa0ZpcmNra1BiM1lqU2FLV2lmUTNSQkhud25tWE5uQmZlVkczaWVPUTNjU0dWZV93SzVNMV94Q2ZmVnc3V2Y2bVVCNkNlRFR1WlNXZ3otVHVoSHRlaTl6SXFzUHJQa0k4QnNGMndUbC1JbTBhT1Jabko4eW4yb2tQZ1BFaDUwTHY4LWI0MlgzYTVwTmY5TDF2WmV4VnprbmdwbURmYW5SWFNuVE9hUjd3QnVRREJvSHJYa3lVWHdLazNvako3MlZoZlJLRg?oc=5"
  },
  {
-  "id": "news-7ecdfe3ba9e0",
-  "who": "Elon Musk",
+  "id": "news-9d6dc4fd99f0",
+  "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-29",
   "time": "",
   "type": "talk",
-  "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-  "status": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUy05TDJTQVpKMlllSmJKNVdKd01KQ1d2RTQ4ZjN6M1RjQktXQ3FmYWRzclJoQ1pmT0hHbDV0eDRfenFQS1RSaTVSMzczcDNpaGNKekVJelB3SDZENXJpNWFEcnNpeHVJNG1ORHNlbWNGT2pIUWNOMWlBMnhMUWJmT0VNRWRYaG9RU2lTMTdZWdIBlAFBVV95cUxOZzFDUWh6NEZuS3p3a0V1b1hrb3gzRy1NX1ZsOHBnYnBkSHRjMTl4b2pNZ3dJREItODRIbFI3blJ2YW9QVnhpSTZmSC1zYWY1MUxpaXJDVTgyUjhHczJnb3hoQmtpNGNHY1JySnJaRy1fVDdNN1VmNlZtbWtFV0NndkcxVXljSzFwaExMa3BLenJNOFhZ?oc=5"
+  "title": "A Tesla Cybercab sits on display at UP.Summit on Nov. 5.",
+  "status": "The Lufkin Daily News",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM0FTLUt4dTJ3YzVfbVRiR0E3clhxZk41UWs4LU16UnMyNHA4TGpkckpOaXRtSzlmVnJRdWhNSm9qaWNSSTNqM1Rxb0xuYzg3ZDUwbDFzanZTdm85UFdQU1JYTlNfVTgzdTgxV0xjN09EZVlNOVl6UTljSmprWVpMRXQwWFFFaFMtSnJ5bmV3VUlKWllxRGs4UDZqN0pYMDA0R3FISUp1WmNoY0I5Ym1HZHRfNVRGajJCc1ZxNW5DYlJhai1BTHZEYlM3RUN0dDNvaEQyUjg2UTFQTDZvbnM4M1lnRHk1bUU?oc=5"
  },
  {
-  "id": "news-f41cfba61238",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-29",
-  "time": "",
-  "type": "talk",
-  "title": "Elon Musk, Sam Altman, Mark Zuckerberg and other tech CEOs will testify before Congress in February about AI safety",
-  "status": "Yahoo Tech",
-  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPeDEtcGhSNlBnZVZ3NlFENWFEMW41Wk1UaHoxcVdOcWJaRWJ5QUp4ZFA4VXFnUnliZ0x4RVVXMXd0OFdUQkY1elB5NHFQVnhBZ1o0ZFBWZ0FXWHRtS094YlRVVHEzU2hYYm42SndRN3N4QWFUSlU5X1JJdnlCNy1DREQ1eWpxOV9EdmRGSE1hNDRwZ01kZ2ZER01ETVBmUUpEZnJWVmhTVGlHc1JSeV9OckRtWXk5Q3Vxb19abFZlWXRVZ19kWU9LUWY2a1B3T2N3QWVJQ3g1Tlgza1BDYzV2QVdjWG1rdlp4d1RUbTAwdk1tM01MYUsyUGEzQ2pQV3VfbGFDaE9xTQ?oc=5"
- },
- {
-  "id": "news-fc9324d7e41f",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-29",
-  "time": "",
-  "type": "talk",
-  "title": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing",
-  "status": "Bloomberg.com",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN01NTVlFQWp2WGdYV1MtZ0FFWGRMV2lRVTMxTjB5b1ctS0hjaFlLbnFoLVFsbVpxdjRDaWZDX3FMS0pUUTJRUGdMdDU2ZERocmY0NUVzVG10cXkxSzl6X3hVbzVHUDM3d0ZnRWQxaDhGN1h5V2hpc25HdzdxZ1pWZ09VM0k1TWtTeTJnWHFXRXZfWk5nOG56VGIzeTBoYVNvcHRwUm1ZbDFsX3VU?oc=5"
- },
- {
-  "id": "news-8a4f161c4c89",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-29",
-  "time": "",
-  "type": "talk",
-  "title": "Elon Musk, Dario Amodei, Sam Altman, Sundar Pichai Summoned By Capitol Hill To Testify On AI Safety In February",
-  "status": "Stocktwits",
-  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSmVFTVFGZEs4eVpULVptQ2FtMGN0dTJDSE9iVjdDMjlwSXZSVThsZnJzOGlpcVNyZlFkZWhZaC1aTHFsQ0RGdlZ0RENFV0wwRHo4SWpOTHFSMHlxM19fQWlBZjZIQzAwQm1xLTkyQXplLXUyNzJvM0lqbmlYWEY5Z3NqMXV5SWg5UGJfeHVMV2JYZGd4X3M3akpjYmR3dWhvZjJpYm5EXzhsaUZObXlrcEEya1Q0TkFwVFVldzgtbnlmRTl3MEQ1Zk52eFlHQzNLZEk1eHdlVDdnTFc5dG9qVDdXOTFaeU43bjhSZkFhblh1RjRkcG0tUXZqejV2YTAwSmc?oc=5"
- },
- {
-  "id": "news-a19253ac1708",
-  "who": "Elon Musk",
+  "id": "news-c199688d7758",
+  "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-29",
   "time": "",
   "type": "news",
-  "title": "Elon Musk Congress Hearing: Date, Witnesses and What It Means for Tesla",
-  "status": "Tesla North",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUE5TcDF4aEl4aktTWmVkNDVCaS1JLVJObU9UNG5tQ0NzbWZ5eEYwVnd3R2FyTVRFZEx1RXpYMXR4N1lVY2dvdjE4MEVNUmJxa2EyRk8xSE4tOE4ySnN1b0pDSGM5U0RGcmtKS2RpQ0JqMEN6Z2FaeXZ4X0tQRDB3bEthNVVsUXlZdjBn?oc=5"
+  "title": "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?",
+  "status": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYXlZcGhOLVdHY0FhTi1kWWdTVmdrNzNhZ1pDWXVuVmxxTmRKOE15aGhJekpFNjFwcGF2d0JGU3JFWVh0RHY4V21Oa3RvTHBiYjVRV19nUU5QZW5vZmdBVDJxM1JfRkFhQm9DTkNTMG1oVGhvVzJrN3lXWmNBQm5WeVV4cFVzNjFEQmVORTZKVUNQaFBUekgxdy1MUmlBUQ?oc=5"
  },
  {
   "id": "news-2be61e8aedd2",
@@ -342,6 +331,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxbXVQRkFIVDFNRnNOazRudjZ1X1ZDWW9wU1YxN3NKZnA5NktnSDV5UDVzTS1sb0ptMENZRkU4d016OEdPRmhORkRKZV9vVjZjcUJFZkZxZmJSYlhXUE5PQXlGZWtVQlZ1WlFPbW5UZTNPQzRfRjFB?oc=5"
  },
  {
+  "id": "news-a19253ac1708",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-29",
+  "time": "",
+  "type": "news",
+  "title": "Elon Musk Congress Hearing: Date, Witnesses and What It Means for Tesla",
+  "status": "Tesla North",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUE5TcDF4aEl4aktTWmVkNDVCaS1JLVJObU9UNG5tQ0NzbWZ5eEYwVnd3R2FyTVRFZEx1RXpYMXR4N1lVY2dvdjE4MEVNUmJxa2EyRk8xSE4tOE4ySnN1b0pDSGM5U0RGcmtKS2RpQ0JqMEN6Z2FaeXZ4X0tQRDB3bEthNVVsUXlZdjBn?oc=5"
+ },
+ {
   "id": "news-aef106cf4b90",
   "who": "Tesla",
   "company": "Tesla",
@@ -351,17 +351,6 @@ window.EVENTS = [
   "title": "The Tesla Roadster Reinvents Pop-Up Headlights. Sort Of",
   "status": "Motor1.com",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VYW9Mdjh5VWN3TlRrYk5FRGd5ekxGYVJxR010UXIxUV9PRWJrT0xIcC1iWlpXZkR3TkVKXzcxVDRKbkRpYWdONjFVUU9odzREWW1wVUE5MElEOGQxRkl0Tm80TGdHTklUMjcycThyYVRmcDZpRkp3?oc=5"
- },
- {
-  "id": "news-8cf43c98098d",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-29",
-  "time": "",
-  "type": "news",
-  "title": "The Start of the Affair: Jensen Huang, Alice Huang and China’s Chip Pipeline",
-  "status": "The New York Times",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5"
  },
  {
   "id": "news-a3b0baf5007e",
@@ -417,5 +406,27 @@ window.EVENTS = [
   "title": "Nvidia CEO says 'we are the frontier' in AI, except for language",
   "status": "Inquisitr",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TY0RoUEJlSVRTZFo0REdmZ2pncDk4TlgwOWxDYU8zSlVLc1R2UlVqX0tNNFV1czJhQTJXU3JkLXEtYjVzcGlGS1M1Wk8wRHd5UGxzQnNsVENsbFhTQkJQTmtTVUJKZnBYaFlMamdnQkhWcm8?oc=5"
+ },
+ {
+  "id": "news-a11f230cfab5",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-30",
+  "time": "",
+  "type": "talk",
+  "title": "Crypto Morning Report: Five tech CEOs including Musk will testify before Congress on AI safety, Google admits Gemini mo…",
+  "status": "深潮TechFlow",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUp3VXBYdEdwbGprSU13MmJfZFEtdVdsdk9pVE42YmhBLVZXUnA5aWMxY3VXU1VRQU9zVlAtYjJxTnQ4WEpHY2I2V0cyRV9HSXczdjJ5Zmo1WFNkZHRUY1hxQTJJTVNSeHJpOFlKODZxREJieGpYM1JJYUVubktETnEwZHA1RF81eTc4R1hzbXhfQUM0Tms5bG52enUyRURfWVYyMUZBVHN4N0drcUR5UzdiZEVMblBjOFJqRnVOSlJNems?oc=5"
+ },
+ {
+  "id": "news-9c10b27f2a77",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-30",
+  "time": "",
+  "type": "talk",
+  "title": "Musk, Altman, Zuckerberg among AI bosses summoned to testify before US Congress",
+  "status": "India Today",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT0Z5R21CRUppbkkyekduMUZQRHJlaUlrV0NLRFJVTmlUZXZVOHZoNkVKdlBuOVFNNDJfN0psNm5lNGowZzdndS1JMjNWOTEzU2NJWG4teW9MQUtIeGlXMWxwSjhHYWoyeHV4UEhjaTB3QjBGaGk4UHcxN0hnXzdaRDJLV1U1NmpjRDI0REtkT0h4eTQxWEJCd0htOGVnYi1KcjhFZkhJQXU0a1AyektoZTFlMmtuTThtMDlfOUUyU1llQkV4bmdaa3F0YV9idXNGZkJCdlctSkxDSVF6dVZoWVVnNzV3ME8y0gHuAUFVX3lxTE9MNkRKX24xbjZtM28yMFlNRVFoT1Bpb1E4Rk04c2htYWxjNlVhMjZaYVhfMk9vellSVVVxWmlrV3JEUGRzZ2ZaSHEzTWNvc1pqSjFYNWxNb1pfUFk1dm4zTVZCZEZtLW9RR0d3b3UyR1FSXzVjU2E5d3J2SEEya0ZJOFBJX0lDSzduejA0YmdwdTktdGpBdWxmcDNoZXU0MFp5ZDlQNmFDamg0c0JXbW1PRDhmOG5kZnRPTUdHMm5YUXE4WmxtRk5qb2diOTVhX2hVWEpVdjZGM0NtQ19Hc3FVeTV6VUowaGVpOURkNkE?oc=5"
  }
 ];
