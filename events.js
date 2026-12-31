@@ -34,28 +34,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSkI4UnlJdnNadmtfY0tOSS13a3NHM2RHcnJiQjN6UUtGNnc4MGd6Umd5RG1iM0VnOGJNZTgyaUJWeVEzM2ZKSE1JQm1FWHZxWlNvREk4cThZakxpMzJCX3lqRnVlWG9tRTc3NlVPTlBkaEtaRExLQzJ5QzF2TlltU3VQdWJWQQ?oc=5"
  },
  {
-  "id": "news-e3f72672a5cd",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-27",
-  "time": "",
-  "type": "launch",
-  "title": "Nvidia Targets Cutting-Edge AI Models, Announces Jensen Huang",
-  "status": "Brief IA",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjluY0FHYWFwVEExbjlfNEN5eHdiNzhvbkdCVmk4RXdEZ1VWMkV2NlFzczgtMWtPUTRDbUZ1NTBsaWFvU1cyZ2prSjEwOEFSUkR1VVFsS3o3a1VvLXZwcDFWaWFjcm5Ib1ZDOEpfRG5lVjlESk9POVM4c2VqR3o1azl6anl2cjEtWkFxeTNzSXk2cF82QlR1VA?oc=5"
- },
- {
-  "id": "news-8664c2c8bca3",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-27",
-  "time": "",
-  "type": "news",
-  "title": "Jensen Huang: Nvidia Will Become a Frontier AI Model Company",
-  "status": "Israel Defense",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tNnFEZ1Fsd3F4R1c1WGhOQno5NGNaX0tOV1lnbUI1d0hnYzJYbWdiNGl2cEFBbmtTeGhMbGQzQnR1ODAwcDdFcHM4clFJcThlTzIzLXU1aEs?oc=5"
- },
- {
   "id": "news-e43557fa8ced",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -78,17 +56,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zYkRjNVotQTk2cnN1U3lwY0VxMEdDc0p0Wm9HbVNqdmJFbEJGYmtfUGMxLWpuTzd6STBUOGJkeEQyRWhUOGRLQmxoTTM0eF91dmJDRjdVWS1YWEJycVY3d9IBXEFVX3lxTE8ySUtHYjRRU2dXM2xTME5QRjg2UEdvR1pQVkhYZzd2djVqblByT2dRZHN1SWJJei1MRFlsMDFOVWxnMlJxRVBoRHUtVE9XVndtcmRReEtMbktiOGJs?oc=5"
  },
  {
-  "id": "news-26de64d2a142",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-28",
-  "time": "",
-  "type": "launch",
-  "title": "South Korea's Doosan to unveil Nvidia-powered robots at CES",
-  "status": "upi",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNVNJNjE3aDlCNXRCd214WjdyM3BLQjhpMHVMVWlSSlQxeVNRY0xodm12UEFfREtydnlfTEhOenB6ZlcxNUhubHFwdTI5Z05XNEp0TkJoV0VzcHZzTnBJYVpZXzVMNUI1b1ZBd1diM1BIVWFiQmVEbjNzT1A3c1lTNlB1VElycU9ySVdJUjRwRWNBa3o0YzUzc213aFh5YW13RjRMM2xEbk11TUdjei1BU21MNy1sR1AwS0hhdHRVd9IBxAFBVV95cUxPYVVCLWMtR0otbWRWbWpaRUE3Ul93dDBhdENFdXcycG0xZkVCNm9xSkYyMkkxUkthVVJLU2tfdUQ4Zjd0cHU4bmJwNURRNnp6SUo0YjNnU3lqZllMVmkzUEhCN3Vhc1Z1bzdzV0dWcDNKUWltd1NBTFNfVkQwcHdRMTBrT0VOOVZiZmlPcWF2LWR5Q25NSno3Vm1Fd1pmdmVrc2tmMUpKMFFaLUhQYnM4RTFOdnF2OXBFb0V5X0hGNDlPdmV2?oc=5"
- },
- {
   "id": "news-9d6dc4fd99f0",
   "who": "Tesla",
   "company": "Tesla",
@@ -100,37 +67,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM0FTLUt4dTJ3YzVfbVRiR0E3clhxZk41UWs4LU16UnMyNHA4TGpkckpOaXRtSzlmVnJRdWhNSm9qaWNSSTNqM1Rxb0xuYzg3ZDUwbDFzanZTdm85UFdQU1JYTlNfVTgzdTgxV0xjN09EZVlNOVl6UTljSmprWVpMRXQwWFFFaFMtSnJ5bmV3VUlKWllxRGs4UDZqN0pYMDA0R3FISUp1WmNoY0I5Ym1HZHRfNVRGajJCc1ZxNW5DYlJhai1BTHZEYlM3RUN0dDNvaEQyUjg2UTFQTDZvbnM4M1lnRHk1bUU?oc=5"
  },
  {
-  "id": "news-0d91398ca09f",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-29",
-  "time": "",
-  "type": "earnings",
-  "title": "Should You Buy Tesla Stock Before Earnings?",
-  "status": "Nasdaq",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YeGZHcDVnMUVnVEk3M25WTUF5RnRaLUF1aGt6SGU1Q0JKb1diVUw0X3VyNWc3ZjNUWFh6UFAtSUR5UHNLVjVHSXN5eWlYdHJNM2RYbEVHS0ttLUFrUXJ5THhQQTlHX0pYV2hELUtzdzZOUHRYWHc?oc=5"
- },
- {
-  "id": "news-c199688d7758",
-  "who": "Tesla",
-  "company": "Tesla",
+  "id": "news-4c703d1fcd03",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
   "date": "2026-12-29",
   "time": "",
   "type": "news",
-  "title": "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?",
-  "status": "Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYXlZcGhOLVdHY0FhTi1kWWdTVmdrNzNhZ1pDWXVuVmxxTmRKOE15aGhJekpFNjFwcGF2d0JGU3JFWVh0RHY4V21Oa3RvTHBiYjVRV19nUU5QZW5vZmdBVDJxM1JfRkFhQm9DTkNTMG1oVGhvVzJrN3lXWmNBQm5WeVV4cFVzNjFEQmVORTZKVUNQaFBUekgxdy1MUmlBUQ?oc=5"
- },
- {
-  "id": "news-2be61e8aedd2",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-29",
-  "time": "",
-  "type": "news",
-  "title": "Musk and Massachusetts: The Tesla deal that was not to be",
-  "status": "The Boston Globe",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcmNFdHJpejY3ckw2bUJheml6S0ZYQVBBeUtHakNHaE5fTjU0eXZUazkxM3hRc1NRYzhiVmFiRzR0WE5KLU1QeEc0THBoZVdmN21nb3VRZ1ZDckRBeEx3STlTNm05cVEwc3BvOVItY0lCdnZ1djdKYjJNSURXM0NMYjczWWVCZnhmU0VrVG4wOXk?oc=5"
+  "title": "Vance says Huang 'hasn't been' under investigation for relationship with alleged Chinese spy",
+  "status": "ABC News - Breaking News, Latest News and Videos",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNk9YNDJpTnJLWEQ3dU8wWFRiczctaHdyeS00Z0hIZHh1V01qVUFoMDVkNkticmtxc3pSNnR4cGZha3FNdEREY1FudUtNY2dRNXBKQzdwdFI3eWlnUk81UDByMDJWMUVYc1Y3MVF2S2l0LXhBcDFGNkhWeTA1REJuN280QW1tUl9RQ3JxdUxLcExuVmtEZEtnNXZVLUFOUk1SakFxV1h3bVRiZ9IBrwFBVV95cUxPLWllaHlIQTZYYm5HU3pQM3VnSUFUamd3bURzR0JrMllBcl9GQ2lGd2pVWk0yMUVHVENvZlpubXluVUFpX0lPUTA4eVRMRlppa1RqbmExcFR0QVNyZDBPeFU3UzJZeVpqbDlSU0thNVlOMHVfMDZ1VXhId292ckpiMTlibFpoNGt6RTV2ZEN0RmJCOHNTQVJPd2lwX3BEOFdCZDJfaURKbFdHbkw5aFN3?oc=5"
  },
  {
   "id": "news-7fa2d44b7f40",
@@ -221,6 +166,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdDdFYkhZNWtMQ1FaeXlHRk1mQkh5OW1fNUVwSE5vckFQV2x5WEN5YkZaVEVCai1DOWN3bHVreWdJSHZaeFdKSURIOUl5WWpQTHNIT1NIZWNSQUlfMjRIbE93ZldkQlhUTjQ4ckxnSERyWkN6OS1OcXJ5R1V5bjNwWWhWU0hTZnVINjBzTEtCOEN0dw?oc=5"
  },
  {
+  "id": "news-1f6337d4fc32",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-30",
+  "time": "",
+  "type": "news",
+  "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+  "status": "The Guardian",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVQyeERYUWs4d1pqWExia01fb0V0VGsxV2Z5a2VHeHBwYzRGcGpPNDlFd0t4T3pZUmU4bGpKN3RrMXlVczlITnRKVXJ4OXg3VExBN3hOa3l6Nl9LUVQ1VmNIZ0ZubFJsU3RjSkpOTGVfQ2hhQkx0S2RfdTZoclZYVkYzaTZCd1BpZzF6elE4ZENnV3pZQUlHRU9lZHg4Q2R4LWFDXw?oc=5"
+ },
+ {
   "id": "news-56e24480ecb2",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -243,17 +199,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc29aUWU3aXlCSm5wdmhYMlhKcDczTFJUTUJqbzlXa1FDQXBXRThZUnFETHJlSVVVYzZoWWNicDZ5NzZYUTJTQVVsWmtEbFdnRkVVSml3UjhPVWRUSnZINC1RSzlCTEVxTWxCQWk3VWFRQjk1VkNENk5RYVRJQzBoem9Dazg?oc=5"
  },
  {
-  "id": "news-14a3ba37b151",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-30",
-  "time": "",
-  "type": "talk",
-  "title": "Elon Musk, Mark Zuckerberg, Sam Altman among tech CEOs to testify before Democrat-controlled Congress on AI",
-  "status": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY2tYd3doUHEtVWZRS0hMVkxUVlAxWmhXWEVrUDFCbkJfTVVjR3ZUY2lZMktyLWl6SjVOSGs3SXctWW13M3Z2dlVjNlNZNG9LbUwwWUhYS1BQMEpza3hpb3NlMG96TWF4elFGeU1MTk5LNVdabFNXZmV4TFE4aUNaeDJlTWNvVFdraldoRExrNUdPSE1RSlQ1Y24wOUVpS0labWpNUm1mQ2dDcksxRmJWekdfLUhLYUhia1dMYTh6dzh2Z3d5U1JicDZaVk1DcUM2bHZVUFJIdEJBN0Ffc3VjdnBsQWJFcWI2SXdrVl94Ti0yZV9HeUdzU9IB_gFBVV95cUxPQThEWGtPZEtQb2s0RWx5Q1NaMWxTTWhvOEdYeVJZal9NRTlJb0ZoeWtGT004ZE8yeXpRaE5ucHlYZTNVUEd6aXRwQkJrcHdjeHZJZFJ1WlRua3hzdWVUMHpZZEpNZUtlY3h4RFVac3Q5ckxHaWdXd3YtV0ZKZnVWV0x2RnNGR29TS1pFb1dWb21kVkRJcm1sNW01UXp1d1NyU21mTW9sS3hGRXllUDZYLWpZOFFaMTZrQ3kxakJWN05QTG1vNWZLa2YyTFFQZ3QtOS1ncjBoSGV6Smg3aHhvNkRqWlN2LWMxUmpCMVhHVGo0TnR6UUVCZUNzOU16QQ?oc=5"
- },
- {
   "id": "news-b3651bedff5f",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -265,15 +210,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXU0azI4aVUyUDRxTUlDcEFJNUhPSFFUU1EyZTY3T3RkZnVONVNhWG9XTFJMRTNsdG56ZWJ1b1JUN2hNYnVkMDZjcHFBaGxHUXdqMTVndTdISV9EamdLZ1V3czRhRmdPSk1vUU9RUW9nN25SWmxfelJvdWpSbmZGRnhoN2ZBSFVTN3Vtcjg2ZjdWVHFIVEVMQjZuSzJoVFI0ZTZXeUtVeFJwMVVUN3c?oc=5"
  },
  {
-  "id": "news-7a1945d420de",
+  "id": "news-14a3ba37b151",
   "who": "Elon Musk",
   "company": "Tesla",
   "date": "2026-12-30",
   "time": "",
   "type": "talk",
-  "title": "CEOs Musk, Zuckerberg, Altman to testify before House committee next year",
-  "status": "WGXA",
-  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNd3lhSmwxTXUwajFsVzZDY2oxRXJneWlnRHFuS21vcENfUUFLTGVlaDVoWlUzUXliTjFvNThkVHpvMWJOdWlFRnhmYW9fODNhLUVHOUFkUHBIdHY2Ykkta2o0RWJ5dTloaENwa1RnRlNYX0JLVUNtd3JBUnF1T1lGOXNnbGlpai11WlFLLTJfQnRfb01lZndmckpDTGtlaWVFckxuV2pPYXNxUmZMeUJxeTNNV1I1YXdYTHdXTzA2QUdOXzlla1RzckhNSlFGTF9Nd3ZKa3l6TEN4dVlmYnBJYjJJcWVzNzEzYjl3dkNGSQ?oc=5"
+  "title": "Elon Musk, Mark Zuckerberg, Sam Altman among tech CEOs to testify before Democrat-controlled Congress on AI",
+  "status": "Livemint",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY2tYd3doUHEtVWZRS0hMVkxUVlAxWmhXWEVrUDFCbkJfTVVjR3ZUY2lZMktyLWl6SjVOSGs3SXctWW13M3Z2dlVjNlNZNG9LbUwwWUhYS1BQMEpza3hpb3NlMG96TWF4elFGeU1MTk5LNVdabFNXZmV4TFE4aUNaeDJlTWNvVFdraldoRExrNUdPSE1RSlQ1Y24wOUVpS0labWpNUm1mQ2dDcksxRmJWekdfLUhLYUhia1dMYTh6dzh2Z3d5U1JicDZaVk1DcUM2bHZVUFJIdEJBN0Ffc3VjdnBsQWJFcWI2SXdrVl94Ti0yZV9HeUdzU9IB_gFBVV95cUxPQThEWGtPZEtQb2s0RWx5Q1NaMWxTTWhvOEdYeVJZal9NRTlJb0ZoeWtGT004ZE8yeXpRaE5ucHlYZTNVUEd6aXRwQkJrcHdjeHZJZFJ1WlRua3hzdWVUMHpZZEpNZUtlY3h4RFVac3Q5ckxHaWdXd3YtV0ZKZnVWV0x2RnNGR29TS1pFb1dWb21kVkRJcm1sNW01UXp1d1NyU21mTW9sS3hGRXllUDZYLWpZOFFaMTZrQ3kxakJWN05QTG1vNWZLa2YyTFFQZ3QtOS1ncjBoSGV6Smg3aHhvNkRqWlN2LWMxUmpCMVhHVGo0TnR6UUVCZUNzOU16QQ?oc=5"
  },
  {
   "id": "news-e2dc6f801ab8",
@@ -309,18 +254,7 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZmkwZFpEdVJ5OFdmVDJvaEc5WC1pWkd5X2dVU0lYMkJrYkdKLTNhQkVqTUp4WHd1alhITnlYaHhhSndfQmF2Vy1rQ0lzc291STQ1bUtpVGlObXhmWGUycHZZZjZJSjZnRzVPWnJxaVNLdmN1VEpMYU5BcndYOTRLR2VwT3N3QWU0aW9Ka085dVo2TGhnYzdzYUEySDhWREVMampDLUdoSURfZGsyenZVMUNqeWpYd0M4YXdqUmE5enFiRUVSOVBoV2JjSFoxazlJ?oc=5"
  },
  {
-  "id": "news-64cb2b6a5214",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-30",
-  "time": "",
-  "type": "talk",
-  "title": "US Democrats Call Musk, Altman and Zuckerberg to Testify on AI Rules",
-  "status": "Newswav",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVk0ODNIU19KT2tpVy12d1I2WUluenFOZmpJNUZfZnUtbk0tcHdqQ3QyY3lkNUFjcGZyWjIzZ2JqQ0pnUTUzNXhjUThVZG03c3ZUVi1Qcld3WUxQNmZWV3RVTDZRRG8xUXkzazNTZmFiNWRJYUVqV3YzU25DM3RBMzBxZUF2eUhwSjZnSHA1OEsyUWVKbExWUjdFNkVFRW5IWlR1N2U2NjRWY0FJ?oc=5"
- },
- {
-  "id": "news-d5e646ba6a36",
+  "id": "news-e17aa54ad062",
   "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-30",
@@ -328,7 +262,7 @@ window.EVENTS = [
   "type": "news",
   "title": "Celebrity Cars: Marques Brownlee Has His $29,990 Tesla Cybercab, and Elon Musk's Two-Year-Old Head-Shaving Bet Is Coming Due",
   "status": "Auto Spies",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XVmhSWEJaRXNiYWdkWjVMY1VKNVpwbnVVU2tIWWZ1LUhVM2hsRDRRSjhwYlpHeXV3OW4zcWRISGF1SXBhTEJndVJCb0NtckJ5Zy0tbHloNXVJLTgyVHdmRDhaQkYzQ0N1VmVZcDNB?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlI1eFJfS1VhZmYxMWhObGRiSml6TUhQYkVxS1NWa1NaX01ZdmxNX1JRaS1VUVFCcVhGc29UZ0RLNGliZWJudjFFZVVLSVAzM3ZHc0lOeTFabDVueEU5SHNtU1VJWjg1aFhmSlRxMGV2T1pYWTVHYmxUVmFZVUtMck1JR1dFTWlOLUFNeXhoVVlOSmpqM1RELWdmQTdIUlluZGpwcXBaUzFRb1ZNd3g1OEhKWVZBZkJzbWJialJOY3ZDNWZWXzNMLXhkeXZscUxadHlqa19Oc1RHUHppV29JNnhoNkZMeUFSRThTRTJmYjJNdw?oc=5"
  },
  {
   "id": "news-6a5d6274aaad",
@@ -439,5 +373,60 @@ window.EVENTS = [
   "title": "Indonesia says it does not re-export Nvidia chips",
   "status": "electronics.economictimes.indiatimes.com",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSE5aQ2dqODBGRERFTkxEaGF1S2xhX3dOVUJtZjczRjYwVmNRcm40N2ZQOE1IQ3lxZUFTTUZBUHZkalRvaEhCQWo3RHhRa0FscWtCWFdtZEE5a2xpQ2o4aGd4QlNmMmhsTURqWnZCMU9rV1NlMFM2eTFlck5MdnBPam1oZHotOWdzLVNyMDlEMGxKZTJ5X3R2UUxiY1hjdElZT2hIMHJfNlpxQlZCREx1S3BvWE5Eblo0R2NCWXNySXpwdlF4M1FN0gHMAUFVX3lxTFBMczBxQXdHNnYwNVN3WlZvRHRpb3hGLVpkbUR4OHFTNXlmd09uVmR6Ti1TbVNqUGdDMXFwRFJ6V0E3b1lWUy1wekdUODF3ZDB0eGdsRHpTTVRSUU51Y2U2NUUtSnJ0V1BQUjdCUWhiMjFUZjAwN3ByUjdfVl9CWXhtZENBeHBJRXVzYXRSYU84LXBlX3ZlR1VHQ2JtZVR3ZFd1MVVsVUNsUWhFZ2NuaWFScjJEOVhvOEZWd3ZFaTM5NzhnX1g3ZEZfWkJ0VQ?oc=5"
+ },
+ {
+  "id": "news-ec1ac344ed82",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-31",
+  "time": "",
+  "type": "news",
+  "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+  "status": "The Standard (HK)",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMWxoYTV5OVE4TDBMNW5Nck1YUzRRSlBpMkoxajQ5Ri02Nk56N1dVS25fNWFsaXpTd3hKUXFDOUdRX0ZidUlZSTNMb05weFViajJVUXFVaDJwaFJUeUlWcnN5LURjb3FIa3d1eHk4b3drOThXVHE2ejJOWDZNOUJuaXB6MnYtRm16a1BNZk1PY0ZrYzBPTTVvNlVjWFNCYzQ3MjJFTlZ4N0NQS3JzX0pIZk9sRjBfMzhVMVBNQm1UbjdqLUdMRkZwSQ?oc=5"
+ },
+ {
+  "id": "news-0aba9f3a6032",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-31",
+  "time": "",
+  "type": "launch",
+  "title": "Have you seen it? Tesla Robotaxi spotted around Jacksonville, but no official launch date announced",
+  "status": "News4JAX",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeXdpR0VTRjdDNU9acUZQMzlmUUx1SERRNFY3OUk5d3B3RWFkWXBwdFA3VDJsV1BRbEhxTGZnZEZKbHNMTVZWUlFyUktRNEViMnVGVnhJNzBNQjNNV1Q1VEcyNXZEQldCR2hZUmdkRnFkYUIwN1l3WFhydUpTU3dLSzZxamhWM1U3eG50NDg1TkZibzB3YTRmbi1uWl82M2tFbC1ib1BvX1Yxc2lqcG9tM1FxNkNfb2FrOF9KS254ekJVY1BEQUZmNTRidFJ6eDRNbUdrOWY3U3ZoMzRGbHc?oc=5"
+ },
+ {
+  "id": "news-0103386b5863",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-31",
+  "time": "",
+  "type": "news",
+  "title": "Marques Brownlee's Tesla Cybercab: The Delivery, the Restrictions, and the Musk Bet, Explained",
+  "status": "stupidDOPE",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HMFBuX01PUWpGSkdzZDI5OVpqRk9UOUF2Z05KV0ljby0tNmVqVjhHN3FWX1p0R3JnS0x0RHJ3X3JHWlUyOUZXUHgwbXZ1RHZfTmRuY0diVTJhY1FodkZwcDV1RGFkSkFJb21FelE3Nno?oc=5"
+ },
+ {
+  "id": "news-8cf43c98098d",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-31",
+  "time": "",
+  "type": "news",
+  "title": "The Start of the Affair: Jensen Huang, Alice Huang and China’s Chip Pipeline",
+  "status": "The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5"
+ },
+ {
+  "id": "news-82d42f5e8ca4",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-31",
+  "time": "",
+  "type": "talk",
+  "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+  "status": "Daily American Republic",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONzZuVm5rNjJjOXV4UjM2ZTBFX0ZuZ3R0Wnl2Y2gtZFJtOFJtbjhpWUZVVFlfMjNuaHhFOGlLNTBBTDd0NDd6ZDFQRkcwV0hWQlk4ZEgtSmpfVFUxV1VCOXRkd1FodFp6M1U0YVBhX2gybU55aFZmQUVEX0dEYXRoUnFzcWVqanhBWWlnb2g2a1NIUlhWdzNucF9zcXF2ZXZaNHZJMC1GamNtR3Z3SDNmY00wN2R3cTdIcFQ5NUUwalJWRXM3WU1IdHV4WUJsZGRWUDFr?oc=5"
  }
 ];
