@@ -56,17 +56,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tNnFEZ1Fsd3F4R1c1WGhOQno5NGNaX0tOV1lnbUI1d0hnYzJYbWdiNGl2cEFBbmtTeGhMbGQzQnR1ODAwcDdFcHM4clFJcThlTzIzLXU1aEs?oc=5"
  },
  {
-  "id": "news-9d1d583812fa",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-27",
-  "time": "",
-  "type": "news",
-  "title": "CEO Jensen Huang: 99% of anti-hacking efforts can be solved using free AI.",
-  "status": "Vietnam.vn",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUWVaMkFxSGROY1ZTVzJnZzlHdFN3NFdWdktTY3VWUldUd3NtSmNKbUJYNzlIdkNGbkpPbXBxT0tjWXhKRFpMNmJ5QU5zOWpRQVRuOVV0WGM3amxtZzJYLW1qWk1lRG1LZkU2NGFNaTVna0o1akFJTVo3VjNhSGg0QkhKem45X3JHY1kySlZFSVY5UQ?oc=5"
- },
- {
   "id": "news-e43557fa8ced",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -142,6 +131,17 @@ window.EVENTS = [
   "title": "Musk and Massachusetts: The Tesla deal that was not to be",
   "status": "The Boston Globe",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcmNFdHJpejY3ckw2bUJheml6S0ZYQVBBeUtHakNHaE5fTjU0eXZUazkxM3hRc1NRYzhiVmFiRzR0WE5KLU1QeEc0THBoZVdmN21nb3VRZ1ZDckRBeEx3STlTNm05cVEwc3BvOVItY0lCdnZ1djdKYjJNSURXM0NMYjczWWVCZnhmU0VrVG4wOXk?oc=5"
+ },
+ {
+  "id": "news-7fa2d44b7f40",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-29",
+  "time": "",
+  "type": "news",
+  "title": "Key takeaways from Jensen Huang's heated congressional hearing",
+  "status": "ABC News - Breaking News, Latest News and Videos",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORUdZaWpSbUxMaWtLS0VrSFRVZnA3OUJQeTBQekJOaFNwNUllM3Vzb3NpZXlVWFFzLWdEM2hwa1J5VHBWWkNVQmpIN0RJb3VWbnVHUFVuSmR0dnNhcG1CUElZbjNJSzBZTWVlWXZKejdTdlVZSG8zTUV1N0t5Ym52bjJlRUVzWTVqM0dBbGp4RU5fNmtmem1GczY1UTRkMFRXNEhqNHZsSdIBrAFBVV95cUxNX25YaDlkVHM2Q2lfb3pVNjYzYnpvNHBlTUlUMEZWdGFPZ2JGaC1jQkJELVpFZ0pzb2VjcFJZc1ZCdEFGRG1uTzBpRVRyQVpEeGpvc0tYakNnWjIybkJrZnQ3RkxnbHhJcE01TW9xZnBBZDZRS3lIVkxqN0tiRmtaNVFaTGtjTDZ1TXNnTEgwbk4zVzNxY2ZnZlhIZkNBVXVQbmlXSThBWXd3X2ln?oc=5"
  },
  {
   "id": "news-a3b0baf5007e",
@@ -221,17 +221,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdDdFYkhZNWtMQ1FaeXlHRk1mQkh5OW1fNUVwSE5vckFQV2x5WEN5YkZaVEVCai1DOWN3bHVreWdJSHZaeFdKSURIOUl5WWpQTHNIT1NIZWNSQUlfMjRIbE93ZldkQlhUTjQ4ckxnSERyWkN6OS1OcXJ5R1V5bjNwWWhWU0hTZnVINjBzTEtCOEN0dw?oc=5"
  },
  {
-  "id": "news-a2515ab37e95",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-30",
-  "time": "",
-  "type": "news",
-  "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
-  "status": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5"
- },
- {
   "id": "news-56e24480ecb2",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -276,6 +265,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXU0azI4aVUyUDRxTUlDcEFJNUhPSFFUU1EyZTY3T3RkZnVONVNhWG9XTFJMRTNsdG56ZWJ1b1JUN2hNYnVkMDZjcHFBaGxHUXdqMTVndTdISV9EamdLZ1V3czRhRmdPSk1vUU9RUW9nN25SWmxfelJvdWpSbmZGRnhoN2ZBSFVTN3Vtcjg2ZjdWVHFIVEVMQjZuSzJoVFI0ZTZXeUtVeFJwMVVUN3c?oc=5"
  },
  {
+  "id": "news-7a1945d420de",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-30",
+  "time": "",
+  "type": "talk",
+  "title": "CEOs Musk, Zuckerberg, Altman to testify before House committee next year",
+  "status": "WGXA",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNd3lhSmwxTXUwajFsVzZDY2oxRXJneWlnRHFuS21vcENfUUFLTGVlaDVoWlUzUXliTjFvNThkVHpvMWJOdWlFRnhmYW9fODNhLUVHOUFkUHBIdHY2Ykkta2o0RWJ5dTloaENwa1RnRlNYX0JLVUNtd3JBUnF1T1lGOXNnbGlpai11WlFLLTJfQnRfb01lZndmckpDTGtlaWVFckxuV2pPYXNxUmZMeUJxeTNNV1I1YXdYTHdXTzA2QUdOXzlla1RzckhNSlFGTF9Nd3ZKa3l6TEN4dVlmYnBJYjJJcWVzNzEzYjl3dkNGSQ?oc=5"
+ },
+ {
   "id": "news-e2dc6f801ab8",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -285,17 +285,6 @@ window.EVENTS = [
   "title": "Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together",
   "status": "24/7 Wall St.",
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWnM5NlQ4ZXNZeld1c240djdFVUhjVTNONVNPRlUwSUlUTjBwZGczNkQ2RXZXLUpmaDJMeG1xVDd3eTFEZkllUHg4MnlmaW1rNFR0TWtsU2VlVll0TDl4cUNRdkNaTlloRndibzJWV2NLN19uV0kwZHN4ODZBMnR1ekgyd2xSd3RQUVdfdWo1aWdMSFYtaXpHTWtfd05hX2pSRkZMZjhwNkVJWjJQYXdoVTlMbjh0OWc?oc=5"
- },
- {
-  "id": "news-df186aa99d80",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-30",
-  "time": "",
-  "type": "news",
-  "title": "‘Why Are Some of Them Building Bunkers?’: Bernie Sanders Wants Elon Musk, Sam Altman and Other Big Tech C",
-  "status": "Benzinga",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZmkwZFpEdVJ5OFdmVDJvaEc5WC1pWkd5X2dVU0lYMkJrYkdKLTNhQkVqTUp4WHd1alhITnlYaHhhSndfQmF2Vy1rQ0lzc291STQ1bUtpVGlObXhmWGUycHZZZjZJSjZnRzVPWnJxaVNLdmN1VEpMYU5BcndYOTRLR2VwT3N3QWU0aW9Ka085dVo2TGhnYzdzYUEySDhWREVMampDLUdoSURfZGsyenZVMUNqeWpYd0M4YXdqUmE5enFiRUVSOVBoV2JjSFoxazlJ?oc=5"
  },
  {
   "id": "news-26cd62d46a2c",
@@ -309,6 +298,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQV1ZSLWxtMS1UQ2FVQWtKbDRXSTJPSmFLMVNDZkNmTDZLSHFHajZJUk8weW9samJDMi1tODBXVTlZZ0hiMmNFZjVrWnEwT1VSMEo0VTBob0sxVmJDYzBDcndXcFFxT1gybXctOFd3S2YyMzRSdjhKWHdmaVktZkpoQVV6MWNvRE92MWRZdmdGQzRsaXdDSl9kOENiWFh2NUF0c0NPX1ZNME5uQng0b3ZwOUstUTB3X05tbnJyb0ZlSGxKRGVrTzEtdTRUb2lOWU9uVzY2S2R6YVBibTdvbzhXREp1THVqR3ZzSC1WN1dWcUhrY05yUXppWHR5RXNpX2s0MUNTWmZlQkV4UWdrSDhCUXB5TTN4dw?oc=5"
  },
  {
+  "id": "news-df186aa99d80",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2026-12-30",
+  "time": "",
+  "type": "news",
+  "title": "‘Why Are Some of Them Building Bunkers?’: Bernie Sanders Wants Elon Musk, Sam Altman and Other Big Tech C",
+  "status": "Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZmkwZFpEdVJ5OFdmVDJvaEc5WC1pWkd5X2dVU0lYMkJrYkdKLTNhQkVqTUp4WHd1alhITnlYaHhhSndfQmF2Vy1rQ0lzc291STQ1bUtpVGlObXhmWGUycHZZZjZJSjZnRzVPWnJxaVNLdmN1VEpMYU5BcndYOTRLR2VwT3N3QWU0aW9Ka085dVo2TGhnYzdzYUEySDhWREVMampDLUdoSURfZGsyenZVMUNqeWpYd0M4YXdqUmE5enFiRUVSOVBoV2JjSFoxazlJ?oc=5"
+ },
+ {
   "id": "news-64cb2b6a5214",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -320,17 +320,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVk0ODNIU19KT2tpVy12d1I2WUluenFOZmpJNUZfZnUtbk0tcHdqQ3QyY3lkNUFjcGZyWjIzZ2JqQ0pnUTUzNXhjUThVZG03c3ZUVi1Qcld3WUxQNmZWV3RVTDZRRG8xUXkzazNTZmFiNWRJYUVqV3YzU25DM3RBMzBxZUF2eUhwSjZnSHA1OEsyUWVKbExWUjdFNkVFRW5IWlR1N2U2NjRWY0FJ?oc=5"
  },
  {
-  "id": "news-0cfd0350c98e",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-30",
-  "time": "",
-  "type": "news",
-  "title": "Ferrari's CEO Praises The Tesla Roadster: 'We Have To Keep Dreaming'",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFT3g4S000QzVuMER3alVGTndpOTd5N0RnbjNURVpHa3VYWkVqcWpEdUxLSUthdWctX1hBOTdCRm1PUlhKZGtxQU1LbzJfbzEzeGl6eWtLUUpqVFJTb1UwUzAyYUJ2LTNweTdrRWVUQkFJTjN0TThpbUNscHA?oc=5"
- },
- {
   "id": "news-d5e646ba6a36",
   "who": "Tesla",
   "company": "Tesla",
@@ -340,6 +329,17 @@ window.EVENTS = [
   "title": "Celebrity Cars: Marques Brownlee Has His $29,990 Tesla Cybercab, and Elon Musk's Two-Year-Old Head-Shaving Bet Is Coming Due",
   "status": "Auto Spies",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XVmhSWEJaRXNiYWdkWjVMY1VKNVpwbnVVU2tIWWZ1LUhVM2hsRDRRSjhwYlpHeXV3OW4zcWRISGF1SXBhTEJndVJCb0NtckJ5Zy0tbHloNXVJLTgyVHdmRDhaQkYzQ0N1VmVZcDNB?oc=5"
+ },
+ {
+  "id": "news-6a5d6274aaad",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-30",
+  "time": "",
+  "type": "news",
+  "title": "Volkswagen Is Taking A Page From Tesla's Playbook With Its Own Chips",
+  "status": "Motor1.com",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56d0RpWUQwTERZYzNhaUliRHRVRDAzZHd0X1NlaFJSenhkbmk1UE5WUzV5RHlWVVBMVnc4YVJNWUJXZkE5MjN0V3NEUkptNllUWmhod3FFREVuMk1EVGNjOF9PbHR0YS1SNlRyTV8tNGFpaVhORWc?oc=5"
  },
  {
   "id": "news-5040f3a43c96",
@@ -419,15 +419,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ablg3aEk2YzhQZkZGUFhZTnBIX0RUcHM3MDJ0Vm0ydEE1M0pUcno3aEJsajk5SzllZGpNeHZlZnpKeFg1YUhJUFloZEFjelZxSmZ0QmhnaHduY3pyNmE3Q2tFZ1pGTzNmWGJuQ1hBeG9kOVFsdmtVTg?oc=5"
  },
  {
-  "id": "news-4505116d4900",
+  "id": "news-e0fead9c025c",
   "who": "NVIDIA",
   "company": "NVIDIA",
   "date": "2026-12-30",
   "time": "",
   "type": "news",
   "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal",
-  "status": "Trentonian",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfSVlMZU15dDl0TU8tX2x1RXp1Y251cE56SWRVWkxaU3FWSHZDS1IwV0hXNXI4dkdOOUZNa0VKb0ROMk1iYjNRZ3RvRnVoTlVYN013cHFDc2sxY3hlR25ZSGdzaWFNVVE?oc=5"
+  "status": "Daily Herald",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UbHdLekRfR3RQSmo2TVdLQVpMeUIyMFU3UjExNmlkbU5CWU1UZDJkUnVMWEt1ZlNnS05pOF95cGZ6T3RpZXF1RGluUlVmU3pYd0E0cUxkcmR4UTA0R0ZCUVB5cUhSb21j?oc=5"
  },
  {
   "id": "news-26ff65118657",
