@@ -23,17 +23,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmV6aW9Yb1NEa3NFMFRZWjBMeEVWdGdFQ1NONE9CS01WS21IWThJUVlXUTdnbXpnSHU4OEFkN2NMR0gtOFlmZU9yNnRYMG41aFFMMWd0ZEFpOEI3bTJJTTV2Nkk1Y2JsMDNJSnRicm1qUDdRYXY4akRFMTRGV3VoTnJaV09IZHhrczZOTUt6d1A5d254OFJ5VFR2c0hmaFZsbEQ3Z2xsazNZOE0?oc=5"
  },
  {
-  "id": "news-7fa2d44b7f40",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-29",
-  "time": "",
-  "type": "news",
-  "title": "Key takeaways from Jensen Huang's heated congressional hearing",
-  "status": "ABC News - Breaking News, Latest News and Videos",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORUdZaWpSbUxMaWtLS0VrSFRVZnA3OUJQeTBQekJOaFNwNUllM3Vzb3NpZXlVWFFzLWdEM2hwa1J5VHBWWkNVQmpIN0RJb3VWbnVHUFVuSmR0dnNhcG1CUElZbjNJSzBZTWVlWXZKejdTdlVZSG8zTUV1N0t5Ym52bjJlRUVzWTVqM0dBbGp4RU5fNmtmem1GczY1UTRkMFRXNEhqNHZsSdIBrAFBVV95cUxNX25YaDlkVHM2Q2lfb3pVNjYzYnpvNHBlTUlUMEZWdGFPZ2JGaC1jQkJELVpFZ0pzb2VjcFJZc1ZCdEFGRG1uTzBpRVRyQVpEeGpvc0tYakNnWjIybkJrZnQ3RkxnbHhJcE01TW9xZnBBZDZRS3lIVkxqN0tiRmtaNVFaTGtjTDZ1TXNnTEgwbk4zVzNxY2ZnZlhIZkNBVXVQbmlXSThBWXd3X2ln?oc=5"
- },
- {
   "id": "news-a3b0baf5007e",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -54,28 +43,6 @@ window.EVENTS = [
   "title": "Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
   "status": "Egypt Independent",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUndQMHFfX3BBME4wQ25rSXZheVpxLTY5ZFNVNExfSHlrQkltNWhIaG12Tkh1Z1pjeVAzZGw2T0NvaGpuYWxqMHJ2VjlJZ1dPMzRLUFhaVl9QUGZodUVGcDVNcF9SX0dqbXpQYmZGTWtHeDBhaGxqOVJhM1NmckJkdTlVc1BpTElCeUNhU2dmeGRJem1VYlEwQnFETURFOW8yejEwZzlBZWs?oc=5"
- },
- {
-  "id": "news-f8f5a537541f",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-29",
-  "time": "",
-  "type": "news",
-  "title": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors",
-  "status": "TradingView",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmdIM3p4a2Q3WHRZZ0Zuc0k3eWNRUy1WeUstZERQbTl4YnlramYwV3BZbkYzU3RMcUhTWGNNUHNjbktkU2cxOVhqNjRvSG53UzA0NmxxaEtkU0tsWkk0YVE5UDczeGlCcjR0akI5dzlubVRLMzhjN1Z3bm9aY2IycnR1a2Y2cDk0d0VuRWJpR3FRaTlsQjBXSGpXeVlUQnRfT2x0TUtvSDdycFJFTjRVdEJkODdmLTNTTFpXZkdPUXRoUWM?oc=5"
- },
- {
-  "id": "news-1981cb574610",
-  "who": "NVIDIA",
-  "company": "NVIDIA",
-  "date": "2026-12-29",
-  "time": "",
-  "type": "news",
-  "title": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI",
-  "status": "Analytics India Magazine",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRVpqTTNOaTBTZktRUjlFNk9JZVJYMWk1SVQzVjNHdEdVcXA2STdQM3FqaUxXTWZhSGdUVmZyN0NfTEowLURURnhxVVlMbmVsdm1TbjJHTUxMUEVDbjkzRHNVOWFHVkxjTk8zRzc4OHJlRXVaZ0JVRlF3dlllMkFXc1UzcHBaX2d3c0kwWGluVDRaMEsyZFNxSg?oc=5"
  },
  {
   "id": "news-1f6337d4fc32",
@@ -120,17 +87,6 @@ window.EVENTS = [
   "title": "Musk, Altman, Zuckerberg called before Congress on AI",
   "status": "USA Today",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXU0azI4aVUyUDRxTUlDcEFJNUhPSFFUU1EyZTY3T3RkZnVONVNhWG9XTFJMRTNsdG56ZWJ1b1JUN2hNYnVkMDZjcHFBaGxHUXdqMTVndTdISV9EamdLZ1V3czRhRmdPSk1vUU9RUW9nN25SWmxfelJvdWpSbmZGRnhoN2ZBSFVTN3Vtcjg2ZjdWVHFIVEVMQjZuSzJoVFI0ZTZXeUtVeFJwMVVUN3c?oc=5"
- },
- {
-  "id": "news-14a3ba37b151",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-30",
-  "time": "",
-  "type": "talk",
-  "title": "Elon Musk, Mark Zuckerberg, Sam Altman among tech CEOs to testify before Democrat-controlled Congress on AI",
-  "status": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY2tYd3doUHEtVWZRS0hMVkxUVlAxWmhXWEVrUDFCbkJfTVVjR3ZUY2lZMktyLWl6SjVOSGs3SXctWW13M3Z2dlVjNlNZNG9LbUwwWUhYS1BQMEpza3hpb3NlMG96TWF4elFGeU1MTk5LNVdabFNXZmV4TFE4aUNaeDJlTWNvVFdraldoRExrNUdPSE1RSlQ1Y24wOUVpS0labWpNUm1mQ2dDcksxRmJWekdfLUhLYUhia1dMYTh6dzh2Z3d5U1JicDZaVk1DcUM2bHZVUFJIdEJBN0Ffc3VjdnBsQWJFcWI2SXdrVl94Ti0yZV9HeUdzU9IB_gFBVV95cUxPQThEWGtPZEtQb2s0RWx5Q1NaMWxTTWhvOEdYeVJZal9NRTlJb0ZoeWtGT004ZE8yeXpRaE5ucHlYZTNVUEd6aXRwQkJrcHdjeHZJZFJ1WlRua3hzdWVUMHpZZEpNZUtlY3h4RFVac3Q5ckxHaWdXd3YtV0ZKZnVWV0x2RnNGR29TS1pFb1dWb21kVkRJcm1sNW01UXp1d1NyU21mTW9sS3hGRXllUDZYLWpZOFFaMTZrQ3kxakJWN05QTG1vNWZLa2YyTFFQZ3QtOS1ncjBoSGV6Smg3aHhvNkRqWlN2LWMxUmpCMVhHVGo0TnR6UUVCZUNzOU16QQ?oc=5"
  },
  {
   "id": "news-3af006a86ca7",
@@ -221,17 +177,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWp3ck1yTEZkbHVLVXZqYm53a1BYQUNENW56aVdScU5vMGlPd1Z5TXBZT2RmdGdyRXJYTi04YWdFTHRtSGZ2Z2gzR3J1SnBMempjcTJHdkNPWkg3ZHY3VW9jNEhjNmgyX0JiV3AwRk1SR3ZuRlQydDJWWEp4OHZuWl9BQklPaUc0ZVVUN1BHckNnak5XNXFXdC1WekFxejJnLWhCQnY0WQ?oc=5"
  },
  {
-  "id": "news-2ce75c456926",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-31",
-  "time": "",
-  "type": "news",
-  "title": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation",
-  "status": "Mashable",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdDdFYkhZNWtMQ1FaeXlHRk1mQkh5OW1fNUVwSE5vckFQV2x5WEN5YkZaVEVCai1DOWN3bHVreWdJSHZaeFdKSURIOUl5WWpQTHNIT1NIZWNSQUlfMjRIbE93ZldkQlhUTjQ4ckxnSERyWkN6OS1OcXJ5R1V5bjNwWWhWU0hTZnVINjBzTEtCOEN0dw?oc=5"
- },
- {
   "id": "news-8c6ae4fa5981",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -254,6 +199,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMWxoYTV5OVE4TDBMNW5Nck1YUzRRSlBpMkoxajQ5Ri02Nk56N1dVS25fNWFsaXpTd3hKUXFDOUdRX0ZidUlZSTNMb05weFViajJVUXFVaDJwaFJUeUlWcnN5LURjb3FIa3d1eHk4b3drOThXVHE2ejJOWDZNOUJuaXB6MnYtRm16a1BNZk1PY0ZrYzBPTTVvNlVjWFNCYzQ3MjJFTlZ4N0NQS3JzX0pIZk9sRjBfMzhVMVBNQm1UbjdqLUdMRkZwSQ?oc=5"
  },
  {
+  "id": "news-ef183598b0bb",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-31",
+  "time": "",
+  "type": "news",
+  "title": "Tesla debuts Optimus V3 in action",
+  "status": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2hfQm8zamt4M3UxV2J2S3lHODhLNjFrVTRJTmUzRU5Za3dwanByVURxX0ZOWkJXWE5YN3AtRUlnOVk2bmpacmVlTW9MbHZjT09faUJwZTdRam5JN2o1MDZ6UmpmN0ZmQ3Roengzenl4Q3MtemFYSl8xRV9qVk9YN2dSSFZ1REV2a293bktONTBLcjRaMDJtMQ?oc=5"
+ },
+ {
   "id": "news-1c91131b9cf9",
   "who": "Tesla",
   "company": "Tesla",
@@ -274,28 +230,6 @@ window.EVENTS = [
   "title": "Woman Gets Her Brand-New Tesla Delivered. Then She Realizes It’s Damaged",
   "status": "Motor1.com",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GV2VBbjJtVF9oRGdtN25tcWgweEVhcS1PNmxrUURpbkdBWF9fT00wNzc2amJmRk45cGZob1E0Y3RsbnJtRk94OFF0LW5VRmRkZUp1QnFHWi1lV0VBWnRna1AwcGlMSGlMV0tR?oc=5"
- },
- {
-  "id": "news-ef183598b0bb",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-31",
-  "time": "",
-  "type": "news",
-  "title": "Tesla debuts Optimus V3 in action",
-  "status": "Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2hfQm8zamt4M3UxV2J2S3lHODhLNjFrVTRJTmUzRU5Za3dwanByVURxX0ZOWkJXWE5YN3AtRUlnOVk2bmpacmVlTW9MbHZjT09faUJwZTdRam5JN2o1MDZ6UmpmN0ZmQ3Roengzenl4Q3MtemFYSl8xRV9qVk9YN2dSSFZ1REV2a293bktONTBLcjRaMDJtMQ?oc=5"
- },
- {
-  "id": "news-0cfd0350c98e",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-31",
-  "time": "",
-  "type": "news",
-  "title": "Ferrari's CEO Praises The Tesla Roadster: 'We Have To Keep Dreaming'",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFT3g4S000QzVuMER3alVGTndpOTd5N0RnbjNURVpHa3VYWkVqcWpEdUxLSUthdWctX1hBOTdCRm1PUlhKZGtxQU1LbzJfbzEzeGl6eWtLUUpqVFJTb1UwUzAyYUJ2LTNweTdrRWVUQkFJTjN0TThpbUNscHA?oc=5"
  },
  {
   "id": "news-83e3f70be71f",
@@ -331,28 +265,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLbDdKNmphUnpKVXNQV2FEVFZxbFhJZzZhZ3VCelU3WnhNZzNDVzRPMjVMVU9LV2lOM2NXeTdSYWNaVXlHb2NZRUI3QlpHWXVNTWJHcmFRMGMxZ3pRRWdTSXlpMXVDek9KMm5RWkFvTkM1TmhPbXc?oc=5"
  },
  {
-  "id": "news-27872a6f59f5",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-31",
-  "time": "",
-  "type": "news",
-  "title": "Tesla debuts Optimus V3 in action",
-  "status": "AOL.ca",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TZU9DY190TDdqeVFZZlNyZldQZ2djSU5QRm0zZi1DRDEwN2gtcEEyYWNfN21ObThCTW9Bd203YTNKdUIzZ3hSaGhhYV93ZWZSbUtGVjZKZ3hpVGNneS1PMGpoVGdmU0tudi02MFpLeGIzZGRjUmFpYUt1X1NmUQ?oc=5"
- },
- {
-  "id": "news-0103386b5863",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-31",
-  "time": "",
-  "type": "news",
-  "title": "Marques Brownlee's Tesla Cybercab: The Delivery, the Restrictions, and the Musk Bet, Explained",
-  "status": "stupidDOPE",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HMFBuX01PUWpGSkdzZDI5OVpqRk9UOUF2Z05KV0ljby0tNmVqVjhHN3FWX1p0R3JnS0x0RHJ3X3JHWlUyOUZXUHgwbXZ1RHZfTmRuY0diVTJhY1FodkZwcDV1RGFkSkFJb21FelE3Nno?oc=5"
- },
- {
   "id": "news-3a6a4a9e0a75",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -362,17 +274,6 @@ window.EVENTS = [
   "title": "'Do you have a memory disorder?': Inside Jensen Huang's closed-door testimony",
   "status": "ABC News - Breaking News, Latest News and Videos",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGJqaHVDR0xlMnpjSExSVi1ZWC1Rckl3Vkc5dUs5UmJyNHdhb2syLTVieWl0VG4wOE1IaFRsMVFZcThTQ2pkMmpTay0xNFZEMVoyakJGUmZTSnBsa1Q1OUZILUNJQkNKY0tjR24wUG9TbUttVmVDUlMxX1N1MWpjYUJRR3hLNFJkNWZlaXJDS0cwQjBwZGtoN2dZM0xtS2FrY3MzQWhmTm7SAa4BQVVfeXFMTlVQNFJiUF9NMDBzYklBcEJOUGl6RWhzZHJWdU5pNnktQ1VFWk5HcndWbUh0c3hwSXJsTEwyVFZZY1Zya0lESGg5bzdaVVNXWVlrakszX2lxYnh1bGJ2b2NHTmU3UWtQUXpyY2Z5d0NpdEFUekRJekNFUjJHd3BDZEZPekRnZVJVbWdtU3JfbE5PSzBIdWRpdWQ1bkljZEhqR0dzV2FPZi1DOXhCTXJ3?oc=5"
- },
- {
-  "id": "news-0a19b7e0868d",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-31",
-  "time": "",
-  "type": "news",
-  "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
-  "status": "Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSE4wNTJxRU4xMVB6QW52YldKYzJRTS1Wakt4WXlVcVhFVlhLRE40RVN2M2JoMnVlcWJKWkFQbHd3QndwVkdqNkYxbEVmY0phVFpWVG9NZXJNakV4dWRPcVV4Vmg5Snh1MktYMERnT0ktWTd4SFlNcEdJbVVUMVNtUE15Nmtid09xWFh6Q2t2OHUzZVAyVUhZ?oc=5"
  },
  {
   "id": "news-82d42f5e8ca4",
@@ -397,6 +298,28 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVkNtZUFYY2JHSW9JTkJrTENicmhTNjJES1laQlBOR1NkSWdrYy1XSmg3cVZYNm0yV2VCdlZMVm45N2FYR2k4cHBoTHZTT2h4OFFVb0RYYUtFZmEyLWRBelJvU3NfTDlnbkRWeVRuSGp0SGVrU0xRRklhOXE1WW1raXFpMGJ0X1h4LXMwZUZIY3d5ZHVkRDU2dTlTdmoyWENDcjhNTHBaUVFoOU9RWjUweGpDRDdralowT3lUQy0wVWVfVFFEMkNkQWpYNTM3bm9LcF8yTjh3VHY5TDVHdkM3eUhXZ3AxMzFzRVZJdGNYdzRacV9NN1ZWNkd5Z0JpXzJJX1HSAYcCQVVfeXFMTzcwZzJCUlFEN2pSVVo2bVNBZ1VCRDBMeTBLMzlCb1Z6RTdxLTY3M2psN0c2Nk1PQjF6YWNjTTh1T2pUZUVLUDZuUi1HWkJ5NlR3Wm1XUjgxQ3VoRmNYMVVVZ0xtcUVVamFoaDZHenQtdk5mNG5Zd0FabzdXdVFJRXVyZ21TUnFvSllPVFZSN3JZQzYwMUJlYm5iSVQybkJFRFFKY3VvVV9iNFN1eXhTMF9xbV9Wa1pOeHhYMkFFSG1MQ0Fobl84Ny1jdzNoMUtXSElOWHVqZDZNQ25KVXNqZmJOeHF4WDBKV2Z1eWNVb2M1U0Q0VUpGR2RVU1Uwd1F3TUpvS3RrODA?oc=5"
  },
  {
+  "id": "news-0a19b7e0868d",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-31",
+  "time": "",
+  "type": "news",
+  "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
+  "status": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSE4wNTJxRU4xMVB6QW52YldKYzJRTS1Wakt4WXlVcVhFVlhLRE40RVN2M2JoMnVlcWJKWkFQbHd3QndwVkdqNkYxbEVmY0phVFpWVG9NZXJNakV4dWRPcVV4Vmg5Snh1MktYMERnT0ktWTd4SFlNcEdJbVVUMVNtUE15Nmtid09xWFh6Q2t2OHUzZVAyVUhZ?oc=5"
+ },
+ {
+  "id": "news-92045e7e9c43",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-31",
+  "time": "",
+  "type": "launch",
+  "title": "'Chinese spy' asked Jensen Huang for job: What Nvidia's Tim Teter told US lawmakers during testimony - Rep Meeks reveals",
+  "status": "Dailyhunt",
+  "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNM1pSSG5GQVR6OGI2U1QxWEN6MWg0MUlfVTRjUnVUNURsT2tIcVlhbUx5ckZQUVJZNk5qUjVxRnBqVGNyUjZTckhJa05WNkxic2RQTXk2aFZWUmgxdGNOZHd5MzM2djZ0THB5RFFiNE9vQjlBcU5XNDdiblRCdWVRRXlpUUtWQkNrellXaE9NWURpV1RuSzF6UFVFQnNNaWxucUtieDVmN0ZOeU1jdE9ISml3TVY2SUo2T09wZFFJM0hXLTdnZXZYTWgwVDVUQnZ5UHhWc1ZJWFBzdlc0eTZ4eWNaNmxYV2s0aFhmMkwwMUJMWE01dUdrM1lodDMwcE5ycXZBMWZCRzJpTC1VdTBYODZoUmZMc0JPQmcyTGswUTdDVVJQTXpMaQ?oc=5"
+ },
+ {
   "id": "news-0d29eb98352a",
   "who": "NVIDIA",
   "company": "NVIDIA",
@@ -419,6 +342,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ablg3aEk2YzhQZkZGUFhZTnBIX0RUcHM3MDJ0Vm0ydEE1M0pUcno3aEJsajk5SzllZGpNeHZlZnpKeFg1YUhJUFloZEFjelZxSmZ0QmhnaHduY3pyNmE3Q2tFZ1pGTzNmWGJuQ1hBeG9kOVFsdmtVTg?oc=5"
  },
  {
+  "id": "news-2ce75c456926",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2027-01-01",
+  "time": "",
+  "type": "news",
+  "title": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation",
+  "status": "Mashable",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdDdFYkhZNWtMQ1FaeXlHRk1mQkh5OW1fNUVwSE5vckFQV2x5WEN5YkZaVEVCai1DOWN3bHVreWdJSHZaeFdKSURIOUl5WWpQTHNIT1NIZWNSQUlfMjRIbE93ZldkQlhUTjQ4ckxnSERyWkN6OS1OcXJ5R1V5bjNwWWhWU0hTZnVINjBzTEtCOEN0dw?oc=5"
+ },
+ {
   "id": "news-8a4f161c4c89",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -428,5 +362,60 @@ window.EVENTS = [
   "title": "Elon Musk, Dario Amodei, Sam Altman, Sundar Pichai Summoned By Capitol Hill To Testify On AI Safety In February",
   "status": "Stocktwits",
   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSmVFTVFGZEs4eVpULVptQ2FtMGN0dTJDSE9iVjdDMjlwSXZSVThsZnJzOGlpcVNyZlFkZWhZaC1aTHFsQ0RGdlZ0RENFV0wwRHo4SWpOTHFSMHlxM19fQWlBZjZIQzAwQm1xLTkyQXplLXUyNzJvM0lqbmlYWEY5Z3NqMXV5SWg5UGJfeHVMV2JYZGd4X3M3akpjYmR3dWhvZjJpYm5EXzhsaUZObXlrcEEya1Q0TkFwVFVldzgtbnlmRTl3MEQ1Zk52eFlHQzNLZEk1eHdlVDdnTFc5dG9qVDdXOTFaeU43bjhSZkFhblh1RjRkcG0tUXZqejV2YTAwSmc?oc=5"
+ },
+ {
+  "id": "news-849af9a773df",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2027-01-01",
+  "time": "",
+  "type": "news",
+  "title": "Bill Gates Says He's Good Friends With Bezos and Zuckerberg, Adds Elon Musk 'Stands by Himself' in Tech",
+  "status": "International Business Times UK",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcDM1U3liVVZCLTdpSDNEUnFodi1acUI0c1ZkeGpsbTI3SVE3dVBIbWdNU1NiY3BGQlFrdW9xSnRjNHplR2VZT1pJX0pLenYzVWFHdVRlX1pZUndlT1hDcjkzaTNrWkkyUDI0NXlneFR3TXdCd1ROUVUwQXhmc1FjNjhJVU5hZzZvazVXXzVxdUk4ZzdmdVd6Mjl1ekw3OXhFWmhJdjltUC1JcVlfeC1YUGIwWGwyVzVybFE?oc=5"
+ },
+ {
+  "id": "news-391442b1b53f",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2027-01-01",
+  "time": "",
+  "type": "news",
+  "title": "Tesla posts the first videos of its new Optimus humanoids playing a soccer match",
+  "status": "Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUDd4ZGp1ZkdpYlFpbXdkaXMtQjNEVFRLbS1hZ0M0bWYxellYUTByVm5mM1VQTnB0M3Z3R1gtUmN2QzJVUnhmOEJnZC1MRGNubXpQSF9HOFBoWWF1RmxlREJRN2dnSDZ5LTU3RHhITjlDQXlCdW9XMVRPRW5zSmhRMHY5XzV1NGNDby1KMXRrQnpBS1lDN2t6VHVWdUY?oc=5"
+ },
+ {
+  "id": "news-a38feaabe7b1",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2027-01-01",
+  "time": "",
+  "type": "news",
+  "title": "How much will Tesla's Optimus robot cost? Musk's $20,000 to $30,000 estimate, and why Tesla may rent",
+  "status": "Nacionale",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeUJTRnVxbUhjNExuejRkQUlLQlU3aGFpQ0p0N01iVmhyU1BrYno1TVE2QUczMXZ5VjA5dENHc2tiWTR1UG40TFVybjBpNGVROHhSWW0tZTRTb1lwRllzeXdnU0hEd3pZM1pxX3piWlpqMTRRYlg1SHd0eXF4QWYzdmItdVhEdXFxWkttRjhadUJuRmVfdVFJaU5n?oc=5"
+ },
+ {
+  "id": "news-bfc7ceb7e630",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2027-01-01",
+  "time": "",
+  "type": "news",
+  "title": "Tesla Optimus Price: $20K-$30K Estimate, Likely Rental",
+  "status": "shattered.io",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVA4NWVMNzl4elpaY0lhNlI4OVltdG5pZ1dTVzNSMFpCSUxYeFEzQ2ozNUkxODJaS3lOSjFncGxJM3FmMF8yYl8yMjJHTU16UUozbGVoaVV2bHJSdXBSczJtblJ0MmhJeFU4WHlKR0dTS0lXOXk2WTdMUHVfajF1dTgtRWZTODFjVXc?oc=5"
+ },
+ {
+  "id": "news-c80ca56c5c1c",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2027-01-01",
+  "time": "",
+  "type": "talk",
+  "title": "A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock",
+  "status": "24/7 Wall St.",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa09DLVBPbDByM3VsRjVIZ0hjM3g1QlVrNXVYcFpyVzJwRERFb2FmY3llalo0V1JmQTBWR21lenFDcUJ3MFRqVWlZeFAxeGx6ckRxUTJlVV9VT01xZXFaZUo5RzlQT1ZyOUYybGV1YlBJVnlzVUhPS2JYejgyLXd0VXA2THN1VXkwTTEtdEpnZElqS1UxbnFRRHJFNEFGcEswVWMtVU1QcGFzTXRDUFJQSWl0WkE?oc=5"
  }
 ];
