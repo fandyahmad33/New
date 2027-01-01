@@ -12,17 +12,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMVhPOGV4QW9EZHp4UE1mcUlSWDhTeU8xT3VTOGttZFlQMjJqcHVXZVM1ejZKcFQ3OU45R2h3ZTRSUjB2aHJPNjBpSzZ3OWtqR080b2JkWWdzZFpnZXFZRVREOEtXcjh3bU5kdW5hX2NNTWhRaE9KU0ZPYUtvcjBvOTJuajY2ZWdUeEl5U2tFR1g2bFpNTTlKbnhFY3Mtc1U5OGhRQXJFTWhPblBKWnVNTGVaLXZiNGNIYXVwQko5UkRDUVdwQzRDOU5n?oc=5"
  },
  {
-  "id": "news-6e1ea09d6bba",
-  "who": "Jensen Huang",
-  "company": "NVIDIA",
-  "date": "2026-12-27",
-  "time": "",
-  "type": "news",
-  "title": "Nvidia's Jensen Huang says the company will be a \"frontier AI model company\"",
-  "status": "TechSpot",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZlNRdkxLR01pWXZzS3hETXViSWliWWh6SDhWczZEclpobkREQ0tSZjd1bVR6eFFJcEZhcWxuM1BGZkptZ0JrZmJTS3B0SHlhRXdhdkpJOXpjbm11aV9tTVlEcXEwV2tPMTN5Q0RqTy1xNkpzWDQtbnpBS0xSZEtoRDBaeXhLY3loMXk1Y0RYV05leFVkdDBhXzJnQQ?oc=5"
- },
- {
   "id": "news-e43557fa8ced",
   "who": "Jensen Huang",
   "company": "NVIDIA",
@@ -78,6 +67,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmdIM3p4a2Q3WHRZZ0Zuc0k3eWNRUy1WeUstZERQbTl4YnlramYwV3BZbkYzU3RMcUhTWGNNUHNjbktkU2cxOVhqNjRvSG53UzA0NmxxaEtkU0tsWkk0YVE5UDczeGlCcjR0akI5dzlubVRLMzhjN1Z3bm9aY2IycnR1a2Y2cDk0d0VuRWJpR3FRaTlsQjBXSGpXeVlUQnRfT2x0TUtvSDdycFJFTjRVdEJkODdmLTNTTFpXZkdPUXRoUWM?oc=5"
  },
  {
+  "id": "news-1981cb574610",
+  "who": "NVIDIA",
+  "company": "NVIDIA",
+  "date": "2026-12-29",
+  "time": "",
+  "type": "news",
+  "title": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI",
+  "status": "Analytics India Magazine",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRVpqTTNOaTBTZktRUjlFNk9JZVJYMWk1SVQzVjNHdEdVcXA2STdQM3FqaUxXTWZhSGdUVmZyN0NfTEowLURURnhxVVlMbmVsdm1TbjJHTUxMUEVDbjkzRHNVOWFHVkxjTk8zRzc4OHJlRXVaZ0JVRlF3dlllMkFXc1UzcHBaX2d3c0kwWGluVDRaMEsyZFNxSg?oc=5"
+ },
+ {
   "id": "news-1f6337d4fc32",
   "who": "Elon Musk",
   "company": "Tesla",
@@ -131,28 +131,6 @@ window.EVENTS = [
   "title": "Elon Musk, Mark Zuckerberg, Sam Altman among tech CEOs to testify before Democrat-controlled Congress on AI",
   "status": "Livemint",
   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY2tYd3doUHEtVWZRS0hMVkxUVlAxWmhXWEVrUDFCbkJfTVVjR3ZUY2lZMktyLWl6SjVOSGs3SXctWW13M3Z2dlVjNlNZNG9LbUwwWUhYS1BQMEpza3hpb3NlMG96TWF4elFGeU1MTk5LNVdabFNXZmV4TFE4aUNaeDJlTWNvVFdraldoRExrNUdPSE1RSlQ1Y24wOUVpS0labWpNUm1mQ2dDcksxRmJWekdfLUhLYUhia1dMYTh6dzh2Z3d5U1JicDZaVk1DcUM2bHZVUFJIdEJBN0Ffc3VjdnBsQWJFcWI2SXdrVl94Ti0yZV9HeUdzU9IB_gFBVV95cUxPQThEWGtPZEtQb2s0RWx5Q1NaMWxTTWhvOEdYeVJZal9NRTlJb0ZoeWtGT004ZE8yeXpRaE5ucHlYZTNVUEd6aXRwQkJrcHdjeHZJZFJ1WlRua3hzdWVUMHpZZEpNZUtlY3h4RFVac3Q5ckxHaWdXd3YtV0ZKZnVWV0x2RnNGR29TS1pFb1dWb21kVkRJcm1sNW01UXp1d1NyU21mTW9sS3hGRXllUDZYLWpZOFFaMTZrQ3kxakJWN05QTG1vNWZLa2YyTFFQZ3QtOS1ncjBoSGV6Smg3aHhvNkRqWlN2LWMxUmpCMVhHVGo0TnR6UUVCZUNzOU16QQ?oc=5"
- },
- {
-  "id": "news-e2dc6f801ab8",
-  "who": "Elon Musk",
-  "company": "Tesla",
-  "date": "2026-12-30",
-  "time": "",
-  "type": "news",
-  "title": "Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together",
-  "status": "24/7 Wall St.",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWnM5NlQ4ZXNZeld1c240djdFVUhjVTNONVNPRlUwSUlUTjBwZGczNkQ2RXZXLUpmaDJMeG1xVDd3eTFEZkllUHg4MnlmaW1rNFR0TWtsU2VlVll0TDl4cUNRdkNaTlloRndibzJWV2NLN19uV0kwZHN4ODZBMnR1ekgyd2xSd3RQUVdfdWo1aWdMSFYtaXpHTWtfd05hX2pSRkZMZjhwNkVJWjJQYXdoVTlMbjh0OWc?oc=5"
- },
- {
-  "id": "news-5040f3a43c96",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-30",
-  "time": "",
-  "type": "news",
-  "title": "Musk's Tesla set to end delivery slump as Europe gains offset China, US declines",
-  "status": "ET Auto",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ3NIYmx4UEdKNTN3V0NJbXN5YUpIUDI1a0tkRmJ0czhtVTdrZExpM0dHeVZ0dVVVQ1BKeC1ZYXRidjlFOTZpdXVlcUlnNVBBLWJueWhPNXJWQzRNeUdFWjhZWmpnVlJIaTM3TnZUWlIxMmtRdFdPaFpZXzg2MWhOeFQ2UmVBOGVTcV9Vb2pJelNCOFRpM2pMSGItMzVnVDVOSVZXOW8wUU1iT2Y3Q0VVUm9qbURMSkZuWFpaNFFLY2YyemhuVEg2YWhLR1QycVdaUXpNbXFmcWUwV0k50gHiAUFVX3lxTFBWWmNpeGFWbnpTQmtrRXVzNUVRMERYak9nRVNKYjNmaTlPSEcwT0ZaaTRVM0lQekI5NkphZlA5cWJsb3B6ZzlvZlR2VXh1dlNuaENCWm0tMnliWUZHU2YtN2VCbUNrQVJwbnpkTGpObzNrSGs0b1FYMzdubERlUU93VE03VzJ4YkZ3QWVWdU5Wb1lJb2ZfWmtKZS10dGVHeUEwUjhlQjVrUUg5eHlUbjdTR2g4N09TX0p3RURxUk1FakQ5cU91Y2loZmZnNWpSQmhnekMwa1JHUWJ5c2l0S29RUkE?oc=5"
  },
  {
   "id": "news-3af006a86ca7",
@@ -287,6 +265,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOENuSVotMmNIZGdmc19NazRsc3pxcFNHZ2RkVWNlbkF1WEtIQkItczFza3BRWGZoQUpUdTNZTDhFUHhOcER0RzJnUlFiOWx0Y1hjcS1tWENTMUhTT3hNbER5U2dNczM0bC1rX3JWemhmbTNaN3praFdwNlZGcFdidHVVQnQ5VU55cG56WjZRUHpWbUQ2NTBELWZfRWRWSENhNlMwOUJVUkotSVhIeDQwbDVPYVBPbzZQVzRTdmQycw?oc=5"
  },
  {
+  "id": "news-6456787d069b",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-31",
+  "time": "",
+  "type": "news",
+  "title": "Woman Gets Her Brand-New Tesla Delivered. Then She Realizes It’s Damaged",
+  "status": "Motor1.com",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GV2VBbjJtVF9oRGdtN25tcWgweEVhcS1PNmxrUURpbkdBWF9fT00wNzc2amJmRk45cGZob1E0Y3RsbnJtRk94OFF0LW5VRmRkZUp1QnFHWi1lV0VBWnRna1AwcGlMSGlMV0tR?oc=5"
+ },
+ {
   "id": "news-ef183598b0bb",
   "who": "Tesla",
   "company": "Tesla",
@@ -309,15 +298,15 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFT3g4S000QzVuMER3alVGTndpOTd5N0RnbjNURVpHa3VYWkVqcWpEdUxLSUthdWctX1hBOTdCRm1PUlhKZGtxQU1LbzJfbzEzeGl6eWtLUUpqVFJTb1UwUzAyYUJ2LTNweTdrRWVUQkFJTjN0TThpbUNscHA?oc=5"
  },
  {
-  "id": "news-6a5d6274aaad",
+  "id": "news-83e3f70be71f",
   "who": "Tesla",
   "company": "Tesla",
   "date": "2026-12-31",
   "time": "",
   "type": "news",
-  "title": "Volkswagen Is Taking A Page From Tesla's Playbook With Its Own Chips",
-  "status": "Motor1.com",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56d0RpWUQwTERZYzNhaUliRHRVRDAzZHd0X1NlaFJSenhkbmk1UE5WUzV5RHlWVVBMVnc4YVJNWUJXZkE5MjN0V3NEUkptNllUWmhod3FFREVuMk1EVGNjOF9PbHR0YS1SNlRyTV8tNGFpaVhORWc?oc=5"
+  "title": "SpaceX opens Grok 5 beta, claiming it tops public models on Tesla and SpaceX engineering tests",
+  "status": "Arageek",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0g4c2RMeFJ1cGpqNHN5c2dsTEhRMGFOUmJTZHNteHdqMHNwbUVJejh5MnNLbk9HUFlzQVF2Vnp0WUIwUVZCdl83cFUwNnE4cjlaSGJIQ192ZUloRS1aLXpnckhCbldFV3RfNUY0NzRTVDIxUkJUTFliN1VIQ0JEOXBIeUVIZjN1YTQtQkJjRlgxeW5kRlo0aExZTTV1NjJ2cjJYdGMxU0daVFZOaS1RZWlwQ196ci10bU5tRg?oc=5"
  },
  {
   "id": "news-ad2c9f1f30a8",
@@ -331,17 +320,6 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVTZvbkpKNFYwcy0yTG5MT2FVbUdTUlM2ekF2ZXF5UmdiS1V2dzNmZ1VTSTJkaWJ4Q0JvMXJfb0ZVWHpsUWJlNjFhdkJNM2dkZnJVWjNZMXBiV3dMakhRclpHTnlsSERlYmg1N1BMQ3BPbHN2Zk1VQXhhN3BrOTFaRlVOWnRDcnBFVVk1am5RaEx1dTdsRTd5M2t3WG1UdnFBdVpwWm5wT1l4bzc0SW40?oc=5"
  },
  {
-  "id": "news-83e3f70be71f",
-  "who": "Tesla",
-  "company": "Tesla",
-  "date": "2026-12-31",
-  "time": "",
-  "type": "news",
-  "title": "SpaceX opens Grok 5 beta, claiming it tops public models on Tesla and SpaceX engineering tests",
-  "status": "Arageek",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0g4c2RMeFJ1cGpqNHN5c2dsTEhRMGFOUmJTZHNteHdqMHNwbUVJejh5MnNLbk9HUFlzQVF2Vnp0WUIwUVZCdl83cFUwNnE4cjlaSGJIQ192ZUloRS1aLXpnckhCbldFV3RfNUY0NzRTVDIxUkJUTFliN1VIQ0JEOXBIeUVIZjN1YTQtQkJjRlgxeW5kRlo0aExZTTV1NjJ2cjJYdGMxU0daVFZOaS1RZWlwQ196ci10bU5tRg?oc=5"
- },
- {
   "id": "news-7186e3d56faf",
   "who": "Tesla",
   "company": "Tesla",
@@ -353,6 +331,17 @@ window.EVENTS = [
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLbDdKNmphUnpKVXNQV2FEVFZxbFhJZzZhZ3VCelU3WnhNZzNDVzRPMjVMVU9LV2lOM2NXeTdSYWNaVXlHb2NZRUI3QlpHWXVNTWJHcmFRMGMxZ3pRRWdTSXlpMXVDek9KMm5RWkFvTkM1TmhPbXc?oc=5"
  },
  {
+  "id": "news-27872a6f59f5",
+  "who": "Tesla",
+  "company": "Tesla",
+  "date": "2026-12-31",
+  "time": "",
+  "type": "news",
+  "title": "Tesla debuts Optimus V3 in action",
+  "status": "AOL.ca",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TZU9DY190TDdqeVFZZlNyZldQZ2djSU5QRm0zZi1DRDEwN2gtcEEyYWNfN21ObThCTW9Bd203YTNKdUIzZ3hSaGhhYV93ZWZSbUtGVjZKZ3hpVGNneS1PMGpoVGdmU0tudi02MFpLeGIzZGRjUmFpYUt1X1NmUQ?oc=5"
+ },
+ {
   "id": "news-0103386b5863",
   "who": "Tesla",
   "company": "Tesla",
@@ -362,6 +351,17 @@ window.EVENTS = [
   "title": "Marques Brownlee's Tesla Cybercab: The Delivery, the Restrictions, and the Musk Bet, Explained",
   "status": "stupidDOPE",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HMFBuX01PUWpGSkdzZDI5OVpqRk9UOUF2Z05KV0ljby0tNmVqVjhHN3FWX1p0R3JnS0x0RHJ3X3JHWlUyOUZXUHgwbXZ1RHZfTmRuY0diVTJhY1FodkZwcDV1RGFkSkFJb21FelE3Nno?oc=5"
+ },
+ {
+  "id": "news-3a6a4a9e0a75",
+  "who": "Jensen Huang",
+  "company": "NVIDIA",
+  "date": "2026-12-31",
+  "time": "",
+  "type": "news",
+  "title": "'Do you have a memory disorder?': Inside Jensen Huang's closed-door testimony",
+  "status": "ABC News - Breaking News, Latest News and Videos",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGJqaHVDR0xlMnpjSExSVi1ZWC1Rckl3Vkc5dUs5UmJyNHdhb2syLTVieWl0VG4wOE1IaFRsMVFZcThTQ2pkMmpTay0xNFZEMVoyakJGUmZTSnBsa1Q1OUZILUNJQkNKY0tjR24wUG9TbUttVmVDUlMxX1N1MWpjYUJRR3hLNFJkNWZlaXJDS0cwQjBwZGtoN2dZM0xtS2FrY3MzQWhmTm7SAa4BQVVfeXFMTlVQNFJiUF9NMDBzYklBcEJOUGl6RWhzZHJWdU5pNnktQ1VFWk5HcndWbUh0c3hwSXJsTEwyVFZZY1Zya0lESGg5bzdaVVNXWVlrakszX2lxYnh1bGJ2b2NHTmU3UWtQUXpyY2Z5d0NpdEFUekRJekNFUjJHd3BDZEZPekRnZVJVbWdtU3JfbE5PSzBIdWRpdWQ1bkljZEhqR0dzV2FPZi1DOXhCTXJ3?oc=5"
  },
  {
   "id": "news-0a19b7e0868d",
@@ -417,5 +417,16 @@ window.EVENTS = [
   "title": "Experts name Nvidia, AI agents, drones as top events of 2026",
   "status": "The Jerusalem Post",
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ablg3aEk2YzhQZkZGUFhZTnBIX0RUcHM3MDJ0Vm0ydEE1M0pUcno3aEJsajk5SzllZGpNeHZlZnpKeFg1YUhJUFloZEFjelZxSmZ0QmhnaHduY3pyNmE3Q2tFZ1pGTzNmWGJuQ1hBeG9kOVFsdmtVTg?oc=5"
+ },
+ {
+  "id": "news-8a4f161c4c89",
+  "who": "Elon Musk",
+  "company": "Tesla",
+  "date": "2027-01-01",
+  "time": "",
+  "type": "talk",
+  "title": "Elon Musk, Dario Amodei, Sam Altman, Sundar Pichai Summoned By Capitol Hill To Testify On AI Safety In February",
+  "status": "Stocktwits",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSmVFTVFGZEs4eVpULVptQ2FtMGN0dTJDSE9iVjdDMjlwSXZSVThsZnJzOGlpcVNyZlFkZWhZaC1aTHFsQ0RGdlZ0RENFV0wwRHo4SWpOTHFSMHlxM19fQWlBZjZIQzAwQm1xLTkyQXplLXUyNzJvM0lqbmlYWEY5Z3NqMXV5SWg5UGJfeHVMV2JYZGd4X3M3akpjYmR3dWhvZjJpYm5EXzhsaUZObXlrcEEya1Q0TkFwVFVldzgtbnlmRTl3MEQ1Zk52eFlHQzNLZEk1eHdlVDdnTFc5dG9qVDdXOTFaeU43bjhSZkFhblh1RjRkcG0tUXZqejV2YTAwSmc?oc=5"
  }
 ];
